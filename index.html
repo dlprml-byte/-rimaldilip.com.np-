@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07152f">
+<meta name="description" content="Dilip Rimal को आधिकारिक वेबसाइट — नेपालको राष्ट्रिय गौरव र व्यक्तिगत यात्रा।">
+<title>DILIP RIMAL | Official Website</title>
+<style>
+:root{--navy:#06142e;--navy2:#0b2450;--gold:#f5c65b;--gold2:#ffe7a3;--white:#f7f8fc;--muted:#c5cee0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--white);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:absolute;z-index:5;top:0;left:0;width:100%;border-bottom:1px solid #ffffff2a;background:#06142ed9;backdrop-filter:blur(12px)}
+.nav{max-width:1200px;margin:auto;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1px}
+.brand-mark{font-size:27px;color:var(--gold)}
+.brand small{display:block;color:var(--gold2);font-size:11px;letter-spacing:2px;font-weight:500}
+nav{display:flex;gap:24px;align-items:center;font-size:14px;color:#e9edf7}
+nav a:hover{color:var(--gold)}
+.lang{border:1px solid #e8c66e88;border-radius:30px;padding:8px 13px;color:var(--gold2);font-size:12px;white-space:nowrap}
+.hero{min-height:760px;position:relative;overflow:hidden;display:flex;align-items:center;padding:125px 5% 70px;background:
+ radial-gradient(ellipse at 73% 45%,#244d83 0%,#102d58 32%,transparent 63%),
+ linear-gradient(115deg,#06142e 0%,#0b2852 55%,#07152e 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:
+ linear-gradient(180deg,transparent 55%,#06142e 100%),
+ radial-gradient(ellipse at 50% 10%,#ffffff1a,transparent 45%);pointer-events:none}
+.mountain{position:absolute;right:-4%;top:90px;width:70%;height:430px;opacity:.62;background:linear-gradient(135deg,transparent 34%,#dce9f8 35%,#fff 38%,#5c789d 42%,transparent 43%) 0 0/340px 280px,linear-gradient(45deg,transparent 40%,#eaf2fc 41%,#9fb4ce 45%,transparent 46%) 0 0/430px 300px;clip-path:polygon(0 100%,13% 48%,21% 73%,38% 5%,54% 68%,69% 22%,84% 72%,100% 38%,100% 100%);filter:drop-shadow(0 0 20px #b8d7ff55)}
+.flag-wrap{position:absolute;left:5%;top:125px;display:flex;align-items:flex-start;gap:10px;filter:drop-shadow(0 8px 15px #0008)}
+.flag-pole{height:210px;width:4px;background:linear-gradient(#e9e9e9,#7d8796);border-radius:4px}
+.flag{font-size:105px;line-height:1;transform:rotate(-3deg);transform-origin:left top}
+.hero-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:30px}
+.copy{max-width:720px;padding-top:65px}
+.eyebrow{color:var(--gold2);font-size:14px;letter-spacing:4px;text-transform:uppercase;font-weight:700}
+.proud{font-family:Georgia,serif;font-style:italic;color:#e7efff;font-size:clamp(24px,3vw,38px);margin:17px 0 8px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(46px,7vw,88px);line-height:.98;margin:12px 0;color:var(--gold);letter-spacing:1px;text-shadow:0 4px 22px #e2a52c55}
+.subtitle{font-size:clamp(17px,2vw,23px);color:#f2f4fa;margin:18px 0}
+.nepali{font-size:clamp(17px,2vw,21px);line-height:1.8;color:#e9edf7;max-width:620px;border-left:3px solid var(--gold);padding-left:17px;margin:25px 0}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 23px;border-radius:30px;font-weight:750;font-size:14px;transition:.2s}
+.btn-gold{background:linear-gradient(135deg,#ffe69b,#e9ae36);color:#17213a;box-shadow:0 8px 25px #d99c3740}
+.btn-outline{border:1px solid #e8d39a;color:#fff}
+.btn:hover{transform:translateY(-3px)}
+.portrait{justify-self:center;position:relative;width:min(100%,390px);height:480px;display:flex;align-items:flex-end;justify-content:center}
+.portrait:before{content:"";position:absolute;inset:45px 12px 0;border:1px solid #f5c65b88;border-radius:48% 48% 18px 18px;background:linear-gradient(145deg,#ffffff20,#07152e99);box-shadow:0 0 65px #e5b84c22}
+.portrait img{position:relative;z-index:1;max-width:100%;max-height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 15px 30px #0009)}
+.photo-note{position:absolute;z-index:2;bottom:14px;background:#06142edb;border:1px solid #f5c65b88;border-radius:20px;padding:8px 14px;font-size:11px;color:var(--gold2)}
+.badge-line{position:absolute;bottom:0;left:0;width:100%;padding:17px 10px;text-align:center;border-top:1px solid #f5c65b99;background:#06142ee8;color:var(--gold2);font-weight:800;letter-spacing:2px;font-size:clamp(15px,2.3vw,23px)}
+section.content{max-width:1100px;margin:auto;padding:75px 6%}
+.section-label{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:800}
+h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,46px);margin:10px 0 15px}
+.content p{color:var(--muted);line-height:1.9;max-width:760px}
+footer{text-align:center;padding:25px;color:#aebbd2;border-top:1px solid #ffffff20;font-size:13px}
+@media(max-width:800px){
+ nav{display:none}.nav{padding:13px 5%}.hero{min-height:850px;padding-top:110px;padding-bottom:90px}
+ .hero-inner{grid-template-columns:1fr;gap:0}.copy{text-align:center;padding-top:90px}.nepali{margin:22px auto;text-align:left}
+ .actions{justify-content:center}.portrait{height:330px;width:280px;margin-top:10px}.mountain{top:135px;width:115%;right:-25%;height:300px;opacity:.42}
+ .flag-wrap{top:95px;left:4%}.flag-pole{height:115px}.flag{font-size:58px}
+ .badge-line{letter-spacing:1px}
+}
+@media(max-width:420px){.hero{min-height:820px}.copy{padding-top:65px}.eyebrow{font-size:11px;letter-spacing:2px}.portrait{height:285px}.brand{font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="nav">
+  <a class="brand" href="#home"><span class="brand-mark">▲</span><span>DILIP RIMAL<small>OFFICIAL WEBSITE</small></span></a>
+  <nav><a href="#home">Home</a><a href="#about">About Me</a><a href="#journey">My Journey</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+  <span class="lang">🇳🇵 नेपाली | 🇬🇧 English</span>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="mountain" aria-hidden="true"></div>
+ <div class="flag-wrap" aria-label="नेपालको राष्ट्रिय झण्डा"><div class="flag-pole"></div><div class="flag">🇳🇵</div></div>
+ <div class="hero-inner">
+  <div class="copy">
+   <div class="eyebrow">WELCOME TO MY OFFICIAL WEBSITE</div>
+   <div class="proud">Proud to be Nepali</div>
+   <h1>DILIP RIMAL</h1>
+   <div class="subtitle">Dream Big. Work Hard. Achieve More.</div>
+   <p class="nepali">“देश, समाज र राष्ट्रको सेवामा सधैँ सकारात्मक सोच र समर्पणका साथ अघि बढ्ने प्रण।”</p>
+   <div class="actions"><a class="btn btn-gold" href="#about">Explore More&nbsp; →</a><a class="btn btn-outline" href="#contact">✉ Contact Me</a></div>
+  </div>
+  <div class="portrait">
+   <img src="./dilip-rimal.jpg" alt="Dilip Rimal को फोटो" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+   <div class="photo-note" style="display:none">यहाँ dilip-rimal.jpg फोटो राख्नुहोस्</div>
+  </div>
+ </div>
+ <div class="badge-line">🇳🇵 जय नेपाल&nbsp; • &nbsp;जय नेपाली&nbsp; • &nbsp;नेपाल मेरो गौरव 🇳🇵</div>
+</section>
+<section class="content" id="about"><div class="section-label">ABOUT ME</div><h2>मेरो परिचय</h2><p>म Dilip Rimal हुँ। यो मेरो आधिकारिक वेबसाइट हो। यहाँ मेरो परिचय, यात्रा, रुचि, तस्बिर र सम्पर्कसम्बन्धी जानकारी क्रमशः राखिनेछ।</p></section>
+<section class="content" id="journey"><div class="section-label">MY JOURNEY</div><h2>मेरो यात्रा</h2><p>मेरो अनुभव, सिकाइ, उपलब्धि र आगामी लक्ष्यहरू यहाँ प्रस्तुत गरिनेछन्।</p></section>
+<section class="content" id="gallery"><div class="section-label">GALLERY</div><h2>फोटो ग्यालरी</h2><p>तपाईंका छनोटका तस्बिरहरू यहाँ थप्न सकिन्छ।</p></section>
+<section class="content" id="contact"><div class="section-label">GET IN TOUCH</div><h2>सम्पर्क</h2><p>Email: dlprml@gmail.com</p></section>
+</main>
+<footer>© 2026 DILIP RIMAL · Made with pride in Nepal 🇳🇵</footer>
+</body>
+</html>
