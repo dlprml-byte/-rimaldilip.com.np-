@@ -8,6 +8,13 @@
 <meta name="description" content="Dilip Rimal को आधिकारिक व्यक्तिगत वेबसाइट">
 <title>DILIP RIMAL | Official Website</title>
 
+<!-- Admin URL पहिचान: पेज देखिनुअघि नै -->
+<script>
+if(new URLSearchParams(location.search).has("admin")){
+  document.documentElement.classList.add("admin-mode");
+}
+</script>
+
 <style>
 :root{
  --navy:#06142e;
@@ -26,6 +33,7 @@ body{
 a{color:inherit;text-decoration:none}
 button,input,textarea{font:inherit}
 
+/* PUBLIC WEBSITE */
 header{
  position:fixed;z-index:20;top:0;width:100%;
  background:#06142eea;backdrop-filter:blur(12px);
@@ -117,6 +125,7 @@ footer{
 footer span{color:var(--gold)}
 .admin-entry{display:block;margin-top:10px;font-size:11px;color:#8798b5;opacity:.7}
 
+/* ADMIN DESIGN */
 .admin-page{
  min-height:100vh;background:#07152f;padding:35px 15px;
  display:flex;justify-content:center;align-items:center
@@ -138,6 +147,20 @@ footer span{color:var(--gold)}
 .admin-hidden{display:none!important}
 .admin-actions{display:flex;gap:10px;flex-wrap:wrap}
 .admin-subtitle{color:#c5cee0;line-height:1.7}
+
+/* मुख्य सुधार: Admin URL हुँदा सार्वजनिक साइट लुकाउने */
+html.admin-mode #siteHeader,
+html.admin-mode #publicSite,
+html.admin-mode #siteFooter{
+ display:none!important;
+}
+html.admin-mode #adminPage{
+ display:flex!important;
+ min-height:100vh;
+}
+html:not(.admin-mode) #adminPage{
+ display:none!important;
+}
 
 @media(max-width:760px){
  .nav{padding:12px 5%}
@@ -268,6 +291,7 @@ footer span{color:var(--gold)}
  <a class="admin-entry" href="?admin=1">Admin</a>
 </footer>
 
+<!-- ADMIN PAGE -->
 <section id="adminPage" class="admin-page admin-hidden">
  <div class="admin-box">
 
@@ -344,7 +368,6 @@ const SUPABASE_KEY = "sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
 
 const $ = id => document.getElementById(id);
 
-/* Supabase SDK उपलब्ध छ भने मात्र Client बनाउने */
 const supabase = window.supabase?.createClient
  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
     auth: {
@@ -383,18 +406,18 @@ function goHome(){
  location.href = location.pathname;
 }
 
-function showMessage(message, isError=false){
+function showMessage(message,isError=false){
  $("adminMessage").textContent = message;
  $("adminMessage").style.color = isError ? "#ffaaa5" : "#ffd98a";
 }
 
-function showSaveMessage(message, isError=false){
+function showSaveMessage(message,isError=false){
  $("saveMessage").textContent = message;
  $("saveMessage").style.color = isError ? "#ffaaa5" : "#a9f0bc";
 }
 
 function renderContent(c){
- const x = {...DEFAULT_CONTENT, ...(c || {})};
+ const x = {...DEFAULT_CONTENT,...(c || {})};
 
  $("heroName").textContent = x.name || DEFAULT_CONTENT.name;
  $("contactName").textContent = x.name || DEFAULT_CONTENT.name;
@@ -453,7 +476,7 @@ async function loadPublicContent(){
 }
 
 function populateEditor(c){
- const x = {...DEFAULT_CONTENT, ...(c || {})};
+ const x = {...DEFAULT_CONTENT,...(c || {})};
 
  $("editName").value = x.name || "";
  $("editTagline").value = x.tagline || "";
@@ -477,21 +500,18 @@ async function verifyAdmin(user){
   .maybeSingle();
 
  if(error){
-  showMessage(
-   "Admin verification error: " + error.message +
-   " | Code: " + (error.code || "none"),
-   true
-  );
+  showMessage("Admin verification error: "+error.message+
+   " | Code: "+(error.code || "none"),true);
   return false;
  }
 
  if(!data){
-  showMessage("यो User को admin_users मा विवरण भेटिएन। User ID: " + user.id,true);
+  showMessage("यो User को admin_users मा विवरण भेटिएन। User ID: "+user.id,true);
   return false;
  }
 
  if(data.role !== "admin"){
-  showMessage("यो Account को role admin होइन। प्राप्त Role: " + data.role,true);
+  showMessage("यो Account को role admin होइन। प्राप्त Role: "+data.role,true);
   return false;
  }
 
@@ -514,7 +534,7 @@ async function openDashboard(user){
   .maybeSingle();
 
  if(error){
-  showSaveMessage("Content load error: " + error.message,true);
+  showSaveMessage("Content load error: "+error.message,true);
   populateEditor(DEFAULT_CONTENT);
   return;
  }
@@ -529,10 +549,7 @@ async function startAdmin(){
  $("adminPage").classList.remove("admin-hidden");
 
  if(!supabase){
-  showMessage(
-   "Supabase SDK लोड भएन। Internet जाँच गर्नुहोस् वा पेज Refresh गर्नुहोस्।",
-   true
-  );
+  showMessage("Supabase SDK लोड भएन। Internet जाँच गर्नुहोस् वा पेज Refresh गर्नुहोस्।",true);
   return;
  }
 
@@ -542,22 +559,18 @@ async function startAdmin(){
   const {data,error} = await supabase.auth.getSession();
 
   if(error){
-   showMessage("Session error: " + error.message,true);
+   showMessage("Session error: "+error.message,true);
    return;
   }
 
   if(data.session?.user){
    const ok = await verifyAdmin(data.session.user);
    if(ok) await openDashboard(data.session.user);
-   else showMessage(
-    $("adminMessage").textContent || "Admin अनुमति प्रमाणित भएन।",
-    true
-   );
   }else{
    showMessage("कृपया Admin Email र Password राखेर Login गर्नुहोस्।");
   }
  }catch(err){
-  showMessage("Admin सुरु गर्न समस्या भयो: " + err.message,true);
+  showMessage("Admin सुरु गर्न समस्या भयो: "+err.message,true);
  }
 }
 
@@ -582,7 +595,7 @@ $("loginForm").addEventListener("submit",async e=>{
   });
 
   if(error){
-   showMessage("Login error: " + error.message,true);
+   showMessage("Login error: "+error.message,true);
    return;
   }
 
@@ -597,7 +610,7 @@ $("loginForm").addEventListener("submit",async e=>{
    await openDashboard(data.user);
   }
  }catch(err){
-  showMessage("Unexpected error: " + err.message,true);
+  showMessage("Unexpected error: "+err.message,true);
  }finally{
   button.disabled = false;
   button.textContent = "Login";
@@ -639,13 +652,14 @@ $("saveButton").addEventListener("click",async()=>{
   const {error} = await supabase
    .from("site_content")
    .upsert({
-    id: "main",
-    content: content,
-    updated_at: new Date().toISOString()
+    id:"main",
+    content:content,
+    updated_at:new Date().toISOString()
    },{onConflict:"id"});
 
   if(error){
-   showSaveMessage("Save error: " + error.message + " | Code: " + (error.code || "none"),true);
+   showSaveMessage("Save error: "+error.message+
+    " | Code: "+(error.code || "none"),true);
    return;
   }
 
@@ -653,7 +667,7 @@ $("saveButton").addEventListener("click",async()=>{
   showSaveMessage("Website content सफलतापूर्वक Save भयो।");
 
  }catch(err){
-  showSaveMessage("Save error: " + err.message,true);
+  showSaveMessage("Save error: "+err.message,true);
  }finally{
   button.disabled = false;
   button.textContent = "Save Changes";
@@ -673,7 +687,7 @@ $("logoutButton").addEventListener("click",async()=>{
 $("year").textContent = new Date().getFullYear();
 
 /* Page startup */
-if(new URLSearchParams(location.search).has("admin")){
+if(document.documentElement.classList.contains("admin-mode")){
  startAdmin();
 }else{
  loadPublicContent();
