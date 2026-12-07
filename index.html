@@ -1,100 +1,468 @@
+
 <!DOCTYPE html>
 <html lang="ne">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07152f">
-<meta name="description" content="Dilip Rimal को आधिकारिक वेबसाइट — नेपालको राष्ट्रिय गौरव र व्यक्तिगत यात्रा।">
+<meta name="description" content="Dilip Rimal को आधिकारिक वेबसाइट">
 <title>DILIP RIMAL | Official Website</title>
+
 <style>
-:root{--navy:#06142e;--navy2:#0b2450;--gold:#f5c65b;--gold2:#ffe7a3;--white:#f7f8fc;--muted:#c5cee0}
+:root{
+--navy:#06142e;--navy2:#0b2450;
+--gold:#f5c65b;--gold2:#ffe7a3;
+--white:#f7f8fc;--muted:#c5cee0;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--navy);color:var(--white);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}
+body{
+margin:0;background:var(--navy);color:var(--white);
+font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif
+}
 a{color:inherit;text-decoration:none}
-header{position:absolute;z-index:5;top:0;left:0;width:100%;border-bottom:1px solid #ffffff2a;background:#06142ed9;backdrop-filter:blur(12px)}
-.nav{max-width:1200px;margin:auto;padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+header{
+position:absolute;z-index:5;top:0;width:100%;
+border-bottom:1px solid #ffffff2a;
+background:#06142ed9;backdrop-filter:blur(12px)
+}
+.nav{
+max-width:1200px;margin:auto;padding:15px 5%;
+display:flex;align-items:center;justify-content:space-between;gap:20px
+}
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1px}
 .brand-mark{font-size:27px;color:var(--gold)}
-.brand small{display:block;color:var(--gold2);font-size:11px;letter-spacing:2px;font-weight:500}
-nav{display:flex;gap:24px;align-items:center;font-size:14px;color:#e9edf7}
+.brand small{display:block;color:var(--gold2);font-size:11px;letter-spacing:2px}
+nav{display:flex;gap:24px;font-size:14px;color:#e9edf7}
 nav a:hover{color:var(--gold)}
-.lang{border:1px solid #e8c66e88;border-radius:30px;padding:8px 13px;color:var(--gold2);font-size:12px;white-space:nowrap}
-.hero{min-height:760px;position:relative;overflow:hidden;display:flex;align-items:center;padding:125px 5% 70px;background:
- radial-gradient(ellipse at 73% 45%,#244d83 0%,#102d58 32%,transparent 63%),
- linear-gradient(115deg,#06142e 0%,#0b2852 55%,#07152e 100%)}
-.hero:before{content:"";position:absolute;inset:0;background:
- linear-gradient(180deg,transparent 55%,#06142e 100%),
- radial-gradient(ellipse at 50% 10%,#ffffff1a,transparent 45%);pointer-events:none}
-.mountain{position:absolute;right:-4%;top:90px;width:70%;height:430px;opacity:.62;background:linear-gradient(135deg,transparent 34%,#dce9f8 35%,#fff 38%,#5c789d 42%,transparent 43%) 0 0/340px 280px,linear-gradient(45deg,transparent 40%,#eaf2fc 41%,#9fb4ce 45%,transparent 46%) 0 0/430px 300px;clip-path:polygon(0 100%,13% 48%,21% 73%,38% 5%,54% 68%,69% 22%,84% 72%,100% 38%,100% 100%);filter:drop-shadow(0 0 20px #b8d7ff55)}
-.flag-wrap{position:absolute;left:5%;top:125px;display:flex;align-items:flex-start;gap:10px;filter:drop-shadow(0 8px 15px #0008)}
-.flag-pole{height:210px;width:4px;background:linear-gradient(#e9e9e9,#7d8796);border-radius:4px}
-.flag{font-size:105px;line-height:1;transform:rotate(-3deg);transform-origin:left top}
-.hero-inner{position:relative;z-index:2;max-width:1200px;width:100%;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:30px}
+.lang{border:1px solid #e8c66e88;border-radius:30px;padding:8px 13px;color:var(--gold2);font-size:12px}
+.hero{
+min-height:760px;position:relative;overflow:hidden;
+display:flex;align-items:center;padding:125px 5% 70px;
+background:radial-gradient(ellipse at 73% 45%,#244d83 0%,#102d58 32%,transparent 63%),linear-gradient(115deg,#06142e,#0b2852 55%,#07152e)
+}
+.hero:before{
+content:"";position:absolute;inset:0;
+background:linear-gradient(180deg,transparent 55%,#06142e 100%);
+pointer-events:none
+}
+.mountain{
+position:absolute;right:-4%;top:90px;width:70%;height:430px;opacity:.62;
+background:linear-gradient(135deg,transparent 34%,#dce9f8 35%,#fff 38%,#5c789d 42%,transparent 43%) 0 0/340px 280px;
+clip-path:polygon(0 100%,13% 48%,21% 73%,38% 5%,54% 68%,69% 22%,84% 72%,100% 38%,100% 100%)
+}
+.flag-wrap{position:absolute;left:5%;top:125px;display:flex;gap:10px}
+.flag-pole{height:210px;width:4px;background:#ddd}
+.flag{font-size:105px}
+.hero-inner{
+position:relative;z-index:2;max-width:1200px;width:100%;
+margin:auto;display:grid;grid-template-columns:1.15fr .85fr;
+align-items:center;gap:30px
+}
 .copy{max-width:720px;padding-top:65px}
-.eyebrow{color:var(--gold2);font-size:14px;letter-spacing:4px;text-transform:uppercase;font-weight:700}
+.eyebrow{color:var(--gold2);font-size:14px;letter-spacing:4px;font-weight:700}
 .proud{font-family:Georgia,serif;font-style:italic;color:#e7efff;font-size:clamp(24px,3vw,38px);margin:17px 0 8px}
-h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(46px,7vw,88px);line-height:.98;margin:12px 0;color:var(--gold);letter-spacing:1px;text-shadow:0 4px 22px #e2a52c55}
-.subtitle{font-size:clamp(17px,2vw,23px);color:#f2f4fa;margin:18px 0}
-.nepali{font-size:clamp(17px,2vw,21px);line-height:1.8;color:#e9edf7;max-width:620px;border-left:3px solid var(--gold);padding-left:17px;margin:25px 0}
+h1{font-family:Georgia,serif;font-size:clamp(46px,7vw,88px);line-height:.98;margin:12px 0;color:var(--gold)}
+.subtitle{font-size:clamp(17px,2vw,23px);margin:18px 0}
+.nepali{font-size:clamp(17px,2vw,21px);line-height:1.8;color:#e9edf7;border-left:3px solid var(--gold);padding-left:17px;margin:25px 0}
 .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 23px;border-radius:30px;font-weight:750;font-size:14px;transition:.2s}
-.btn-gold{background:linear-gradient(135deg,#ffe69b,#e9ae36);color:#17213a;box-shadow:0 8px 25px #d99c3740}
-.btn-outline{border:1px solid #e8d39a;color:#fff}
-.btn:hover{transform:translateY(-3px)}
-.portrait{justify-self:center;position:relative;width:min(100%,390px);height:480px;display:flex;align-items:flex-end;justify-content:center}
-.portrait:before{content:"";position:absolute;inset:45px 12px 0;border:1px solid #f5c65b88;border-radius:48% 48% 18px 18px;background:linear-gradient(145deg,#ffffff20,#07152e99);box-shadow:0 0 65px #e5b84c22}
-.portrait img{position:relative;z-index:1;max-width:100%;max-height:100%;object-fit:contain;object-position:bottom;filter:drop-shadow(0 15px 30px #0009)}
-.photo-note{position:absolute;z-index:2;bottom:14px;background:#06142edb;border:1px solid #f5c65b88;border-radius:20px;padding:8px 14px;font-size:11px;color:var(--gold2)}
-.badge-line{position:absolute;bottom:0;left:0;width:100%;padding:17px 10px;text-align:center;border-top:1px solid #f5c65b99;background:#06142ee8;color:var(--gold2);font-weight:800;letter-spacing:2px;font-size:clamp(15px,2.3vw,23px)}
+.btn{
+display:inline-flex;align-items:center;justify-content:center;
+min-height:48px;padding:0 23px;border-radius:30px;
+font-weight:750;font-size:14px;cursor:pointer
+}
+.btn-gold{background:linear-gradient(135deg,#ffe69b,#e9ae36);color:#17213a}
+.btn-outline{border:1px solid #e8d39a;color:white;background:transparent}
+.portrait{
+justify-self:center;position:relative;width:min(100%,390px);
+height:480px;display:flex;align-items:flex-end;justify-content:center
+}
+.portrait:before{
+content:"";position:absolute;inset:45px 12px 0;
+border:1px solid #f5c65b88;border-radius:48% 48% 18px 18px;
+background:linear-gradient(145deg,#ffffff20,#07152e99)
+}
+.portrait img{position:relative;z-index:1;max-width:100%;max-height:100%;object-fit:contain}
+.badge-line{
+position:absolute;bottom:0;width:100%;padding:17px 10px;
+text-align:center;border-top:1px solid #f5c65b99;
+background:#06142ee8;color:var(--gold2);font-weight:800;letter-spacing:2px
+}
 section.content{max-width:1100px;margin:auto;padding:75px 6%}
 .section-label{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:800}
 h2{font-family:Georgia,serif;font-size:clamp(30px,4vw,46px);margin:10px 0 15px}
 .content p{color:var(--muted);line-height:1.9;max-width:760px}
-footer{text-align:center;padding:25px;color:#aebbd2;border-top:1px solid #ffffff20;font-size:13px}
-@media(max-width:800px){
- nav{display:none}.nav{padding:13px 5%}.hero{min-height:850px;padding-top:110px;padding-bottom:90px}
- .hero-inner{grid-template-columns:1fr;gap:0}.copy{text-align:center;padding-top:90px}.nepali{margin:22px auto;text-align:left}
- .actions{justify-content:center}.portrait{height:330px;width:280px;margin-top:10px}.mountain{top:135px;width:115%;right:-25%;height:300px;opacity:.42}
- .flag-wrap{top:95px;left:4%}.flag-pole{height:115px}.flag{font-size:58px}
- .badge-line{letter-spacing:1px}
+footer{text-align:center;padding:25px;color:#aebbd2;border-top:1px solid #ffffff20}
+
+/* Admin */
+#adminApp{
+display:none;min-height:100vh;
+background:radial-gradient(circle at top right,#173b69,#06142e 55%);
+padding:35px 15px
 }
-@media(max-width:420px){.hero{min-height:820px}.copy{padding-top:65px}.eyebrow{font-size:11px;letter-spacing:2px}.portrait{height:285px}.brand{font-size:14px}}
+.admin-wrap{max-width:900px;margin:auto}
+.admin-card{
+background:#0b2042;border:1px solid #d5ad4e55;
+border-radius:18px;padding:25px;margin:20px 0;
+box-shadow:0 15px 45px #0005
+}
+.admin-title{color:var(--gold);font-size:27px;font-weight:800}
+.admin-sub{color:#bdcbe0;font-size:13px}
+.field{margin:17px 0}
+.field label{display:block;color:var(--gold2);font-size:13px;margin-bottom:8px}
+.field input,.field textarea{
+width:100%;padding:13px;border:1px solid #526786;
+border-radius:9px;background:#06142e;color:white;
+font:inherit;outline:none
+}
+.field textarea{min-height:95px;resize:vertical}
+.admin-btn{
+background:linear-gradient(135deg,#ffe69b,#e9ae36);
+border:0;color:#17213a;border-radius:9px;padding:13px 20px;
+font-weight:800;cursor:pointer;margin:5px
+}
+.logout{background:#9e3945;color:white}
+#adminMessage{color:#ffe7a3;margin-top:12px;line-height:1.6}
+.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.admin-hidden{display:none}
+@media(max-width:800px){
+nav{display:none}
+.hero{min-height:850px;padding-top:110px;padding-bottom:90px}
+.hero-inner{grid-template-columns:1fr;gap:0}
+.copy{text-align:center;padding-top:90px}
+.nepali{margin:22px auto;text-align:left}
+.actions{justify-content:center}
+.portrait{height:330px;width:280px;margin-top:10px}
+.mountain{top:135px;width:115%;right:-25%;height:300px;opacity:.42}
+.flag-wrap{top:95px;left:4%}
+.flag-pole{height:115px}.flag{font-size:58px}
+.badge-line{letter-spacing:1px}
+}
+@media(max-width:500px){
+.admin-grid{grid-template-columns:1fr}
+.hero{min-height:820px}
+.copy{padding-top:65px}
+.portrait{height:285px}
+}
 </style>
 </head>
+
 <body>
+
+<!-- PUBLIC WEBSITE -->
+<div id="publicApp">
 <header>
- <div class="nav">
-  <a class="brand" href="#home"><span class="brand-mark">▲</span><span>DILIP RIMAL<small>OFFICIAL WEBSITE</small></span></a>
-  <nav><a href="#home">Home</a><a href="#about">About Me</a><a href="#journey">My Journey</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
-  <span class="lang">🇳🇵 नेपाली | 🇬🇧 English</span>
- </div>
+<div class="nav">
+<a class="brand" href="#home">
+<span class="brand-mark">▲</span>
+<span>DILIP RIMAL<small>OFFICIAL WEBSITE</small></span>
+</a>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Me</a>
+<a href="#journey">My Journey</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+<span class="lang">🇳🇵 नेपाली | 🇬🇧 English</span>
+</div>
 </header>
+
 <main>
 <section class="hero" id="home">
- <div class="mountain" aria-hidden="true"></div>
- <div class="flag-wrap" aria-label="नेपालको राष्ट्रिय झण्डा"><div class="flag-pole"></div><div class="flag">🇳🇵</div></div>
- <div class="hero-inner">
-  <div class="copy">
-   <div class="eyebrow">WELCOME TO MY OFFICIAL WEBSITE</div>
-   <div class="proud">Proud to be Nepali</div>
-   <h1>DILIP RIMAL</h1>
-   <div class="subtitle">Dream Big. Work Hard. Achieve More.</div>
-   <p class="nepali">“देश, समाज र राष्ट्रको सेवामा सधैँ सकारात्मक सोच र समर्पणका साथ अघि बढ्ने प्रण।”</p>
-   <div class="actions"><a class="btn btn-gold" href="#about">Explore More&nbsp; →</a><a class="btn btn-outline" href="#contact">✉ Contact Me</a></div>
-  </div>
-  <div class="portrait">
-   <img src="./dilip-rimal.jpg" alt="Dilip Rimal को फोटो" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
-   <div class="photo-note" style="display:none">यहाँ dilip-rimal.jpg फोटो राख्नुहोस्</div>
-  </div>
- </div>
- <div class="badge-line">🇳🇵 जय नेपाल&nbsp; • &nbsp;जय नेपाली&nbsp; • &nbsp;नेपाल मेरो गौरव 🇳🇵</div>
+<div class="mountain"></div>
+<div class="flag-wrap">
+<div class="flag-pole"></div><div class="flag">🇳🇵</div>
+</div>
+
+<div class="hero-inner">
+<div class="copy">
+<div class="eyebrow">WELCOME TO MY OFFICIAL WEBSITE</div>
+<div class="proud">Proud to be Nepali</div>
+<h1 id="heroName">DILIP RIMAL</h1>
+<div class="subtitle" id="heroTagline">Dream Big. Work Hard. Achieve More.</div>
+<p class="nepali" id="heroQuote">“देश, समाज र राष्ट्रको सेवामा सधैँ सकारात्मक सोच र समर्पणका साथ अघि बढ्ने प्रण।”</p>
+<div class="actions">
+<a class="btn btn-gold" href="#about">Explore More →</a>
+<a class="btn btn-outline" href="#contact">✉ Contact Me</a>
+</div>
+</div>
+
+<div class="portrait">
+<img id="heroPhoto" src="./dilip-rimal.jpg" alt="Dilip Rimal">
+</div>
+</div>
+<div class="badge-line">🇳🇵 जय नेपाल • जय नेपाली • नेपाल मेरो गौरव 🇳🇵</div>
 </section>
-<section class="content" id="about"><div class="section-label">ABOUT ME</div><h2>मेरो परिचय</h2><p>म Dilip Rimal हुँ। यो मेरो आधिकारिक वेबसाइट हो। यहाँ मेरो परिचय, यात्रा, रुचि, तस्बिर र सम्पर्कसम्बन्धी जानकारी क्रमशः राखिनेछ।</p></section>
-<section class="content" id="journey"><div class="section-label">MY JOURNEY</div><h2>मेरो यात्रा</h2><p>मेरो अनुभव, सिकाइ, उपलब्धि र आगामी लक्ष्यहरू यहाँ प्रस्तुत गरिनेछन्।</p></section>
-<section class="content" id="gallery"><div class="section-label">GALLERY</div><h2>फोटो ग्यालरी</h2><p>तपाईंका छनोटका तस्बिरहरू यहाँ थप्न सकिन्छ।</p></section>
-<section class="content" id="contact"><div class="section-label">GET IN TOUCH</div><h2>सम्पर्क</h2><p>Email: dlprml@gmail.com</p></section>
+
+<section class="content" id="about">
+<div class="section-label">ABOUT ME</div>
+<h2>मेरो परिचय</h2>
+<p id="aboutText">म Dilip Rimal हुँ। यो मेरो आधिकारिक वेबसाइट हो। यहाँ मेरो परिचय, यात्रा, रुचि, तस्बिर र सम्पर्कसम्बन्धी जानकारी क्रमशः राखिनेछ।</p>
+</section>
+
+<section class="content" id="journey">
+<div class="section-label">MY JOURNEY</div>
+<h2>मेरो यात्रा</h2>
+<p id="journeyText">मेरो अनुभव, सिकाइ, उपलब्धि र आगामी लक्ष्यहरू यहाँ प्रस्तुत गरिनेछन्।</p>
+</section>
+
+<section class="content" id="gallery">
+<div class="section-label">GALLERY</div>
+<h2>फोटो ग्यालरी</h2>
+<p id="galleryText">तपाईंका छनोटका तस्बिरहरू यहाँ थप्न सकिन्छ।</p>
+</section>
+
+<section class="content" id="contact">
+<div class="section-label">GET IN TOUCH</div>
+<h2>सम्पर्क</h2>
+<p>Email: <span id="contactEmail">dlprml@gmail.com</span></p>
+</section>
 </main>
 <footer>© 2026 DILIP RIMAL · Made with pride in Nepal 🇳🇵</footer>
+</div>
+
+<!-- PRIVATE ADMIN APP -->
+<div id="adminApp">
+<div class="admin-wrap">
+
+<div class="admin-card">
+<div class="admin-title">▲ DILIP RIMAL</div>
+<div class="admin-sub">SECURE ADMIN CONTROL CENTER</div>
+</div>
+
+<div class="admin-card" id="loginCard">
+<h2>Admin Login</h2>
+<p class="admin-sub">Authorized administrator only</p>
+
+<form id="loginForm">
+<div class="field">
+<label>Email Address</label>
+<input type="email" id="email" value="dlprml@gmail.com" required autocomplete="username">
+</div>
+<div class="field">
+<label>Password</label>
+<input type="password" id="password" required autocomplete="current-password">
+</div>
+<button class="admin-btn" type="submit">Secure Login →</button>
+</form>
+<div id="adminMessage" role="status"></div>
+</div>
+
+<div class="admin-card admin-hidden" id="dashboard">
+<div class="admin-title">Welcome, Administrator</div>
+<p class="admin-sub">Website Content Management</p>
+
+<div class="admin-grid">
+<div class="field">
+<label>Website Name</label>
+<input id="editName">
+</div>
+<div class="field">
+<label>Tagline</label>
+<input id="editTagline">
+</div>
+</div>
+
+<div class="field">
+<label>Hero Quote</label>
+<textarea id="editQuote"></textarea>
+</div>
+<div class="field">
+<label>About Me</label>
+<textarea id="editAbout"></textarea>
+</div>
+<div class="field">
+<label>My Journey</label>
+<textarea id="editJourney"></textarea>
+</div>
+<div class="field">
+<label>Gallery Description</label>
+<textarea id="editGallery"></textarea>
+</div>
+<div class="field">
+<label>Contact Email</label>
+<input type="email" id="editEmail">
+</div>
+
+<button class="admin-btn" id="saveButton">Save Website Changes</button>
+<button class="admin-btn logout" id="logoutButton">Logout</button>
+<div id="saveMessage" role="status"></div>
+</div>
+
+</div>
+</div>
+
+<script type="module">
+import { createClient }
+from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+const SUPABASE_URL =
+"https://ncaxrapzirqlpfoptsrm.supabase.co";
+
+const SUPABASE_KEY =
+"sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
+
+const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+
+const $ = id => document.getElementById(id);
+
+const defaults = {
+name:"DILIP RIMAL",
+tagline:"Dream Big. Work Hard. Achieve More.",
+quote:"“देश, समाज र राष्ट्रको सेवामा सधैँ सकारात्मक सोच र समर्पणका साथ अघि बढ्ने प्रण।”",
+about:"म Dilip Rimal हुँ। यो मेरो आधिकारिक वेबसाइट हो। यहाँ मेरो परिचय, यात्रा, रुचि, तस्बिर र सम्पर्कसम्बन्धी जानकारी क्रमशः राखिनेछ।",
+journey:"मेरो अनुभव, सिकाइ, उपलब्धि र आगामी लक्ष्यहरू यहाँ प्रस्तुत गरिनेछन्।",
+gallery:"तपाईंका छनोटका तस्बिरहरू यहाँ थप्न सकिन्छ।",
+email:"dlprml@gmail.com"
+};
+
+function render(data){
+$("heroName").textContent=data.name;
+$("heroTagline").textContent=data.tagline;
+$("heroQuote").textContent=data.quote;
+$("aboutText").textContent=data.about;
+$("journeyText").textContent=data.journey;
+$("galleryText").textContent=data.gallery;
+$("contactEmail").textContent=data.email;
+}
+
+async function loadPublicContent(){
+const {data,error}=await supabase
+.from("site_content")
+.select("content")
+.eq("id","homepage")
+.maybeSingle();
+
+if(!error && data?.content){
+render({...defaults,...data.content});
+}
+}
+
+function fillEditor(data){
+$("editName").value=data.name;
+$("editTagline").value=data.tagline;
+$("editQuote").value=data.quote;
+$("editAbout").value=data.about;
+$("editJourney").value=data.journey;
+$("editGallery").value=data.gallery;
+$("editEmail").value=data.email;
+}
+
+function editorData(){
+return {
+name:$("editName").value.trim(),
+tagline:$("editTagline").value.trim(),
+quote:$("editQuote").value.trim(),
+about:$("editAbout").value.trim(),
+journey:$("editJourney").value.trim(),
+gallery:$("editGallery").value.trim(),
+email:$("editEmail").value.trim()
+};
+}
+
+async function verifyAdmin(user){
+const {data,error}=await supabase
+.from("admin_users")
+.select("role")
+.eq("id",user.id)
+.maybeSingle();
+
+if(error || data?.role!=="admin"){
+await supabase.auth.signOut();
+$("adminMessage").textContent=
+"यो Account लाई Admin अनुमति छैन।";
+return false;
+}
+return true;
+}
+
+async function openDashboard(user){
+const valid=await verifyAdmin(user);
+if(!valid)return;
+
+$("loginCard").classList.add("admin-hidden");
+$("dashboard").classList.remove("admin-hidden");
+
+const {data}=await supabase
+.from("site_content")
+.select("content")
+.eq("id","homepage")
+.maybeSingle();
+
+const current={...defaults,...(data?.content || {})};
+fillEditor(current);
+}
+
+$("loginForm").addEventListener("submit",async e=>{
+e.preventDefault();
+$("adminMessage").textContent="Login जाँच हुँदैछ...";
+
+const {data,error}=await supabase.auth.signInWithPassword({
+email:$("email").value.trim(),
+password:$("password").value
+});
+
+if(error){
+$("adminMessage").textContent="Login असफल भयो। Email वा Password जाँच गर्नुहोस्।";
+return;
+}
+
+await openDashboard(data.user);
+});
+
+$("saveButton").addEventListener("click",async()=>{
+$("saveMessage").textContent="Saving...";
+
+const {data:{user}}=await supabase.auth.getUser();
+
+if(!user || !(await verifyAdmin(user))){
+$("saveMessage").textContent="Admin verification failed.";
+return;
+}
+
+const content=editorData();
+
+const {error}=await supabase
+.from("site_content")
+.upsert({
+id:"homepage",
+content,
+updated_at:new Date().toISOString()
+},{onConflict:"id"});
+
+if(error){
+$("saveMessage").textContent="Save Error: "+error.message;
+return;
+}
+
+render(content);
+$("saveMessage").textContent=
+"✓ Website Successfully Updated!";
+});
+
+$("logoutButton").addEventListener("click",async()=>{
+await supabase.auth.signOut();
+location.href=location.pathname;
+});
+
+async function start(){
+await loadPublicContent();
+
+if(location.search.includes("admin")){
+$("publicApp").style.display="none";
+$("adminApp").style.display="block";
+
+const {data:{session}}=await supabase.auth.getSession();
+
+if(session){
+await openDashboard(session.user);
+}
+}
+}
+
+start();
+</script>
+
 </body>
 </html>
