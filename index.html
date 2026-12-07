@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ne">
 <head>
@@ -6,228 +7,678 @@
 <meta name="theme-color" content="#07152f">
 <meta name="description" content="Dilip Rimal को आधिकारिक व्यक्तिगत वेबसाइट">
 <title>DILIP RIMAL | Official Website</title>
+
 <style>
-:root{--navy:#06142e;--navy2:#0c2853;--gold:#f5c65b;--gold2:#ffe6a0;--white:#f7f8fc;--muted:#c5cee0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--white);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}
-header{position:fixed;z-index:20;top:0;width:100%;background:#06142eea;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff20}
-.nav{max-width:1200px;margin:auto;padding:13px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.brand{font-weight:900;letter-spacing:1px;color:var(--gold);font-size:20px}.brand small{display:block;color:#fff;font-size:10px;letter-spacing:2px}
-nav{display:flex;gap:22px;font-size:14px;color:#e9edf7}nav a:hover{color:var(--gold)}.menu-btn{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:8px;padding:7px 11px}
-.hero{min-height:760px;position:relative;overflow:hidden;display:flex;align-items:center;padding:125px 5% 75px;background:radial-gradient(ellipse at 75% 40%,#315887 0%,#102d58 34%,transparent 65%),linear-gradient(115deg,#06142e,#0b2852 55%,#07152e)}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#06142e 100%)}
-.mountain{position:absolute;right:-5%;top:130px;width:75%;height:430px;opacity:.55;background:linear-gradient(135deg,#eaf2ff 0%,#839ab9 40%,#263f66 70%);clip-path:polygon(0 100%,13% 48%,21% 73%,38% 5%,54% 68%,69% 22%,84% 72%,100% 38%,100% 100%)}
+:root{
+ --navy:#06142e;
+ --navy2:#0c2853;
+ --gold:#f5c65b;
+ --gold2:#ffe6a0;
+ --white:#f7f8fc;
+ --muted:#c5cee0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--navy);color:var(--white);
+ font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif
+}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+
+header{
+ position:fixed;z-index:20;top:0;width:100%;
+ background:#06142eea;backdrop-filter:blur(12px);
+ border-bottom:1px solid #ffffff20
+}
+.nav{
+ max-width:1200px;margin:auto;padding:13px 5%;
+ display:flex;align-items:center;justify-content:space-between;gap:15px
+}
+.brand{font-weight:900;letter-spacing:1px;color:var(--gold);font-size:20px}
+.brand small{display:block;color:#fff;font-size:10px;letter-spacing:2px}
+nav{display:flex;gap:22px;font-size:14px;color:#e9edf7}
+nav a:hover{color:var(--gold)}
+.menu-btn{
+ display:none;background:none;border:1px solid #ffffff55;
+ color:white;border-radius:8px;padding:7px 11px
+}
+
+.hero{
+ min-height:760px;position:relative;overflow:hidden;
+ display:flex;align-items:center;padding:125px 5% 75px;
+ background:radial-gradient(ellipse at 75% 40%,#315887 0%,#102d58 34%,transparent 65%),
+ linear-gradient(115deg,#06142e,#0b2852 55%,#07152e)
+}
+.hero:before{
+ content:"";position:absolute;inset:0;
+ background:linear-gradient(180deg,transparent 55%,#06142e 100%)
+}
+.mountain{
+ position:absolute;right:-5%;top:130px;width:75%;height:430px;
+ opacity:.55;background:linear-gradient(135deg,#eaf2ff 0%,#839ab9 40%,#263f66 70%);
+ clip-path:polygon(0 100%,13% 48%,21% 73%,38% 5%,54% 68%,69% 22%,84% 72%,100% 38%,100% 100%)
+}
 .flag{position:absolute;left:5%;top:110px;font-size:75px;filter:drop-shadow(0 5px 10px #0008)}
-.hero-inner{position:relative;z-index:2;max-width:1150px;width:100%;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:13px;font-weight:800}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:15px 0}.hero h1 span{color:var(--gold)}.hero p{color:#d8e1f2;font-size:17px;line-height:1.9;max-width:600px}
+.hero-inner{
+ position:relative;z-index:2;max-width:1150px;width:100%;margin:auto;
+ display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px
+}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:13px;font-weight:800}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:15px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#d8e1f2;font-size:17px;line-height:1.9;max-width:600px}
 .quote{border-left:3px solid var(--gold);padding-left:15px;color:var(--gold2);font-style:italic}
-.btn{display:inline-block;border:1px solid var(--gold);background:var(--gold);color:#10203b;padding:12px 23px;border-radius:30px;font-weight:800;margin:10px 8px 0 0;cursor:pointer}.btn.outline{background:transparent;color:var(--gold)}
-.profile{width:min(100%,350px);aspect-ratio:1/1;border-radius:50%;border:5px solid var(--gold);padding:8px;margin:auto;background:#ffffff18;box-shadow:0 20px 60px #0007}.profile img{width:100%;height:100%;object-fit:cover;border-radius:50%}
-.section{padding:85px 5%;max-width:1200px;margin:auto}.section-title{text-align:center;margin-bottom:40px}.section-title small{color:var(--gold);letter-spacing:3px;font-weight:800}.section-title h2{font-size:35px;margin:10px 0}.section-title p{color:var(--muted)}
-.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.panel{background:linear-gradient(145deg,#102b52,#091a37);border:1px solid #ffffff18;border-radius:18px;padding:28px;box-shadow:0 15px 35px #0002}.panel h3{color:var(--gold);margin-top:0}.panel p{color:var(--muted);line-height:1.9;white-space:pre-line}
-.timeline{display:grid;gap:15px}.timeline-item{border-left:2px solid var(--gold);padding:5px 0 5px 20px}.timeline-item h3{color:var(--gold);margin:0 0 8px}.timeline-item p{color:var(--muted);margin:0;line-height:1.8}
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-card{min-height:180px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#173c6c,#0a1a35);border:1px solid #ffffff20;display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:22px;font-weight:800}
-.contact-item{padding:13px 0;border-bottom:1px solid #ffffff20;color:var(--muted)}.contact-item strong{color:var(--gold);display:block;margin-bottom:5px}
-footer{text-align:center;padding:30px 15px;background:#030c1c;color:#aebbd0;border-top:1px solid #ffffff18}footer span{color:var(--gold)}.admin-entry{display:block;margin-top:10px;font-size:11px;color:#60718e;opacity:.5}
-.admin-page{min-height:100vh;background:#07152f;padding:35px 15px;display:flex;justify-content:center;align-items:center}.admin-box{width:100%;max-width:650px;background:#10264a;border:1px solid #d9ad4e66;border-radius:18px;padding:25px;box-shadow:0 20px 60px #0006}.admin-box h2{color:var(--gold);margin-top:0}
-.field{margin:14px 0}.field label{display:block;margin-bottom:7px;color:#dce5f4}.field input,.field textarea{width:100%;padding:12px;border-radius:9px;border:1px solid #ffffff35;background:#07152f;color:white;outline:none}.field textarea{min-height:90px;resize:vertical}
-.admin-message{font-size:13px;line-height:1.7;color:#ffd98a;overflow-wrap:anywhere}.admin-hidden{display:none!important}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
-@media(max-width:760px){.nav{padding:12px 5%}.menu-btn{display:block}nav{display:none;position:absolute;top:58px;left:0;right:0;padding:18px;background:#07152f;flex-direction:column;gap:17px}nav.show{display:flex}.hero{min-height:auto;padding-top:145px}.hero-inner{grid-template-columns:1fr;text-align:center}.hero p{margin-left:auto;margin-right:auto}.quote{border-left:0;border-top:2px solid var(--gold);padding:12px 0}.profile{width:240px;grid-row:1}.flag{top:78px;font-size:48px}.mountain{top:150px;width:100%;height:300px}.about-grid,.contact-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr}.section{padding:65px 5%}}
-@media(max-width:400px){.gallery-grid{grid-template-columns:1fr}}
+.btn{
+ display:inline-block;border:1px solid var(--gold);background:var(--gold);
+ color:#10203b;padding:12px 23px;border-radius:30px;
+ font-weight:800;margin:10px 8px 0 0;cursor:pointer
+}
+.btn.outline{background:transparent;color:var(--gold)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.profile{
+ width:min(100%,350px);aspect-ratio:1/1;border-radius:50%;
+ border:5px solid var(--gold);padding:8px;margin:auto;
+ background:#ffffff18;box-shadow:0 20px 60px #0007
+}
+.profile img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+
+.section{padding:85px 5%;max-width:1200px;margin:auto}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title small{color:var(--gold);letter-spacing:3px;font-weight:800}
+.section-title h2{font-size:35px;margin:10px 0}
+.section-title p{color:var(--muted)}
+.about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.panel{
+ background:linear-gradient(145deg,#102b52,#091a37);
+ border:1px solid #ffffff18;border-radius:18px;padding:28px;
+ box-shadow:0 15px 35px #0002
+}
+.panel h3{color:var(--gold);margin-top:0}
+.panel p{color:var(--muted);line-height:1.9;white-space:pre-line}
+.timeline{display:grid;gap:15px}
+.timeline-item{border-left:2px solid var(--gold);padding:5px 0 5px 20px}
+.timeline-item h3{color:var(--gold);margin:0 0 8px}
+.timeline-item p{color:var(--muted);margin:0;line-height:1.8}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-card{
+ min-height:180px;border-radius:16px;overflow:hidden;
+ background:linear-gradient(135deg,#173c6c,#0a1a35);
+ border:1px solid #ffffff20;display:flex;align-items:center;
+ justify-content:center;color:var(--gold);font-size:22px;font-weight:800;
+ padding:15px;text-align:center
+}
+.contact-item{padding:13px 0;border-bottom:1px solid #ffffff20;color:var(--muted)}
+.contact-item strong{color:var(--gold);display:block;margin-bottom:5px}
+footer{
+ text-align:center;padding:30px 15px;background:#030c1c;
+ color:#aebbd0;border-top:1px solid #ffffff18
+}
+footer span{color:var(--gold)}
+.admin-entry{display:block;margin-top:10px;font-size:11px;color:#8798b5;opacity:.7}
+
+.admin-page{
+ min-height:100vh;background:#07152f;padding:35px 15px;
+ display:flex;justify-content:center;align-items:center
+}
+.admin-box{
+ width:100%;max-width:650px;background:#10264a;
+ border:1px solid #d9ad4e66;border-radius:18px;padding:25px;
+ box-shadow:0 20px 60px #0006
+}
+.admin-box h2{color:var(--gold);margin-top:0}
+.field{margin:14px 0}
+.field label{display:block;margin-bottom:7px;color:#dce5f4}
+.field input,.field textarea{
+ width:100%;padding:12px;border-radius:9px;
+ border:1px solid #ffffff35;background:#07152f;color:white;outline:none
+}
+.field textarea{min-height:90px;resize:vertical}
+.admin-message{font-size:13px;line-height:1.7;color:#ffd98a;overflow-wrap:anywhere}
+.admin-hidden{display:none!important}
+.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+.admin-subtitle{color:#c5cee0;line-height:1.7}
+
+@media(max-width:760px){
+ .nav{padding:12px 5%}
+ .menu-btn{display:block}
+ nav{
+  display:none;position:absolute;top:58px;left:0;right:0;
+  padding:18px;background:#07152f;flex-direction:column;gap:17px
+ }
+ nav.show{display:flex}
+ .hero{min-height:auto;padding-top:145px}
+ .hero-inner{grid-template-columns:1fr;text-align:center}
+ .hero p{margin-left:auto;margin-right:auto}
+ .quote{border-left:0;border-top:2px solid var(--gold);padding:12px 0}
+ .profile{width:240px;grid-row:1}
+ .flag{top:78px;font-size:48px}
+ .mountain{top:150px;width:100%;height:300px}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr}
+ .section{padding:65px 5%}
+}
+@media(max-width:400px){
+ .gallery-grid{grid-template-columns:1fr}
+}
 </style>
 </head>
-<body>
-<header id="siteHeader"><div class="nav">
-<a class="brand" href="#home">DILIP RIMAL<small>OFFICIAL WEBSITE</small></a>
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
-<nav id="mainNav"><a href="#home" onclick="closeMenu()">गृहपृष्ठ</a><a href="#about" onclick="closeMenu()">मेरो बारेमा</a><a href="#journey" onclick="closeMenu()">मेरो यात्रा</a><a href="#gallery" onclick="closeMenu()">ग्यालरी</a><a href="#contact" onclick="closeMenu()">सम्पर्क</a></nav>
-</div></header>
-<main id="publicSite">
-<section class="hero" id="home"><div class="flag">🇳🇵</div><div class="mountain"></div><div class="hero-inner">
-<div><div class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</div><h1>नमस्कार,<br>म <span id="heroName">Dilip Rimal</span></h1><p id="heroTagline">सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।</p><div class="quote" id="heroQuote">“जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।”</div><a class="btn" href="#about">मेरो बारेमा</a><a class="btn outline" href="#contact">सम्पर्क गर्नुहोस्</a></div>
-<div class="profile"><img id="heroPhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal" onerror="this.alt='Photo file dilip_rimal.jpg not found';this.style.opacity='.25'"></div>
-</div></section>
-<section class="section" id="about"><div class="section-title"><small>ABOUT ME</small><h2>मेरो बारेमा</h2><p>मेरो परिचय र सोच</p></div><div class="about-grid">
-<div class="panel"><h3>म को हुँ?</h3><p id="aboutText">म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।</p></div>
-<div class="panel"><h3>मेरो सोच</h3><p>सफलता एकै दिनमा प्राप्त हुँदैन। निरन्तर प्रयास, इमानदारी र धैर्यले मानिसलाई आफ्नो लक्ष्यसम्म पुर्‍याउँछ।</p></div>
-</div></section>
-<section class="section" id="journey"><div class="section-title"><small>MY JOURNEY</small><h2>मेरो यात्रा</h2><p>जीवनका अनुभव र अगाडिका लक्ष्यहरू</p></div><div class="panel"><div class="timeline" id="journeyList">
-<div class="timeline-item"><h3>मेरो सुरुवात</h3><p>नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।</p></div>
-<div class="timeline-item"><h3>नयाँ अनुभव</h3><p>हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।</p></div>
-<div class="timeline-item"><h3>भविष्यको लक्ष्य</h3><p>नयाँ सीप, नयाँ अवसर र सकारात्मक परिवर्तनतर्फ अगाडि बढ्ने लक्ष्य।</p></div>
-</div></div></section>
-<section class="section" id="gallery"><div class="section-title"><small>MY GALLERY</small><h2>फोटो ग्यालरी</h2><p>मेरा सम्झना र विशेष क्षणहरू</p></div><div class="gallery-grid" id="galleryList"><div class="gallery-card">🇳🇵 नेपाल</div><div class="gallery-card">✦ सम्झनाहरू</div><div class="gallery-card">✦ नयाँ यात्रा</div></div></section>
-<section class="section" id="contact"><div class="section-title"><small>GET IN TOUCH</small><h2>सम्पर्क</h2><p>मसँग सम्पर्क गर्न सक्नुहुन्छ</p></div><div class="contact-grid">
-<div class="panel"><h3>सम्पर्क विवरण</h3><div class="contact-item"><strong>नाम</strong><span id="contactName">Dilip Rimal</span></div><div class="contact-item"><strong>इमेल</strong><a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a></div><div class="contact-item"><strong>देश</strong>नेपाल 🇳🇵</div></div>
-<div class="panel"><h3>मेरो सन्देश</h3><p>सम्पर्क तथा सुझावका लागि इमेल पठाउन सक्नुहुन्छ। धन्यवाद!</p><a class="btn" id="emailButton" href="mailto:dlprml@gmail.com">इमेल पठाउनुहोस्</a></div>
-</div></section>
-</main>
-<footer id="siteFooter"><p>© <span id="year"></span> <span>Dilip Rimal</span>. All Rights Reserved.</p><p>Made with ❤️ in Nepal 🇳🇵</p><a class="admin-entry" href="?admin">Admin</a></footer>
 
-<section id="adminPage" class="admin-page admin-hidden"><div class="admin-box">
-<div id="loginPanel"><h2>🔐 Admin Login</h2><p style="color:#c5cee0">Authorized administrator only</p>
-<form id="loginForm"><div class="field"><label>Admin Email</label><input id="adminEmail" type="email" value="dlprml@gmail.com" required autocomplete="username"></div>
-<div class="field"><label>Password</label><input id="adminPassword" type="password" required autocomplete="current-password"></div>
-<button class="btn" type="submit" id="loginButton">Login</button><button class="btn outline" type="button" onclick="goHome()">Website हेर्नुहोस्</button></form><p id="adminMessage" class="admin-message"></p></div>
-<div id="dashboardPanel" class="admin-hidden"><h2>⚙️ Website Admin Dashboard</h2><p style="color:#c5cee0">Admin: <span id="adminIdentity"></span></p>
-<div class="field"><label>Website Name</label><input id="editName"></div>
-<div class="field"><label>Tagline</label><textarea id="editTagline"></textarea></div>
-<div class="field"><label>Quote</label><textarea id="editQuote"></textarea></div>
-<div class="field"><label>About Me</label><textarea id="editAbout"></textarea></div>
-<div class="field"><label>Journey (प्रत्येक लाइन एउटा नयाँ बुँदा)</label><textarea id="editJourney"></textarea></div>
-<div class="field"><label>Gallery (प्रत्येक लाइन एउटा बुँदा)</label><textarea id="editGallery"></textarea></div>
-<div class="field"><label>Contact Email</label><input id="editEmail" type="email"></div>
-<div class="admin-actions"><button class="btn" type="button" id="saveButton">Save Changes</button><button class="btn outline" type="button" onclick="goHome()">Website हेर्नुहोस्</button><button class="btn outline" type="button" id="logoutButton">Logout</button></div>
-<p id="saveMessage" class="admin-message"></p></div>
-</div></section>
+<body>
+
+<header id="siteHeader">
+ <div class="nav">
+  <a class="brand" href="#home">DILIP RIMAL<small>OFFICIAL WEBSITE</small></a>
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+  <nav id="mainNav">
+   <a href="#home" onclick="closeMenu()">गृहपृष्ठ</a>
+   <a href="#about" onclick="closeMenu()">मेरो बारेमा</a>
+   <a href="#journey" onclick="closeMenu()">मेरो यात्रा</a>
+   <a href="#gallery" onclick="closeMenu()">ग्यालरी</a>
+   <a href="#contact" onclick="closeMenu()">सम्पर्क</a>
+  </nav>
+ </div>
+</header>
+
+<main id="publicSite">
+
+<section class="hero" id="home">
+ <div class="flag">🇳🇵</div>
+ <div class="mountain"></div>
+ <div class="hero-inner">
+  <div>
+   <div class="eyebrow">WELCOME TO MY PERSONAL WEBSITE</div>
+   <h1>नमस्कार,<br>म <span id="heroName">Dilip Rimal</span></h1>
+   <p id="heroTagline">सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।</p>
+   <div class="quote" id="heroQuote">“जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।”</div>
+   <a class="btn" href="#about">मेरो बारेमा</a>
+   <a class="btn outline" href="#contact">सम्पर्क गर्नुहोस्</a>
+  </div>
+  <div class="profile">
+   <img id="heroPhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal"
+   onerror="this.alt='Photo file dilip_rimal.jpg not found';this.style.opacity='.25'">
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="section-title">
+  <small>ABOUT ME</small><h2>मेरो बारेमा</h2><p>मेरो परिचय र सोच</p>
+ </div>
+ <div class="about-grid">
+  <div class="panel">
+   <h3>म को हुँ?</h3>
+   <p id="aboutText">म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।</p>
+  </div>
+  <div class="panel">
+   <h3>मेरो सोच</h3>
+   <p>सफलता एकै दिनमा प्राप्त हुँदैन। निरन्तर प्रयास, इमानदारी र धैर्यले मानिसलाई आफ्नो लक्ष्यसम्म पुर्‍याउँछ।</p>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="journey">
+ <div class="section-title">
+  <small>MY JOURNEY</small><h2>मेरो यात्रा</h2><p>जीवनका अनुभव र अगाडिका लक्ष्यहरू</p>
+ </div>
+ <div class="panel">
+  <div class="timeline" id="journeyList">
+   <div class="timeline-item"><h3>मेरो सुरुवात</h3><p>नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।</p></div>
+   <div class="timeline-item"><h3>नयाँ अनुभव</h3><p>हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।</p></div>
+   <div class="timeline-item"><h3>भविष्यको लक्ष्य</h3><p>नयाँ सीप, नयाँ अवसर र सकारात्मक परिवर्तनतर्फ अगाडि बढ्ने लक्ष्य।</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="gallery">
+ <div class="section-title">
+  <small>MY GALLERY</small><h2>फोटो ग्यालरी</h2><p>मेरा सम्झना र विशेष क्षणहरू</p>
+ </div>
+ <div class="gallery-grid" id="galleryList">
+  <div class="gallery-card">🇳🇵 नेपाल</div>
+  <div class="gallery-card">✦ सम्झनाहरू</div>
+  <div class="gallery-card">✦ नयाँ यात्रा</div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="section-title">
+  <small>GET IN TOUCH</small><h2>सम्पर्क</h2><p>मसँग सम्पर्क गर्न सक्नुहुन्छ</p>
+ </div>
+ <div class="contact-grid">
+  <div class="panel">
+   <h3>सम्पर्क विवरण</h3>
+   <div class="contact-item"><strong>नाम</strong><span id="contactName">Dilip Rimal</span></div>
+   <div class="contact-item"><strong>इमेल</strong><a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a></div>
+   <div class="contact-item"><strong>देश</strong>नेपाल 🇳🇵</div>
+  </div>
+  <div class="panel">
+   <h3>मेरो सन्देश</h3>
+   <p>सम्पर्क तथा सुझावका लागि इमेल पठाउन सक्नुहुन्छ। धन्यवाद!</p>
+   <a class="btn" id="emailButton" href="mailto:dlprml@gmail.com">इमेल पठाउनुहोस्</a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer id="siteFooter">
+ <p>© <span id="year"></span> <span>Dilip Rimal</span>. All Rights Reserved.</p>
+ <p>Made with ❤️ in Nepal 🇳🇵</p>
+ <a class="admin-entry" href="?admin=1">Admin</a>
+</footer>
+
+<section id="adminPage" class="admin-page admin-hidden">
+ <div class="admin-box">
+
+  <div id="loginPanel">
+   <h2>🔐 Admin Login</h2>
+   <p class="admin-subtitle">Authorized administrator only</p>
+
+   <form id="loginForm">
+    <div class="field">
+     <label>Admin Email</label>
+     <input id="adminEmail" type="email" value="dlprml@gmail.com" required autocomplete="username">
+    </div>
+    <div class="field">
+     <label>Password</label>
+     <input id="adminPassword" type="password" required autocomplete="current-password">
+    </div>
+    <button class="btn" type="submit" id="loginButton">Login</button>
+    <button class="btn outline" type="button" onclick="goHome()">Website हेर्नुहोस्</button>
+   </form>
+   <p id="adminMessage" class="admin-message"></p>
+  </div>
+
+  <div id="dashboardPanel" class="admin-hidden">
+   <h2>⚙️ Website Admin Dashboard</h2>
+   <p class="admin-subtitle">Admin: <span id="adminIdentity"></span></p>
+
+   <div class="field">
+    <label>Website Name</label>
+    <input id="editName">
+   </div>
+   <div class="field">
+    <label>Tagline</label>
+    <textarea id="editTagline"></textarea>
+   </div>
+   <div class="field">
+    <label>Quote</label>
+    <textarea id="editQuote"></textarea>
+   </div>
+   <div class="field">
+    <label>About Me</label>
+    <textarea id="editAbout"></textarea>
+   </div>
+   <div class="field">
+    <label>Journey (प्रत्येक लाइन एउटा नयाँ बुँदा)</label>
+    <textarea id="editJourney"></textarea>
+   </div>
+   <div class="field">
+    <label>Gallery (प्रत्येक लाइन एउटा बुँदा)</label>
+    <textarea id="editGallery"></textarea>
+   </div>
+   <div class="field">
+    <label>Contact Email</label>
+    <input id="editEmail" type="email">
+   </div>
+
+   <div class="admin-actions">
+    <button class="btn" type="button" id="saveButton">Save Changes</button>
+    <button class="btn outline" type="button" onclick="goHome()">Website हेर्नुहोस्</button>
+    <button class="btn outline" type="button" id="logoutButton">Logout</button>
+   </div>
+   <p id="saveMessage" class="admin-message"></p>
+  </div>
+
+ </div>
+</section>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
-const SUPABASE_URL="https://ncaxrapzirqlpfoptsrm.supabase.co";
-const SUPABASE_KEY="sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
-const supabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{
-  auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}
-});
-const $=id=>document.getElementById(id);
-const DEFAULT_CONTENT={
- name:"Dilip Rimal",
- tagline:"सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।",
- quote:"“जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।”",
- about:"म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।",
- journey:["मेरो सुरुवात|नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।","नयाँ अनुभव|हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।","भविष्यको लक्ष्य|नयाँ सीप, नयाँ अवसर र सकारात्मक परिवर्तनतर्फ अगाडि बढ्ने लक्ष्य।"],
- gallery:["🇳🇵 नेपाल","✦ सम्झनाहरू","✦ नयाँ यात्रा"],
- email:"dlprml@gmail.com"
+"use strict";
+
+const SUPABASE_URL = "https://ncaxrapzirqlpfoptsrm.supabase.co";
+const SUPABASE_KEY = "sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
+
+const $ = id => document.getElementById(id);
+
+/* Supabase SDK उपलब्ध छ भने मात्र Client बनाउने */
+const supabase = window.supabase?.createClient
+ ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
+    auth: {
+     persistSession: true,
+     autoRefreshToken: true,
+     detectSessionInUrl: true
+    }
+   })
+ : null;
+
+const DEFAULT_CONTENT = {
+ name: "Dilip Rimal",
+ tagline: "सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।",
+ quote: "“जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।”",
+ about: "म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।",
+ journey: [
+  "मेरो सुरुवात|नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।",
+  "नयाँ अनुभव|हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।",
+  "भविष्यको लक्ष्य|नयाँ सीप, नयाँ अवसर र सकारात्मक परिवर्तनतर्फ अगाडि बढ्ने लक्ष्य।"
+ ],
+ gallery: ["🇳🇵 नेपाल", "✦ सम्झनाहरू", "✦ नयाँ यात्रा"],
+ email: "dlprml@gmail.com"
 };
-let currentUser=null;
-function toggleMenu(){$("mainNav").classList.toggle("show")}
-function closeMenu(){$("mainNav").classList.remove("show")}
-function goHome(){location.href=location.pathname}
-function showMessage(message,isError=false){
- $("adminMessage").textContent=message;
- $("adminMessage").style.color=isError?"#ffaaa5":"#ffd98a";
+
+let currentUser = null;
+
+function toggleMenu(){
+ $("mainNav").classList.toggle("show");
 }
-function showSaveMessage(message,isError=false){
- $("saveMessage").textContent=message;
- $("saveMessage").style.color=isError?"#ffaaa5":"#a9f0bc";
+
+function closeMenu(){
+ $("mainNav").classList.remove("show");
 }
+
+function goHome(){
+ location.href = location.pathname;
+}
+
+function showMessage(message, isError=false){
+ $("adminMessage").textContent = message;
+ $("adminMessage").style.color = isError ? "#ffaaa5" : "#ffd98a";
+}
+
+function showSaveMessage(message, isError=false){
+ $("saveMessage").textContent = message;
+ $("saveMessage").style.color = isError ? "#ffaaa5" : "#a9f0bc";
+}
+
 function renderContent(c){
- const x={...DEFAULT_CONTENT,...(c||{})};
- $("heroName").textContent=x.name;
- $("contactName").textContent=x.name;
- $("heroTagline").textContent=x.tagline;
- $("heroQuote").textContent=x.quote;
- $("aboutText").textContent=x.about;
- $("contactEmail").textContent=x.email;
- $("contactEmail").href="mailto:"+x.email;
- $("emailButton").href="mailto:"+x.email;
+ const x = {...DEFAULT_CONTENT, ...(c || {})};
+
+ $("heroName").textContent = x.name || DEFAULT_CONTENT.name;
+ $("contactName").textContent = x.name || DEFAULT_CONTENT.name;
+ $("heroTagline").textContent = x.tagline || "";
+ $("heroQuote").textContent = x.quote || "";
+ $("aboutText").textContent = x.about || "";
+
+ const email = x.email || DEFAULT_CONTENT.email;
+ $("contactEmail").textContent = email;
+ $("contactEmail").href = "mailto:" + email;
+ $("emailButton").href = "mailto:" + email;
+
  $("journeyList").replaceChildren();
- x.journey.forEach(item=>{
-  const parts=String(item).split("|");
-  const div=document.createElement("div");div.className="timeline-item";
-  const h=document.createElement("h3");h.textContent=parts[0]||"";
-  const p=document.createElement("p");p.textContent=parts.slice(1).join("|");
-  div.append(h,p);$("journeyList").append(div);
+
+ (Array.isArray(x.journey) ? x.journey : DEFAULT_CONTENT.journey).forEach(item=>{
+  const parts = String(item).split("|");
+  const div = document.createElement("div");
+  div.className = "timeline-item";
+
+  const h = document.createElement("h3");
+  h.textContent = parts[0] || "";
+
+  const p = document.createElement("p");
+  p.textContent = parts.slice(1).join("|");
+
+  div.append(h,p);
+  $("journeyList").append(div);
  });
+
  $("galleryList").replaceChildren();
- x.gallery.forEach(item=>{
-  const div=document.createElement("div");div.className="gallery-card";div.textContent=item;
+
+ (Array.isArray(x.gallery) ? x.gallery : DEFAULT_CONTENT.gallery).forEach(item=>{
+  const div = document.createElement("div");
+  div.className = "gallery-card";
+  div.textContent = item;
   $("galleryList").append(div);
  });
 }
+
 async function loadPublicContent(){
+ if(!supabase) return;
+
  try{
-  const {data,error}=await supabase.from("site_content").select("content").eq("id","main").maybeSingle();
-  if(!error&&data?.content)renderContent(data.content);
- }catch(e){console.warn("Public content load:",e)}
+  const {data,error} = await supabase
+   .from("site_content")
+   .select("content")
+   .eq("id","main")
+   .maybeSingle();
+
+  if(!error && data?.content){
+   renderContent(data.content);
+  }
+ }catch(e){
+  console.warn("Public content load:",e);
+ }
 }
+
 function populateEditor(c){
- const x={...DEFAULT_CONTENT,...(c||{})};
- $("editName").value=x.name;$("editTagline").value=x.tagline;$("editQuote").value=x.quote;
- $("editAbout").value=x.about;$("editJourney").value=x.journey.join("\n");
- $("editGallery").value=x.gallery.join("\n");$("editEmail").value=x.email;
+ const x = {...DEFAULT_CONTENT, ...(c || {})};
+
+ $("editName").value = x.name || "";
+ $("editTagline").value = x.tagline || "";
+ $("editQuote").value = x.quote || "";
+ $("editAbout").value = x.about || "";
+ $("editJourney").value = (Array.isArray(x.journey) ? x.journey : []).join("\n");
+ $("editGallery").value = (Array.isArray(x.gallery) ? x.gallery : []).join("\n");
+ $("editEmail").value = x.email || "";
 }
+
 async function verifyAdmin(user){
- const {data,error}=await supabase.from("admin_users")
-  .select("id,email,role").eq("id",user.id).maybeSingle();
+ if(!supabase){
+  showMessage("Supabase जडान उपलब्ध छैन। Internet/CDN जाँच गर्नुहोस्।",true);
+  return false;
+ }
+
+ const {data,error} = await supabase
+  .from("admin_users")
+  .select("id,email,role")
+  .eq("id",user.id)
+  .maybeSingle();
+
  if(error){
-  showMessage("Admin verification error: "+error.message+" | Code: "+(error.code||"none")+" | Logged in ID: "+user.id,true);
+  showMessage(
+   "Admin verification error: " + error.message +
+   " | Code: " + (error.code || "none"),
+   true
+  );
   return false;
  }
+
  if(!data){
-  showMessage("यो Login गरिएको User को admin_users मा Row भेटिएन। User ID: "+user.id,true);
+  showMessage("यो User को admin_users मा विवरण भेटिएन। User ID: " + user.id,true);
   return false;
  }
- if(data.role!=="admin"){
-  showMessage("यो Account को role admin होइन। प्राप्त Role: "+data.role,true);
+
+ if(data.role !== "admin"){
+  showMessage("यो Account को role admin होइन। प्राप्त Role: " + data.role,true);
   return false;
  }
+
  return true;
 }
+
 async function openDashboard(user){
- currentUser=user;
+ currentUser = user;
+
  $("loginPanel").classList.add("admin-hidden");
  $("dashboardPanel").classList.remove("admin-hidden");
- $("adminIdentity").textContent=user.email+" | "+user.id;
+ $("adminIdentity").textContent = user.email || user.id;
+
  showSaveMessage("Admin अनुमति प्रमाणित भयो।");
- const {data,error}=await supabase.from("site_content").select("content").eq("id","main").maybeSingle();
- if(error){showSaveMessage("Content load error: "+error.message,true);populateEditor(DEFAULT_CONTENT);return}
- const content=data?.content||DEFAULT_CONTENT;
- populateEditor(content);
+
+ const {data,error} = await supabase
+  .from("site_content")
+  .select("content")
+  .eq("id","main")
+  .maybeSingle();
+
+ if(error){
+  showSaveMessage("Content load error: " + error.message,true);
+  populateEditor(DEFAULT_CONTENT);
+  return;
+ }
+
+ populateEditor(data?.content || DEFAULT_CONTENT);
 }
+
 async function startAdmin(){
  $("siteHeader").classList.add("admin-hidden");
  $("publicSite").classList.add("admin-hidden");
  $("siteFooter").classList.add("admin-hidden");
  $("adminPage").classList.remove("admin-hidden");
- const {data,error}=await supabase.auth.getSession();
- if(error){showMessage("Session error: "+error.message,true);return}
- if(data.session?.user){
-  const ok=await verifyAdmin(data.session.user);
-  if(ok)await openDashboard(data.session.user);
+
+ if(!supabase){
+  showMessage(
+   "Supabase SDK लोड भएन। Internet जाँच गर्नुहोस् वा पेज Refresh गर्नुहोस्।",
+   true
+  );
+  return;
+ }
+
+ try{
+  showMessage("Admin Session जाँच हुँदैछ...");
+
+  const {data,error} = await supabase.auth.getSession();
+
+  if(error){
+   showMessage("Session error: " + error.message,true);
+   return;
+  }
+
+  if(data.session?.user){
+   const ok = await verifyAdmin(data.session.user);
+   if(ok) await openDashboard(data.session.user);
+   else showMessage(
+    $("adminMessage").textContent || "Admin अनुमति प्रमाणित भएन।",
+    true
+   );
+  }else{
+   showMessage("कृपया Admin Email र Password राखेर Login गर्नुहोस्।");
+  }
+ }catch(err){
+  showMessage("Admin सुरु गर्न समस्या भयो: " + err.message,true);
  }
 }
+
+/* Login */
 $("loginForm").addEventListener("submit",async e=>{
  e.preventDefault();
- const button=$("loginButton");button.disabled=true;button.textContent="Checking...";
+
+ if(!supabase){
+  showMessage("Supabase जडान उपलब्ध छैन। Internet जाँच गर्नुहोस्।",true);
+  return;
+ }
+
+ const button = $("loginButton");
+ button.disabled = true;
+ button.textContent = "Checking...";
  showMessage("Login जाँच हुँदैछ...");
+
  try{
-  const {data,error}=await supabase.auth.signInWithPassword({
-   email:$("adminEmail").value.trim(),password:$("adminPassword").value
+  const {data,error} = await supabase.auth.signInWithPassword({
+   email: $("adminEmail").value.trim(),
+   password: $("adminPassword").value
   });
-  if(error){showMessage("Login error: "+error.message,true);return}
-  const user=data.user;
-  const ok=await verifyAdmin(user);
-  if(ok)await openDashboard(user);
- }catch(err){showMessage("Unexpected error: "+err.message,true)}
- finally{button.disabled=false;button.textContent="Login"}
+
+  if(error){
+   showMessage("Login error: " + error.message,true);
+   return;
+  }
+
+  if(!data.user){
+   showMessage("Login User भेटिएन।",true);
+   return;
+  }
+
+  const ok = await verifyAdmin(data.user);
+
+  if(ok){
+   await openDashboard(data.user);
+  }
+ }catch(err){
+  showMessage("Unexpected error: " + err.message,true);
+ }finally{
+  button.disabled = false;
+  button.textContent = "Login";
+ }
 });
+
+/* Save website content */
 $("saveButton").addEventListener("click",async()=>{
- if(!currentUser){showSaveMessage("पहिले Admin Login गर्नुहोस्।",true);return}
- const content={
-  name:$("editName").value.trim(),
-  tagline:$("editTagline").value.trim(),
-  quote:$("editQuote").value.trim(),
-  about:$("editAbout").value.trim(),
-  journey:$("editJourney").value.split("\n").map(x=>x.trim()).filter(Boolean),
-  gallery:$("editGallery").value.split("\n").map(x=>x.trim()).filter(Boolean),
-  email:$("editEmail").value.trim()
+ if(!supabase){
+  showSaveMessage("Supabase जडान उपलब्ध छैन।",true);
+  return;
+ }
+
+ if(!currentUser){
+  showSaveMessage("पहिले Admin Login गर्नुहोस्।",true);
+  return;
+ }
+
+ const content = {
+  name: $("editName").value.trim(),
+  tagline: $("editTagline").value.trim(),
+  quote: $("editQuote").value.trim(),
+  about: $("editAbout").value.trim(),
+  journey: $("editJourney").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  gallery: $("editGallery").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  email: $("editEmail").value.trim()
  };
- if(!content.name||!content.email){showSaveMessage("नाम र Email खाली राख्न मिल्दैन।",true);return}
- const button=$("saveButton");button.disabled=true;button.textContent="Saving...";
+
+ if(!content.name || !content.email){
+  showSaveMessage("नाम र Email खाली राख्न मिल्दैन।",true);
+  return;
+ }
+
+ const button = $("saveButton");
+ button.disabled = true;
+ button.textContent = "Saving...";
+
  try{
-  const {error}=await supabase.from("site_content").upsert({
-   id:"main",content:content,updated_at:new Date().toISOString()
-  },{onConflict:"id"});
-  if(error){showSaveMessage("Save error: "+error.message+" | Code: "+(error.code||"none"),true);return}
-  renderContent(content);showSaveMessage("Website content सफलतापूर्वक Save भयो।");
- }catch(err){showSaveMessage("Save error: "+err.message,true)}
- finally{button.disabled=false;button.textContent="Save Changes"}
+  const {error} = await supabase
+   .from("site_content")
+   .upsert({
+    id: "main",
+    content: content,
+    updated_at: new Date().toISOString()
+   },{onConflict:"id"});
+
+  if(error){
+   showSaveMessage("Save error: " + error.message + " | Code: " + (error.code || "none"),true);
+   return;
+  }
+
+  renderContent(content);
+  showSaveMessage("Website content सफलतापूर्वक Save भयो।");
+
+ }catch(err){
+  showSaveMessage("Save error: " + err.message,true);
+ }finally{
+  button.disabled = false;
+  button.textContent = "Save Changes";
+ }
 });
+
+/* Logout */
 $("logoutButton").addEventListener("click",async()=>{
- await supabase.auth.signOut();currentUser=null;location.href=location.pathname+"?admin";
+ if(supabase){
+  await supabase.auth.signOut();
+ }
+ currentUser = null;
+ location.href = location.pathname + "?admin=1";
 });
-$("year").textContent=new Date().getFullYear();
-if(new URLSearchParams(location.search).has("admin"))startAdmin();
-else loadPublicContent();
+
+/* Current year */
+$("year").textContent = new Date().getFullYear();
+
+/* Page startup */
+if(new URLSearchParams(location.search).has("admin")){
+ startAdmin();
+}else{
+ loadPublicContent();
+}
 </script>
+
 </body>
 </html>
