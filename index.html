@@ -8,10 +8,9 @@
 <meta name="description" content="Dilip Rimal को आधिकारिक व्यक्तिगत वेबसाइट">
 <title>DILIP RIMAL | Official Website</title>
 
-<!-- Admin URL पहिचान: पेज देखिनुअघि नै -->
 <script>
 if(new URLSearchParams(location.search).has("admin")){
-  document.documentElement.classList.add("admin-mode");
+ document.documentElement.classList.add("admin-mode");
 }
 </script>
 
@@ -33,7 +32,6 @@ body{
 a{color:inherit;text-decoration:none}
 button,input,textarea{font:inherit}
 
-/* PUBLIC WEBSITE */
 header{
  position:fixed;z-index:20;top:0;width:100%;
  background:#06142eea;backdrop-filter:blur(12px);
@@ -51,7 +49,6 @@ nav a:hover{color:var(--gold)}
  display:none;background:none;border:1px solid #ffffff55;
  color:white;border-radius:8px;padding:7px 11px
 }
-
 .hero{
  min-height:760px;position:relative;overflow:hidden;
  display:flex;align-items:center;padding:125px 5% 75px;
@@ -67,7 +64,7 @@ nav a:hover{color:var(--gold)}
  opacity:.55;background:linear-gradient(135deg,#eaf2ff 0%,#839ab9 40%,#263f66 70%);
  clip-path:polygon(0 100%,13% 48%,21% 73%,38% 5%,54% 68%,69% 22%,84% 72%,100% 38%,100% 100%)
 }
-.flag{position:absolute;left:5%;top:110px;font-size:75px;filter:drop-shadow(0 5px 10px #0008)}
+.flag{position:absolute;left:5%;top:110px;font-size:75px}
 .hero-inner{
  position:relative;z-index:2;max-width:1150px;width:100%;margin:auto;
  display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px
@@ -90,7 +87,6 @@ nav a:hover{color:var(--gold)}
  background:#ffffff18;box-shadow:0 20px 60px #0007
 }
 .profile img{width:100%;height:100%;object-fit:cover;border-radius:50%}
-
 .section{padding:85px 5%;max-width:1200px;margin:auto}
 .section-title{text-align:center;margin-bottom:40px}
 .section-title small{color:var(--gold);letter-spacing:3px;font-weight:800}
@@ -125,7 +121,6 @@ footer{
 footer span{color:var(--gold)}
 .admin-entry{display:block;margin-top:10px;font-size:11px;color:#8798b5;opacity:.7}
 
-/* ADMIN DESIGN */
 .admin-page{
  min-height:100vh;background:#07152f;padding:35px 15px;
  display:flex;justify-content:center;align-items:center
@@ -148,19 +143,11 @@ footer span{color:var(--gold)}
 .admin-actions{display:flex;gap:10px;flex-wrap:wrap}
 .admin-subtitle{color:#c5cee0;line-height:1.7}
 
-/* मुख्य सुधार: Admin URL हुँदा सार्वजनिक साइट लुकाउने */
 html.admin-mode #siteHeader,
 html.admin-mode #publicSite,
-html.admin-mode #siteFooter{
- display:none!important;
-}
-html.admin-mode #adminPage{
- display:flex!important;
- min-height:100vh;
-}
-html:not(.admin-mode) #adminPage{
- display:none!important;
-}
+html.admin-mode #siteFooter{display:none!important}
+html.admin-mode #adminPage{display:flex!important;min-height:100vh}
+html:not(.admin-mode) #adminPage{display:none!important}
 
 @media(max-width:760px){
  .nav{padding:12px 5%}
@@ -204,7 +191,6 @@ html:not(.admin-mode) #adminPage{
 </header>
 
 <main id="publicSite">
-
 <section class="hero" id="home">
  <div class="flag">🇳🇵</div>
  <div class="mountain"></div>
@@ -218,45 +204,29 @@ html:not(.admin-mode) #adminPage{
    <a class="btn outline" href="#contact">सम्पर्क गर्नुहोस्</a>
   </div>
   <div class="profile">
-   <img id="heroPhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal"
-   onerror="this.alt='Photo file dilip_rimal.jpg not found';this.style.opacity='.25'">
+   <img id="heroPhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal">
   </div>
  </div>
 </section>
 
 <section class="section" id="about">
- <div class="section-title">
-  <small>ABOUT ME</small><h2>मेरो बारेमा</h2><p>मेरो परिचय र सोच</p>
- </div>
+ <div class="section-title"><small>ABOUT ME</small><h2>मेरो बारेमा</h2><p>मेरो परिचय र सोच</p></div>
  <div class="about-grid">
-  <div class="panel">
-   <h3>म को हुँ?</h3>
-   <p id="aboutText">म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।</p>
-  </div>
-  <div class="panel">
-   <h3>मेरो सोच</h3>
-   <p>सफलता एकै दिनमा प्राप्त हुँदैन। निरन्तर प्रयास, इमानदारी र धैर्यले मानिसलाई आफ्नो लक्ष्यसम्म पुर्‍याउँछ।</p>
-  </div>
+  <div class="panel"><h3>म को हुँ?</h3><p id="aboutText">म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु।</p></div>
+  <div class="panel"><h3>मेरो सोच</h3><p>सफलता एकै दिनमा प्राप्त हुँदैन। निरन्तर प्रयास, इमानदारी र धैर्यले मानिसलाई आफ्नो लक्ष्यसम्म पुर्‍याउँछ।</p></div>
  </div>
 </section>
 
 <section class="section" id="journey">
- <div class="section-title">
-  <small>MY JOURNEY</small><h2>मेरो यात्रा</h2><p>जीवनका अनुभव र अगाडिका लक्ष्यहरू</p>
- </div>
- <div class="panel">
-  <div class="timeline" id="journeyList">
-   <div class="timeline-item"><h3>मेरो सुरुवात</h3><p>नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।</p></div>
-   <div class="timeline-item"><h3>नयाँ अनुभव</h3><p>हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।</p></div>
-   <div class="timeline-item"><h3>भविष्यको लक्ष्य</h3><p>नयाँ सीप, नयाँ अवसर र सकारात्मक परिवर्तनतर्फ अगाडि बढ्ने लक्ष्य।</p></div>
-  </div>
- </div>
+ <div class="section-title"><small>MY JOURNEY</small><h2>मेरो यात्रा</h2><p>जीवनका अनुभव र अगाडिका लक्ष्यहरू</p></div>
+ <div class="panel"><div class="timeline" id="journeyList">
+  <div class="timeline-item"><h3>मेरो सुरुवात</h3><p>नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।</p></div>
+  <div class="timeline-item"><h3>नयाँ अनुभव</h3><p>हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।</p></div>
+ </div></div>
 </section>
 
 <section class="section" id="gallery">
- <div class="section-title">
-  <small>MY GALLERY</small><h2>फोटो ग्यालरी</h2><p>मेरा सम्झना र विशेष क्षणहरू</p>
- </div>
+ <div class="section-title"><small>MY GALLERY</small><h2>फोटो ग्यालरी</h2><p>मेरा सम्झना र विशेष क्षणहरू</p></div>
  <div class="gallery-grid" id="galleryList">
   <div class="gallery-card">🇳🇵 नेपाल</div>
   <div class="gallery-card">✦ सम्झनाहरू</div>
@@ -265,9 +235,7 @@ html:not(.admin-mode) #adminPage{
 </section>
 
 <section class="section" id="contact">
- <div class="section-title">
-  <small>GET IN TOUCH</small><h2>सम्पर्क</h2><p>मसँग सम्पर्क गर्न सक्नुहुन्छ</p>
- </div>
+ <div class="section-title"><small>GET IN TOUCH</small><h2>सम्पर्क</h2><p>मसँग सम्पर्क गर्न सक्नुहुन्छ</p></div>
  <div class="contact-grid">
   <div class="panel">
    <h3>सम्पर्क विवरण</h3>
@@ -282,7 +250,6 @@ html:not(.admin-mode) #adminPage{
   </div>
  </div>
 </section>
-
 </main>
 
 <footer id="siteFooter">
@@ -291,14 +258,12 @@ html:not(.admin-mode) #adminPage{
  <a class="admin-entry" href="?admin=1">Admin</a>
 </footer>
 
-<!-- ADMIN PAGE -->
 <section id="adminPage" class="admin-page admin-hidden">
  <div class="admin-box">
 
   <div id="loginPanel">
    <h2>🔐 Admin Login</h2>
    <p class="admin-subtitle">Authorized administrator only</p>
-
    <form id="loginForm">
     <div class="field">
      <label>Admin Email</label>
@@ -317,36 +282,13 @@ html:not(.admin-mode) #adminPage{
   <div id="dashboardPanel" class="admin-hidden">
    <h2>⚙️ Website Admin Dashboard</h2>
    <p class="admin-subtitle">Admin: <span id="adminIdentity"></span></p>
-
-   <div class="field">
-    <label>Website Name</label>
-    <input id="editName">
-   </div>
-   <div class="field">
-    <label>Tagline</label>
-    <textarea id="editTagline"></textarea>
-   </div>
-   <div class="field">
-    <label>Quote</label>
-    <textarea id="editQuote"></textarea>
-   </div>
-   <div class="field">
-    <label>About Me</label>
-    <textarea id="editAbout"></textarea>
-   </div>
-   <div class="field">
-    <label>Journey (प्रत्येक लाइन एउटा नयाँ बुँदा)</label>
-    <textarea id="editJourney"></textarea>
-   </div>
-   <div class="field">
-    <label>Gallery (प्रत्येक लाइन एउटा बुँदा)</label>
-    <textarea id="editGallery"></textarea>
-   </div>
-   <div class="field">
-    <label>Contact Email</label>
-    <input id="editEmail" type="email">
-   </div>
-
+   <div class="field"><label>Website Name</label><input id="editName"></div>
+   <div class="field"><label>Tagline</label><textarea id="editTagline"></textarea></div>
+   <div class="field"><label>Quote</label><textarea id="editQuote"></textarea></div>
+   <div class="field"><label>About Me</label><textarea id="editAbout"></textarea></div>
+   <div class="field"><label>Journey (प्रत्येक लाइन एउटा नयाँ बुँदा)</label><textarea id="editJourney"></textarea></div>
+   <div class="field"><label>Gallery (प्रत्येक लाइन एउटा बुँदा)</label><textarea id="editGallery"></textarea></div>
+   <div class="field"><label>Contact Email</label><input id="editEmail" type="email"></div>
    <div class="admin-actions">
     <button class="btn" type="button" id="saveButton">Save Changes</button>
     <button class="btn outline" type="button" onclick="goHome()">Website हेर्नुहोस्</button>
@@ -354,7 +296,6 @@ html:not(.admin-mode) #adminPage{
    </div>
    <p id="saveMessage" class="admin-message"></p>
   </div>
-
  </div>
 </section>
 
@@ -363,175 +304,147 @@ html:not(.admin-mode) #adminPage{
 <script>
 "use strict";
 
+/* SUPABASE CONFIGURATION */
 const SUPABASE_URL = "https://ncaxrapzirqlpfoptsrm.supabase.co";
 const SUPABASE_KEY = "sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
 
 const $ = id => document.getElementById(id);
 
 const supabase = window.supabase?.createClient
- ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
-    auth: {
-     persistSession: true,
-     autoRefreshToken: true,
-     detectSessionInUrl: true
+ ? window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{
+    auth:{
+     persistSession:true,
+     autoRefreshToken:true,
+     detectSessionInUrl:true
     }
    })
  : null;
 
-const DEFAULT_CONTENT = {
- name: "Dilip Rimal",
- tagline: "सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।",
- quote: "“जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।”",
- about: "म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।",
- journey: [
+const DEFAULT_CONTENT={
+ name:"Dilip Rimal",
+ tagline:"सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।",
+ quote:"“जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।”",
+ about:"म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु। आफ्नो देश, आफ्नो पहिचान र आफ्नो परिवारप्रति सम्मान राख्दै नयाँ सम्भावनाहरू खोज्नु मेरो रुचि हो।",
+ journey:[
   "मेरो सुरुवात|नयाँ सपना र लक्ष्यसहित जीवनको यात्रा अगाडि बढाउँदै।",
   "नयाँ अनुभव|हरेक अनुभवबाट सिक्दै आफूलाई अझ राम्रो बनाउने प्रयास।",
   "भविष्यको लक्ष्य|नयाँ सीप, नयाँ अवसर र सकारात्मक परिवर्तनतर्फ अगाडि बढ्ने लक्ष्य।"
  ],
- gallery: ["🇳🇵 नेपाल", "✦ सम्झनाहरू", "✦ नयाँ यात्रा"],
- email: "dlprml@gmail.com"
+ gallery:["🇳🇵 नेपाल","✦ सम्झनाहरू","✦ नयाँ यात्रा"],
+ email:"dlprml@gmail.com"
 };
 
-let currentUser = null;
+let currentUser=null;
+let adminBusy=false;
 
 function toggleMenu(){
  $("mainNav").classList.toggle("show");
 }
-
 function closeMenu(){
  $("mainNav").classList.remove("show");
 }
-
 function goHome(){
- location.href = location.pathname;
+ location.replace(location.pathname);
 }
-
 function showMessage(message,isError=false){
- $("adminMessage").textContent = message;
- $("adminMessage").style.color = isError ? "#ffaaa5" : "#ffd98a";
+ $("adminMessage").textContent=message;
+ $("adminMessage").style.color=isError?"#ffaaa5":"#ffd98a";
 }
-
 function showSaveMessage(message,isError=false){
- $("saveMessage").textContent = message;
- $("saveMessage").style.color = isError ? "#ffaaa5" : "#a9f0bc";
+ $("saveMessage").textContent=message;
+ $("saveMessage").style.color=isError?"#ffaaa5":"#a9f0bc";
 }
 
 function renderContent(c){
- const x = {...DEFAULT_CONTENT,...(c || {})};
+ const x={...DEFAULT_CONTENT,...(c||{})};
 
- $("heroName").textContent = x.name || DEFAULT_CONTENT.name;
- $("contactName").textContent = x.name || DEFAULT_CONTENT.name;
- $("heroTagline").textContent = x.tagline || "";
- $("heroQuote").textContent = x.quote || "";
- $("aboutText").textContent = x.about || "";
+ $("heroName").textContent=x.name||DEFAULT_CONTENT.name;
+ $("contactName").textContent=x.name||DEFAULT_CONTENT.name;
+ $("heroTagline").textContent=x.tagline||"";
+ $("heroQuote").textContent=x.quote||"";
+ $("aboutText").textContent=x.about||"";
 
- const email = x.email || DEFAULT_CONTENT.email;
- $("contactEmail").textContent = email;
- $("contactEmail").href = "mailto:" + email;
- $("emailButton").href = "mailto:" + email;
+ const email=x.email||DEFAULT_CONTENT.email;
+ $("contactEmail").textContent=email;
+ $("contactEmail").href="mailto:"+email;
+ $("emailButton").href="mailto:"+email;
 
  $("journeyList").replaceChildren();
-
- (Array.isArray(x.journey) ? x.journey : DEFAULT_CONTENT.journey).forEach(item=>{
-  const parts = String(item).split("|");
-  const div = document.createElement("div");
-  div.className = "timeline-item";
-
-  const h = document.createElement("h3");
-  h.textContent = parts[0] || "";
-
-  const p = document.createElement("p");
-  p.textContent = parts.slice(1).join("|");
-
+ (Array.isArray(x.journey)?x.journey:DEFAULT_CONTENT.journey).forEach(item=>{
+  const parts=String(item).split("|");
+  const div=document.createElement("div");
+  div.className="timeline-item";
+  const h=document.createElement("h3");
+  h.textContent=parts[0]||"";
+  const p=document.createElement("p");
+  p.textContent=parts.slice(1).join("|");
   div.append(h,p);
   $("journeyList").append(div);
  });
 
  $("galleryList").replaceChildren();
-
- (Array.isArray(x.gallery) ? x.gallery : DEFAULT_CONTENT.gallery).forEach(item=>{
-  const div = document.createElement("div");
-  div.className = "gallery-card";
-  div.textContent = item;
+ (Array.isArray(x.gallery)?x.gallery:DEFAULT_CONTENT.gallery).forEach(item=>{
+  const div=document.createElement("div");
+  div.className="gallery-card";
+  div.textContent=item;
   $("galleryList").append(div);
  });
 }
 
 async function loadPublicContent(){
- if(!supabase) return;
-
+ if(!supabase)return;
  try{
-  const {data,error} = await supabase
-   .from("site_content")
-   .select("content")
-   .eq("id","main")
-   .maybeSingle();
-
-  if(!error && data?.content){
-   renderContent(data.content);
-  }
+  const {data,error}=await supabase.from("site_content")
+   .select("content").eq("id","main").maybeSingle();
+  if(!error&&data?.content)renderContent(data.content);
  }catch(e){
   console.warn("Public content load:",e);
  }
 }
 
 function populateEditor(c){
- const x = {...DEFAULT_CONTENT,...(c || {})};
-
- $("editName").value = x.name || "";
- $("editTagline").value = x.tagline || "";
- $("editQuote").value = x.quote || "";
- $("editAbout").value = x.about || "";
- $("editJourney").value = (Array.isArray(x.journey) ? x.journey : []).join("\n");
- $("editGallery").value = (Array.isArray(x.gallery) ? x.gallery : []).join("\n");
- $("editEmail").value = x.email || "";
+ const x={...DEFAULT_CONTENT,...(c||{})};
+ $("editName").value=x.name||"";
+ $("editTagline").value=x.tagline||"";
+ $("editQuote").value=x.quote||"";
+ $("editAbout").value=x.about||"";
+ $("editJourney").value=(Array.isArray(x.journey)?x.journey:[]).join("\n");
+ $("editGallery").value=(Array.isArray(x.gallery)?x.gallery:[]).join("\n");
+ $("editEmail").value=x.email||"";
 }
 
+/* ADMIN ROLE VERIFICATION */
 async function verifyAdmin(user){
- if(!supabase){
-  showMessage("Supabase जडान उपलब्ध छैन। Internet/CDN जाँच गर्नुहोस्।",true);
-  return false;
- }
-
- const {data,error} = await supabase
-  .from("admin_users")
-  .select("id,email,role")
-  .eq("id",user.id)
-  .maybeSingle();
+ const {data,error}=await supabase.from("admin_users")
+  .select("id,email,role").eq("id",user.id).maybeSingle();
 
  if(error){
-  showMessage("Admin verification error: "+error.message+
-   " | Code: "+(error.code || "none"),true);
+  showMessage("Admin verification error: "+error.message,true);
   return false;
  }
-
  if(!data){
-  showMessage("यो User को admin_users मा विवरण भेटिएन। User ID: "+user.id,true);
+  showMessage("Admin विवरण भेटिएन। User ID: "+user.id,true);
   return false;
  }
-
- if(data.role !== "admin"){
-  showMessage("यो Account को role admin होइन। प्राप्त Role: "+data.role,true);
+ if(data.role!=="admin"){
+  showMessage("यो Account को role admin होइन।",true);
   return false;
  }
-
  return true;
 }
 
+/* DASHBOARD */
 async function openDashboard(user){
- currentUser = user;
+ currentUser=user;
 
  $("loginPanel").classList.add("admin-hidden");
  $("dashboardPanel").classList.remove("admin-hidden");
- $("adminIdentity").textContent = user.email || user.id;
+ $("adminIdentity").textContent=user.email||user.id;
 
- showSaveMessage("Admin अनुमति प्रमाणित भयो।");
+ showSaveMessage("Admin अनुमति प्रमाणित भयो। Content लोड हुँदैछ...");
 
- const {data,error} = await supabase
-  .from("site_content")
-  .select("content")
-  .eq("id","main")
-  .maybeSingle();
+ const {data,error}=await supabase.from("site_content")
+  .select("content").eq("id","main").maybeSingle();
 
  if(error){
   showSaveMessage("Content load error: "+error.message,true);
@@ -539,34 +452,46 @@ async function openDashboard(user){
   return;
  }
 
- populateEditor(data?.content || DEFAULT_CONTENT);
+ populateEditor(data?.content||DEFAULT_CONTENT);
+ showSaveMessage("Dashboard तयार भयो।");
 }
 
+/* LOGIN SCREEN */
+function showLogin(){
+ currentUser=null;
+ $("dashboardPanel").classList.add("admin-hidden");
+ $("loginPanel").classList.remove("admin-hidden");
+ $("adminPassword").value="";
+}
+
+/* START ADMIN */
 async function startAdmin(){
- $("siteHeader").classList.add("admin-hidden");
- $("publicSite").classList.add("admin-hidden");
- $("siteFooter").classList.add("admin-hidden");
+ $("siteHeader").style.display="none";
+ $("publicSite").style.display="none";
+ $("siteFooter").style.display="none";
  $("adminPage").classList.remove("admin-hidden");
 
  if(!supabase){
-  showMessage("Supabase SDK लोड भएन। Internet जाँच गर्नुहोस् वा पेज Refresh गर्नुहोस्।",true);
+  showMessage("Supabase SDK लोड भएन। Internet जाँच गर्नुहोस्।",true);
   return;
  }
 
+ showMessage("Admin Session जाँच हुँदैछ...");
+
  try{
-  showMessage("Admin Session जाँच हुँदैछ...");
-
-  const {data,error} = await supabase.auth.getSession();
-
-  if(error){
-   showMessage("Session error: "+error.message,true);
-   return;
-  }
+  const {data,error}=await supabase.auth.getSession();
+  if(error)throw error;
 
   if(data.session?.user){
-   const ok = await verifyAdmin(data.session.user);
-   if(ok) await openDashboard(data.session.user);
+   const ok=await verifyAdmin(data.session.user);
+   if(ok){
+    await openDashboard(data.session.user);
+   }else{
+    await supabase.auth.signOut({scope:"local"});
+    showLogin();
+   }
   }else{
+   showLogin();
    showMessage("कृपया Admin Email र Password राखेर Login गर्नुहोस्।");
   }
  }catch(err){
@@ -574,119 +499,119 @@ async function startAdmin(){
  }
 }
 
-/* Login */
+/* LOGIN */
 $("loginForm").addEventListener("submit",async e=>{
  e.preventDefault();
-
+ if(adminBusy)return;
  if(!supabase){
-  showMessage("Supabase जडान उपलब्ध छैन। Internet जाँच गर्नुहोस्।",true);
+  showMessage("Supabase जडान उपलब्ध छैन।",true);
   return;
  }
 
- const button = $("loginButton");
- button.disabled = true;
- button.textContent = "Checking...";
+ adminBusy=true;
+ const button=$("loginButton");
+ button.disabled=true;
+ button.textContent="Checking...";
  showMessage("Login जाँच हुँदैछ...");
 
  try{
-  const {data,error} = await supabase.auth.signInWithPassword({
-   email: $("adminEmail").value.trim(),
-   password: $("adminPassword").value
+  const {data,error}=await supabase.auth.signInWithPassword({
+   email:$("adminEmail").value.trim(),
+   password:$("adminPassword").value
   });
 
-  if(error){
-   showMessage("Login error: "+error.message,true);
+  if(error)throw error;
+  if(!data.user)throw new Error("Login User भेटिएन।");
+
+  const ok=await verifyAdmin(data.user);
+
+  if(!ok){
+   await supabase.auth.signOut({scope:"local"});
    return;
   }
 
-  if(!data.user){
-   showMessage("Login User भेटिएन।",true);
-   return;
-  }
+  await openDashboard(data.user);
 
-  const ok = await verifyAdmin(data.user);
-
-  if(ok){
-   await openDashboard(data.user);
-  }
  }catch(err){
-  showMessage("Unexpected error: "+err.message,true);
+  showMessage("Login error: "+err.message,true);
  }finally{
-  button.disabled = false;
-  button.textContent = "Login";
+  adminBusy=false;
+  button.disabled=false;
+  button.textContent="Login";
  }
 });
 
-/* Save website content */
+/* SAVE */
 $("saveButton").addEventListener("click",async()=>{
- if(!supabase){
-  showSaveMessage("Supabase जडान उपलब्ध छैन।",true);
-  return;
- }
-
- if(!currentUser){
+ if(!supabase||!currentUser){
   showSaveMessage("पहिले Admin Login गर्नुहोस्।",true);
   return;
  }
 
- const content = {
-  name: $("editName").value.trim(),
-  tagline: $("editTagline").value.trim(),
-  quote: $("editQuote").value.trim(),
-  about: $("editAbout").value.trim(),
-  journey: $("editJourney").value.split("\n").map(x=>x.trim()).filter(Boolean),
-  gallery: $("editGallery").value.split("\n").map(x=>x.trim()).filter(Boolean),
-  email: $("editEmail").value.trim()
+ const content={
+  name:$("editName").value.trim(),
+  tagline:$("editTagline").value.trim(),
+  quote:$("editQuote").value.trim(),
+  about:$("editAbout").value.trim(),
+  journey:$("editJourney").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  gallery:$("editGallery").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  email:$("editEmail").value.trim()
  };
 
- if(!content.name || !content.email){
+ if(!content.name||!content.email){
   showSaveMessage("नाम र Email खाली राख्न मिल्दैन।",true);
   return;
  }
 
- const button = $("saveButton");
- button.disabled = true;
- button.textContent = "Saving...";
+ const button=$("saveButton");
+ button.disabled=true;
+ button.textContent="Saving...";
 
  try{
-  const {error} = await supabase
-   .from("site_content")
-   .upsert({
-    id:"main",
-    content:content,
-    updated_at:new Date().toISOString()
-   },{onConflict:"id"});
+  const {error}=await supabase.from("site_content").upsert({
+   id:"main",
+   content:content,
+   updated_at:new Date().toISOString()
+  },{onConflict:"id"});
 
-  if(error){
-   showSaveMessage("Save error: "+error.message+
-    " | Code: "+(error.code || "none"),true);
-   return;
-  }
+  if(error)throw error;
 
   renderContent(content);
-  showSaveMessage("Website content सफलतापूर्वक Save भयो।");
+  showSaveMessage("Website सफलतापूर्वक Save भयो।");
 
  }catch(err){
   showSaveMessage("Save error: "+err.message,true);
  }finally{
-  button.disabled = false;
-  button.textContent = "Save Changes";
+  button.disabled=false;
+  button.textContent="Save Changes";
  }
 });
 
-/* Logout */
+/* LOGOUT */
 $("logoutButton").addEventListener("click",async()=>{
- if(supabase){
-  await supabase.auth.signOut();
+ const button=$("logoutButton");
+ button.disabled=true;
+ button.textContent="Logging out...";
+
+ try{
+  const {error}=await supabase.auth.signOut({scope:"local"});
+  if(error)throw error;
+
+  showLogin();
+  showMessage("Logout सफल भयो। फेरि Login गर्नुहोस्।");
+
+ }catch(err){
+  showSaveMessage("Logout error: "+err.message,true);
+ }finally{
+  button.disabled=false;
+  button.textContent="Logout";
  }
- currentUser = null;
- location.href = location.pathname + "?admin=1";
 });
 
-/* Current year */
-$("year").textContent = new Date().getFullYear();
+/* YEAR */
+$("year").textContent=new Date().getFullYear();
 
-/* Page startup */
+/* STARTUP */
 if(document.documentElement.classList.contains("admin-mode")){
  startAdmin();
 }else{
