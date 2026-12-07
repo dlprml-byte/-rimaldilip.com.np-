@@ -7,41 +7,36 @@
 <meta name="theme-color" content="#07152f">
 <title>DILIP RIMAL | Official Website</title>
 <style>
-:root{--bg:#07152f;--card:#10264a;--gold:#f5c65b;--white:#fff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,"Noto Sans Devanagari",sans-serif}
-header{background:#061127;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
-.logo{font-size:21px;font-weight:bold;color:var(--gold)}
-nav{display:flex;gap:18px;flex-wrap:wrap}
+body{margin:0;background:#07152f;color:white;font-family:Arial,sans-serif}
+header{padding:18px 6%;background:#030d20;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:22px;font-weight:bold;color:#f5c65b}
+nav{display:flex;gap:15px;flex-wrap:wrap}
 a{color:white;text-decoration:none}
-nav a:hover{color:var(--gold)}
-.hero{padding:90px 7%;min-height:520px;display:flex;align-items:center;justify-content:space-between;gap:30px;background:radial-gradient(circle at 80% 40%,#315887,#07152f 65%)}
-.hero h1{font-size:clamp(38px,7vw,65px);margin:10px 0;color:white}
-.hero h1 span{color:var(--gold)}
-.hero p{line-height:1.9;color:#d6e0f0}
-.photo{width:260px;height:260px;border:5px solid var(--gold);border-radius:50%;object-fit:cover}
-.btn{background:var(--gold);border:0;border-radius:8px;padding:12px 20px;color:#101d35;font-weight:bold;cursor:pointer;display:inline-block}
-.outline{background:transparent;color:var(--gold);border:1px solid var(--gold)}
-section.content{max-width:1100px;margin:auto;padding:65px 6%}
-h2{color:var(--gold)}
-.card{background:var(--card);padding:25px;border:1px solid #ffffff20;border-radius:14px;margin:15px 0;line-height:1.8}
-footer{text-align:center;padding:30px;background:#030b1b;color:#c5cee0}
-footer a{font-size:12px;color:#91a3c0}
-#adminPage{display:none;min-height:100vh;padding:30px 15px;align-items:center;justify-content:center}
-.admin-box{width:100%;max-width:680px;background:var(--card);padding:25px;border-radius:16px;border:1px solid #f5c65b66}
-.admin-box h2{margin-top:0}
-.field{margin:14px 0}
+.hero{min-height:500px;padding:70px 7%;display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(120deg,#07152f,#234d7c)}
+.hero h1{font-size:clamp(36px,7vw,65px)}
+.hero h1 span{color:#f5c65b}
+.hero p{line-height:1.8;color:#e0e9f5}
+.photo{width:250px;height:250px;border-radius:50%;object-fit:cover;border:5px solid #f5c65b}
+section.content{max-width:1000px;margin:auto;padding:55px 6%}
+.card{background:#10264a;padding:25px;border-radius:14px;margin:15px 0;line-height:1.8}
+h2{color:#f5c65b}
+footer{text-align:center;padding:30px;background:#030b1b}
+button,.btn{background:#f5c65b;color:#07152f;border:0;padding:12px 20px;border-radius:8px;font-weight:bold;cursor:pointer;display:inline-block}
+button:disabled{opacity:.6}
+.outline{background:transparent;color:#f5c65b;border:1px solid #f5c65b}
+#adminPage{display:none;min-height:100vh;align-items:center;justify-content:center;padding:20px}
+.admin-box{width:100%;max-width:650px;background:#10264a;padding:25px;border-radius:15px;border:1px solid #f5c65b66}
+.field{margin:15px 0}
 .field label{display:block;margin-bottom:7px}
-.field input,.field textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #52617a;background:#07152f;color:white}
-.field textarea{min-height:90px}
-.message{color:#ffd98a;overflow-wrap:anywhere;font-size:14px}
+.field input,.field textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #64748b;background:#07152f;color:white}
+.field textarea{min-height:80px}
 .hidden{display:none!important}
+.msg{padding:10px 0;line-height:1.6;overflow-wrap:anywhere}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 @media(max-width:650px){
- header{display:block}
- nav{margin-top:14px;gap:13px;font-size:13px}
- .hero{flex-direction:column-reverse;text-align:center;padding:65px 7%}
- .photo{width:190px;height:190px}
+.hero{flex-direction:column-reverse;text-align:center}
+.photo{width:190px;height:190px}
 }
 </style>
 </head>
@@ -61,7 +56,7 @@ footer a{font-size:12px;color:#91a3c0}
 <main id="publicSite">
 <section class="hero" id="home">
 <div>
-<div style="color:#f5c65b">🇳🇵 WELCOME TO MY WEBSITE</div>
+<p>🇳🇵 WELCOME TO MY WEBSITE</p>
 <h1>नमस्कार,<br>म <span id="heroName">Dilip Rimal</span></h1>
 <p id="heroTagline">सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।</p>
 <p id="heroQuote">जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।</p>
@@ -72,31 +67,29 @@ footer a{font-size:12px;color:#91a3c0}
 
 <section class="content" id="about">
 <h2>मेरो बारेमा</h2>
-<div class="card" id="aboutText">म Dilip Rimal हुँ। आफ्नो लक्ष्य र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु।</div>
+<div class="card" id="aboutText">म Dilip Rimal हुँ।</div>
 </section>
 
 <section class="content" id="journey">
 <h2>मेरो यात्रा</h2>
-<div class="card" id="journeyList">मेरो सुरुवात<br>नयाँ सपना र लक्ष्यसहित अगाडि बढ्दै।</div>
+<div class="card" id="journeyList">मेरो जीवन यात्रा</div>
 </section>
 
 <section class="content" id="gallery">
-<h2>फोटो ग्यालरी</h2>
-<div class="card" id="galleryList">🇳🇵 नेपाल | सम्झनाहरू | नयाँ यात्रा</div>
+<h2>ग्यालरी</h2>
+<div class="card" id="galleryList">🇳🇵 नेपाल | सम्झनाहरू</div>
 </section>
 
 <section class="content" id="contact">
 <h2>सम्पर्क</h2>
 <div class="card">
-नाम: Dilip Rimal<br>
 Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
 </div>
 </section>
 </main>
 
 <footer id="siteFooter">
-<p>© <span id="year"></span> Dilip Rimal. All Rights Reserved.</p>
-<p>Developed with ❤️ in Nepal 🇳🇵</p>
+<p>© <span id="year"></span> Dilip Rimal</p>
 <a href="?admin=1">Admin Login</a>
 </footer>
 
@@ -115,15 +108,15 @@ Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
 <label>Password</label>
 <input id="adminPassword" type="password" required>
 </div>
-<button class="btn" id="loginButton" type="submit">Login</button>
-<a class="btn outline" href="./">Website</a>
+<button id="loginButton" type="submit">Login</button>
+<a class="btn outline" href="./">Website हेर्नुहोस्</a>
 </form>
-<p class="message" id="loginMessage"></p>
+<div class="msg" id="loginMessage" role="status"></div>
 </div>
 
 <div id="dashboardPanel" class="hidden">
 <h2>⚙️ Admin Dashboard</h2>
-<p>Logged in: <span id="adminIdentity"></span></p>
+<p>Login: <span id="adminIdentity"></span></p>
 
 <div class="field">
 <label>Website Name</label>
@@ -138,15 +131,15 @@ Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
 <textarea id="editQuote"></textarea>
 </div>
 <div class="field">
-<label>About Me</label>
+<label>About</label>
 <textarea id="editAbout"></textarea>
 </div>
 <div class="field">
-<label>Journey (हरेक लाइनमा एउटा विवरण)</label>
+<label>Journey (हरेक लाइनमा एउटा)</label>
 <textarea id="editJourney"></textarea>
 </div>
 <div class="field">
-<label>Gallery (हरेक लाइनमा एउटा विवरण)</label>
+<label>Gallery (हरेक लाइनमा एउटा)</label>
 <textarea id="editGallery"></textarea>
 </div>
 <div class="field">
@@ -154,11 +147,11 @@ Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
 <input id="editEmail" type="email">
 </div>
 <div class="actions">
-<button class="btn" id="saveButton" type="button">Save Changes</button>
-<button class="btn outline" id="logoutButton" type="button">Logout</button>
+<button id="saveButton" type="button">Save Changes</button>
+<button id="logoutButton" class="outline" type="button">Logout</button>
 <a class="btn outline" href="./">Website</a>
 </div>
-<p class="message" id="saveMessage"></p>
+<div class="msg" id="saveMessage"></div>
 </div>
 </div>
 </section>
@@ -167,12 +160,12 @@ Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
 <script>
 "use strict";
 
-/* SUPABASE CONFIG */
+/* Your existing Supabase project */
 const SUPABASE_URL="https://ncaxrapzirqlpfoptsrm.supabase.co";
 const SUPABASE_KEY="sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
 
-const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=id=>document.getElementById(id);
+const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 
 const DEFAULT={
 name:"Dilip Rimal",
@@ -187,9 +180,10 @@ email:"dlprml@gmail.com"
 let currentUser=null;
 let busy=false;
 
-function message(id,text,error=false){
-$(id).textContent=text;
-$(id).style.color=error?"#ffaaa5":"#ffd98a";
+function setMessage(id,text,type="info"){
+const el=$(id);
+el.textContent=text;
+el.style.color=type==="error"?"#ffaaa5":type==="success"?"#a9f0bc":"#ffd98a";
 }
 
 function render(c){
@@ -198,13 +192,15 @@ $("heroName").textContent=x.name;
 $("heroTagline").textContent=x.tagline;
 $("heroQuote").textContent=x.quote;
 $("aboutText").textContent=x.about;
+
 $("journeyList").replaceChildren();
 x.journey.forEach(item=>{
 const p=document.createElement("p");
-p.textContent=item.replace("|"," — ");
+p.textContent=String(item).replace("|"," — ");
 $("journeyList").append(p);
 });
-$("galleryList").textContent=x.gallery.join("  |  ");
+
+$("galleryList").textContent=x.gallery.join(" | ");
 $("contactEmail").textContent=x.email;
 $("contactEmail").href="mailto:"+x.email;
 }
@@ -213,8 +209,9 @@ async function loadPublic(){
 try{
 const {data,error}=await db.from("site_content")
 .select("content").eq("id","main").maybeSingle();
-if(!error&&data&&data.content)render(data.content);
-}catch(e){console.error(e)}
+if(error)throw error;
+if(data?.content)render(data.content);
+}catch(e){console.error("Public content:",e.message)}
 }
 
 function showLogin(){
@@ -230,22 +227,21 @@ const {data,error}=await db.from("admin_users")
 .eq("id",user.id)
 .maybeSingle();
 
-if(error)throw new Error("Admin verification: "+error.message);
-if(!data)throw new Error("यो User admin_users मा छैन।");
-if(data.role!=="admin")throw new Error("यो Account को role admin छैन।");
+if(error)throw new Error("Admin table error: "+error.message);
+if(!data)throw new Error("Admin user भेटिएन।");
+if(data.role!=="admin")throw new Error("यो User को role admin छैन।");
 return true;
 }
 
-async function fillDashboard(user){
-currentUser=user;
-$("adminIdentity").textContent=user.email||user.id;
-
+async function openDashboard(user){
 const {data,error}=await db.from("site_content")
 .select("content").eq("id","main").maybeSingle();
 
-if(error)throw error;
+if(error)throw new Error("Dashboard content error: "+error.message);
+
 const c={...DEFAULT,...(data?.content||{})};
 
+$("adminIdentity").textContent=user.email||user.id;
 $("editName").value=c.name;
 $("editTagline").value=c.tagline;
 $("editQuote").value=c.quote;
@@ -254,9 +250,10 @@ $("editJourney").value=c.journey.join("\n");
 $("editGallery").value=c.gallery.join("\n");
 $("editEmail").value=c.email;
 
+currentUser=user;
 $("loginPanel").classList.add("hidden");
 $("dashboardPanel").classList.remove("hidden");
-message("saveMessage","Dashboard सफलतापूर्वक खुल्यो।");
+setMessage("saveMessage","Dashboard खुल्यो।","success");
 }
 
 async function startAdmin(){
@@ -266,7 +263,7 @@ $("siteFooter").style.display="none";
 $("adminPage").style.display="flex";
 
 showLogin();
-message("loginMessage","Session जाँच हुँदैछ...");
+setMessage("loginMessage","Login गर्नुहोस्।");
 
 try{
 const {data,error}=await db.auth.getSession();
@@ -274,48 +271,55 @@ if(error)throw error;
 
 if(data.session?.user){
 await verifyAdmin(data.session.user);
-await fillDashboard(data.session.user);
-}else{
-message("loginMessage","Email र Password राखेर Login गर्नुहोस्।");
+await openDashboard(data.session.user);
 }
 }catch(e){
 await db.auth.signOut({scope:"local"});
 showLogin();
-message("loginMessage",e.message,true);
+setMessage("loginMessage",e.message,"error");
 }
 }
 
-$("loginForm").addEventListener("submit",async function(e){
+$("loginForm").addEventListener("submit",async e=>{
 e.preventDefault();
+
 if(busy)return;
 busy=true;
-$("loginButton").disabled=true;
-message("loginMessage","Login जाँच हुँदैछ...");
+
+const btn=$("loginButton");
+btn.disabled=true;
+setMessage("loginMessage","Login जाँच हुँदैछ...");
 
 try{
 const email=$("adminEmail").value.trim();
 const password=$("adminPassword").value;
 
-const {data,error}=await db.auth.signInWithPassword({email,password});
+if(!email||!password)throw new Error("Email र Password भर्नुहोस्।");
+
+const {data,error}=await db.auth.signInWithPassword({
+email:email,
+password:password
+});
+
 if(error)throw error;
-if(!data.user)throw new Error("User भेटिएन।");
+if(!data.user)throw new Error("Authentication User भेटिएन।");
 
 await verifyAdmin(data.user);
-await fillDashboard(data.user);
+await openDashboard(data.user);
 
 }catch(e){
 await db.auth.signOut({scope:"local"});
 showLogin();
-message("loginMessage","Login असफल: "+e.message,true);
+setMessage("loginMessage","Login असफल: "+e.message,"error");
 }finally{
 busy=false;
-$("loginButton").disabled=false;
+btn.disabled=false;
 }
 });
 
 $("saveButton").addEventListener("click",async()=>{
 if(!currentUser){
-message("saveMessage","Login आवश्यक छ।",true);
+setMessage("saveMessage","पहिले Login गर्नुहोस्।","error");
 return;
 }
 
@@ -338,10 +342,12 @@ updated_at:new Date().toISOString()
 },{onConflict:"id"});
 
 if(error)throw error;
+
 render(content);
-message("saveMessage","Website सफलतापूर्वक Save भयो।");
+setMessage("saveMessage","Website Save भयो।","success");
+
 }catch(e){
-message("saveMessage","Save Error: "+e.message,true);
+setMessage("saveMessage","Save Error: "+e.message,"error");
 }finally{
 $("saveButton").disabled=false;
 }
@@ -352,9 +358,9 @@ try{
 const {error}=await db.auth.signOut({scope:"local"});
 if(error)throw error;
 showLogin();
-message("loginMessage","Logout सफल भयो।");
+setMessage("loginMessage","Logout सफल भयो।");
 }catch(e){
-message("saveMessage",e.message,true);
+setMessage("saveMessage",e.message,"error");
 }
 });
 
