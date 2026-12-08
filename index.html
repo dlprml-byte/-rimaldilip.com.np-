@@ -1,40 +1,74 @@
+
 <!DOCTYPE html>
 <html lang="ne">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07152f">
 <meta name="description" content="Dilip Rimal को आधिकारिक वेबसाइट">
 <title>DILIP RIMAL | Official Website</title>
+
 <script>
 if(new URLSearchParams(location.search).has("admin")){
-document.documentElement.classList.add("admin-mode");
+ document.documentElement.classList.add("admin-mode");
 }
 </script>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#07152f;color:white;font-family:"Noto Sans Devanagari",Arial,sans-serif}
-header{padding:18px 6%;background:#030d20;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+body{
+ margin:0;background:#07152f;color:white;
+ font-family:"Noto Sans Devanagari",Arial,sans-serif
+}
+header{
+ padding:18px 6%;background:#030d20;
+ display:flex;justify-content:space-between;
+ align-items:center;flex-wrap:wrap;gap:12px
+}
 .logo{font-size:22px;font-weight:bold;color:#f5c65b}
 nav{display:flex;gap:15px;flex-wrap:wrap}
 a{color:white;text-decoration:none}
-.hero{min-height:500px;padding:70px 7%;display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(120deg,#07152f,#234d7c)}
+.hero{
+ min-height:500px;padding:70px 7%;
+ display:flex;align-items:center;justify-content:space-between;
+ gap:30px;background:linear-gradient(120deg,#07152f,#234d7c)
+}
 .hero h1{font-size:clamp(36px,7vw,65px)}
 .hero h1 span{color:#f5c65b}
 .hero p{line-height:1.8;color:#e0e9f5}
-.photo{width:250px;height:250px;border-radius:50%;object-fit:cover;border:5px solid #f5c65b}
+.photo{
+ width:250px;height:250px;border-radius:50%;
+ object-fit:cover;border:5px solid #f5c65b
+}
 section.content{max-width:1000px;margin:auto;padding:55px 6%}
-.card{background:#10264a;padding:25px;border-radius:14px;margin:15px 0;line-height:1.8;overflow-wrap:anywhere}
+.card{
+ background:#10264a;padding:25px;border-radius:14px;
+ margin:15px 0;line-height:1.8;overflow-wrap:anywhere
+}
 h2{color:#f5c65b}
 footer{text-align:center;padding:30px;background:#030b1b}
-button,.btn{background:#f5c65b;color:#07152f;border:0;padding:12px 20px;border-radius:8px;font-weight:bold;cursor:pointer;display:inline-block}
+button,.btn{
+ background:#f5c65b;color:#07152f;border:0;
+ padding:12px 20px;border-radius:8px;font-weight:bold;
+ cursor:pointer;display:inline-block
+}
 button:disabled{opacity:.6;cursor:not-allowed}
 .outline{background:transparent;color:#f5c65b;border:1px solid #f5c65b}
-#adminPage{display:none;min-height:100vh;align-items:center;justify-content:center;padding:20px}
-.admin-box{width:100%;max-width:750px;background:#10264a;padding:25px;border-radius:15px;border:1px solid #f5c65b66}
+#adminPage{
+ display:none;min-height:100vh;align-items:center;
+ justify-content:center;padding:20px
+}
+.admin-box{
+ width:100%;max-width:750px;background:#10264a;
+ padding:25px;border-radius:15px;border:1px solid #f5c65b66
+}
 .field{margin:15px 0}
 .field label{display:block;margin-bottom:7px}
-.field input,.field textarea{width:100%;padding:12px;border-radius:8px;border:1px solid #64748b;background:#07152f;color:white;font-family:inherit}
+.field input,.field textarea{
+ width:100%;padding:12px;border-radius:8px;
+ border:1px solid #64748b;background:#07152f;
+ color:white;font-family:inherit
+}
 .field textarea{min-height:80px}
 .field input[type=file]{padding:10px}
 .hidden{display:none!important}
@@ -42,17 +76,50 @@ button:disabled{opacity:.6;cursor:not-allowed}
 .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 .admin-section{border-top:1px solid #ffffff25;margin-top:25px;padding-top:15px}
 .admin-section h3{color:#f5c65b}
-.notice{background:#f5c65b;color:#07152f;padding:14px 20px;text-align:center;font-weight:bold}
-.social a{display:inline-block;margin:5px;padding:9px 14px;background:#234d7c;border-radius:7px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:15px}
-.media-item{background:#07152f;border-radius:10px;overflow:hidden;border:1px solid #ffffff20}
-.media-item img,.media-item video{width:100%;height:180px;object-fit:cover;display:block;background:#000}
+.notice{
+ background:#f5c65b;color:#07152f;padding:14px 20px;
+ text-align:center;font-weight:bold
+}
+.social{
+ display:flex;flex-wrap:wrap;gap:12px;margin-top:20px
+}
+.social a{
+ flex:1;min-width:130px;text-align:center;
+ padding:14px 18px;border-radius:12px;
+ background:linear-gradient(135deg,#234d7c,#10264a);
+ border:1px solid #f5c65b66;color:#fff;
+ font-weight:bold;transition:.3s
+}
+.social a:hover{background:#f5c65b;color:#07152f;transform:translateY(-3px)}
+.grid{
+ display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+ gap:14px;margin-top:15px
+}
+.media-item{
+ background:#07152f;border-radius:10px;overflow:hidden;
+ border:1px solid #ffffff20
+}
+.media-item img,.media-item video{
+ width:100%;height:180px;object-fit:cover;
+ display:block;background:#000
+}
 .media-item p{margin:0;padding:8px 10px;font-size:14px;line-height:1.5}
 .ad-card{border:1px solid #f5c65b66}
-.ad-card img{width:100%;max-height:260px;object-fit:cover;border-radius:10px;margin-bottom:10px}
-.ad-tag{display:inline-block;font-size:12px;background:#f5c65b;color:#07152f;padding:2px 8px;border-radius:5px;margin-bottom:8px;font-weight:bold}
+.ad-card img{
+ width:100%;max-height:260px;object-fit:cover;
+ border-radius:10px;margin-bottom:10px
+}
+.ad-tag{
+ display:inline-block;font-size:12px;background:#f5c65b;
+ color:#07152f;padding:2px 8px;border-radius:5px;
+ margin-bottom:8px;font-weight:bold
+}
 .note-date{color:#9fb3d1;font-size:13px}
-.item-row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#07152f;border-radius:8px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}
+.item-row{
+ display:flex;justify-content:space-between;align-items:center;
+ gap:10px;background:#07152f;border-radius:8px;
+ padding:10px 12px;margin:8px 0;overflow-wrap:anywhere
+}
 .item-row small{color:#9fb3d1}
 .danger{background:#b91c1c;color:white;padding:8px 12px;flex-shrink:0}
 html.admin-mode #siteHeader,
@@ -60,186 +127,188 @@ html.admin-mode #publicSite,
 html.admin-mode #siteFooter,
 html.admin-mode #publicNotice{display:none!important}
 html.admin-mode #adminPage{display:flex}
+
 @media(max-width:650px){
-.hero{flex-direction:column-reverse;text-align:center}
-.photo{width:190px;height:190px}
+ .hero{flex-direction:column-reverse;text-align:center}
+ .photo{width:190px;height:190px}
+ nav{gap:10px;font-size:13px}
 }
 </style>
 </head>
+
 <body>
 
 <header id="siteHeader">
-<div class="logo">DILIP RIMAL</div>
-<nav>
-<a href="#home">गृहपृष्ठ</a>
-<a href="#about">मेरो बारेमा</a>
-<a href="#journey">मेरो यात्रा</a>
-<a href="#gallery">ग्यालरी</a>
-<a href="#notes" id="navNotes" class="hidden">नोटहरू</a>
-<a href="#ads" id="navAds" class="hidden">विज्ञापन</a>
-<a href="#contact">सम्पर्क</a>
-</nav>
+ <div class="logo">DILIP RIMAL</div>
+ <nav>
+  <a href="#home">गृहपृष्ठ</a>
+  <a href="#about">मेरो बारेमा</a>
+  <a href="#journey">मेरो यात्रा</a>
+  <a href="#gallery">ग्यालरी</a>
+  <a href="#notes" id="navNotes" class="hidden">नोटहरू</a>
+  <a href="#ads" id="navAds" class="hidden">विज्ञापन</a>
+  <a href="#contact">सम्पर्क</a>
+ </nav>
 </header>
 
 <div id="publicNotice" class="notice hidden"></div>
 
 <main id="publicSite">
+
 <section class="hero" id="home">
-<div>
-<p>🇳🇵 WELCOME TO MY WEBSITE</p>
-<h1>नमस्कार,<br>म <span id="heroName">Dilip Rimal</span></h1>
-<p id="heroTagline">सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।</p>
-<p id="heroQuote">जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।</p>
-<a class="btn" href="#about">मेरो बारेमा</a>
-</div>
-<img class="photo" id="profilePhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal">
+ <div>
+  <p>🇳🇵 WELCOME TO MY WEBSITE</p>
+  <h1>नमस्कार,<br>म <span id="heroName">Dilip Rimal</span></h1>
+  <p id="heroTagline">सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।</p>
+  <p id="heroQuote">जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।</p>
+  <a class="btn" href="#about">मेरो बारेमा</a>
+ </div>
+ <img class="photo" id="profilePhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal">
 </section>
 
 <section class="content" id="about">
-<h2>मेरो बारेमा</h2>
-<div class="card" id="aboutText">म Dilip Rimal हुँ।</div>
+ <h2>मेरो बारेमा</h2>
+ <div class="card" id="aboutText">म Dilip Rimal हुँ।</div>
 </section>
 
 <section class="content" id="journey">
-<h2>मेरो यात्रा</h2>
-<div class="card" id="journeyList">मेरो जीवन यात्रा</div>
+ <h2>मेरो यात्रा</h2>
+ <div class="card" id="journeyList">मेरो जीवन यात्रा</div>
 </section>
 
 <section class="content" id="gallery">
-<h2>ग्यालरी</h2>
-<div class="card" id="galleryList">🇳🇵 नेपाल | सम्झनाहरू</div>
-<div class="grid" id="mediaGrid"></div>
+ <h2>ग्यालरी</h2>
+ <div class="card" id="galleryList">🇳🇵 नेपाल | सम्झनाहरू</div>
+ <div class="grid" id="mediaGrid"></div>
 </section>
 
 <section class="content hidden" id="notes">
-<h2>नोटहरू</h2>
-<div id="notesList"></div>
+ <h2>नोटहरू</h2>
+ <div id="notesList"></div>
 </section>
 
 <section class="content hidden" id="ads">
-<h2>विज्ञापन</h2>
-<div id="adsList"></div>
+ <h2>विज्ञापन</h2>
+ <div id="adsList"></div>
 </section>
 
 <section class="content" id="contact">
-<h2>सम्पर्क</h2>
-<div class="card">
-Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
-<div class="social" id="socialLinks"></div>
-</div>
+ <h2>सम्पर्क तथा Social Media</h2>
+ <div class="card">
+  Email: <a id="contactEmail" href="mailto:dlprml@gmail.com">dlprml@gmail.com</a>
+  <div class="social" id="socialLinks"></div>
+ </div>
 </section>
+
 </main>
 
 <footer id="siteFooter">
-<p>© <span id="year"></span> Dilip Rimal</p>
+ <p>© <span id="year"></span> Dilip Rimal</p>
+ <p>Developed by Dilip Rimal</p>
 </footer>
 
 <section id="adminPage">
 <div class="admin-box">
 
 <div id="loginPanel">
-<h2>🔐 Admin Login</h2>
-<p>Authorized administrator only</p>
-<form id="loginForm">
-<div class="field">
-<label for="adminEmail">Admin Email</label>
-<input id="adminEmail" type="email" value="dlprml@gmail.com" autocomplete="username" required>
-</div>
-<div class="field">
-<label for="adminPassword">Password</label>
-<input id="adminPassword" type="password" autocomplete="current-password" required>
-</div>
-<button id="loginButton" type="submit">Login</button>
-<a class="btn outline" href="./">Website हेर्नुहोस्</a>
-</form>
-<div class="msg" id="loginMessage" role="status"></div>
+ <h2>🔐 Admin Login</h2>
+ <p>Authorized administrator only</p>
+ <form id="loginForm">
+  <div class="field">
+   <label for="adminEmail">Admin Email</label>
+   <input id="adminEmail" type="email" value="dlprml@gmail.com" autocomplete="username" required>
+  </div>
+  <div class="field">
+   <label for="adminPassword">Password</label>
+   <input id="adminPassword" type="password" autocomplete="current-password" required>
+  </div>
+  <button id="loginButton" type="submit">Login</button>
+  <a class="btn outline" href="./">Website हेर्नुहोस्</a>
+ </form>
+ <div class="msg" id="loginMessage" role="status"></div>
 </div>
 
 <div id="dashboardPanel" class="hidden">
-<h2>⚙️ Admin Dashboard</h2>
-<p>Login: <span id="adminIdentity"></span></p>
+ <h2>⚙️ Admin Dashboard</h2>
+ <p>Login: <span id="adminIdentity"></span></p>
 
-<div class="admin-section">
-<h3>🌐 मुख्य वेबसाइट विवरण</h3>
-<div class="field"><label for="editName">Website Name</label><input id="editName"></div>
-<div class="field"><label for="editTagline">Tagline</label><textarea id="editTagline"></textarea></div>
-<div class="field"><label for="editQuote">Quote</label><textarea id="editQuote"></textarea></div>
+ <div class="admin-section">
+  <h3>🌐 मुख्य वेबसाइट विवरण</h3>
+  <div class="field"><label for="editName">Website Name</label><input id="editName"></div>
+  <div class="field"><label for="editTagline">Tagline</label><textarea id="editTagline"></textarea></div>
+  <div class="field"><label for="editQuote">Quote</label><textarea id="editQuote"></textarea></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>🖼️ प्रोफाइल फोटो</h3>
+  <div class="field"><label for="photoFile">नयाँ फोटो छान्नुहोस्</label><input id="photoFile" type="file" accept="image/*"></div>
+  <button id="uploadPhotoButton" type="button">फोटो Upload गर्नुहोस्</button>
+  <div class="field"><label for="editPhotoUrl">फोटोको URL</label><input id="editPhotoUrl" placeholder="फोटो URL"></div>
+  <div class="msg" id="photoMessage"></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>📢 वेबसाइट सूचना</h3>
+  <div class="field"><label for="editNotice">सूचना लेख्नुहोस्</label><textarea id="editNotice"></textarea></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>📝 वेबसाइट सामग्री</h3>
+  <div class="field"><label for="editAbout">About</label><textarea id="editAbout"></textarea></div>
+  <div class="field"><label for="editJourney">Journey (हरेक लाइनमा शीर्षक|विवरण)</label><textarea id="editJourney"></textarea></div>
+  <div class="field"><label for="editGallery">Gallery विवरण (हरेक लाइनमा एउटा)</label><textarea id="editGallery"></textarea></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>📞 सम्पर्क तथा Social Links</h3>
+  <div class="field"><label for="editEmail">Email</label><input id="editEmail" type="email"></div>
+  <div class="field"><label for="editFacebook">Facebook URL</label><input id="editFacebook" type="url"></div>
+  <div class="field"><label for="editYoutube">YouTube URL</label><input id="editYoutube" type="url"></div>
+  <div class="field"><label for="editInstagram">Instagram URL</label><input id="editInstagram" type="url"></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>🖼️🎬 फोटो / भिडियो ग्यालरी</h3>
+  <div class="field"><label for="mediaFile">फोटो वा भिडियो (फोटो 5 MB, भिडियो 50 MB सम्म)</label><input id="mediaFile" type="file" accept="image/*,video/*"></div>
+  <div class="field"><label for="mediaCaption">शीर्षक</label><input id="mediaCaption"></div>
+  <button id="addMediaButton" type="button">Upload गर्नुहोस्</button>
+  <div class="msg" id="mediaMessage"></div>
+  <div id="mediaAdminList"></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>📒 नोटहरू</h3>
+  <div class="field"><label for="noteTitle">शीर्षक</label><input id="noteTitle"></div>
+  <div class="field"><label for="noteText">नोट</label><textarea id="noteText"></textarea></div>
+  <button id="addNoteButton" type="button">नोट थप्नुहोस्</button>
+  <div class="msg" id="noteMessage"></div>
+  <div id="notesAdminList"></div>
+ </div>
+
+ <div class="admin-section">
+  <h3>📣 विज्ञापन</h3>
+  <div class="field"><label for="adTitle">शीर्षक</label><input id="adTitle"></div>
+  <div class="field"><label for="adText">विवरण</label><textarea id="adText"></textarea></div>
+  <div class="field"><label for="adLink">Link</label><input id="adLink" type="url"></div>
+  <div class="field"><label for="adImage">फोटो (5 MB सम्म)</label><input id="adImage" type="file" accept="image/*"></div>
+  <button id="addAdButton" type="button">विज्ञापन थप्नुहोस्</button>
+  <div class="msg" id="adMessage"></div>
+  <div id="adsAdminList"></div>
+ </div>
+
+ <div class="actions">
+  <button id="saveButton" type="button">Save Changes</button>
+  <button id="logoutButton" class="outline" type="button">Logout</button>
+  <a class="btn outline" href="./">Website</a>
+ </div>
+ <div class="msg" id="saveMessage"></div>
 </div>
 
-<div class="admin-section">
-<h3>🖼️ प्रोफाइल फोटो</h3>
-<div class="field">
-<label for="photoFile">नयाँ फोटो छान्नुहोस्</label>
-<input id="photoFile" type="file" accept="image/*">
-</div>
-<button id="uploadPhotoButton" type="button">फोटो Upload गर्नुहोस्</button>
-<div class="field">
-<label for="editPhotoUrl">फोटोको URL</label>
-<input id="editPhotoUrl" placeholder="Upload गरेपछि URL यहाँ देखिन्छ">
-</div>
-<div class="msg" id="photoMessage"></div>
-</div>
-
-<div class="admin-section">
-<h3>📢 वेबसाइट सूचना</h3>
-<div class="field"><label for="editNotice">सूचना लेख्नुहोस्</label><textarea id="editNotice" placeholder="यहाँ सार्वजनिक सूचना लेख्नुहोस्"></textarea></div>
-</div>
-
-<div class="admin-section">
-<h3>📝 वेबसाइट सामग्री</h3>
-<div class="field"><label for="editAbout">About</label><textarea id="editAbout"></textarea></div>
-<div class="field"><label for="editJourney">Journey (हरेक लाइनमा एउटा, "शीर्षक|विवरण" ढाँचामा)</label><textarea id="editJourney"></textarea></div>
-<div class="field"><label for="editGallery">Gallery विवरण (हरेक लाइनमा एउटा)</label><textarea id="editGallery"></textarea></div>
-</div>
-
-<div class="admin-section">
-<h3>📞 सम्पर्क तथा Social Links</h3>
-<div class="field"><label for="editEmail">Email</label><input id="editEmail" type="email"></div>
-<div class="field"><label for="editFacebook">Facebook URL</label><input id="editFacebook" type="url"></div>
-<div class="field"><label for="editYoutube">YouTube URL</label><input id="editYoutube" type="url"></div>
-<div class="field"><label for="editInstagram">Instagram URL</label><input id="editInstagram" type="url"></div>
-</div>
-
-<div class="admin-section">
-<h3>🖼️🎬 फोटो / भिडियो ग्यालरी</h3>
-<div class="field"><label for="mediaFile">फोटो वा भिडियो छान्नुहोस् (फोटो 5 MB, भिडियो 50 MB सम्म)</label><input id="mediaFile" type="file" accept="image/*,video/*"></div>
-<div class="field"><label for="mediaCaption">शीर्षक (वैकल्पिक)</label><input id="mediaCaption"></div>
-<button id="addMediaButton" type="button">Upload गर्नुहोस्</button>
-<div class="msg" id="mediaMessage" role="status"></div>
-<div id="mediaAdminList"></div>
-</div>
-
-<div class="admin-section">
-<h3>📒 नोटहरू</h3>
-<div class="field"><label for="noteTitle">शीर्षक</label><input id="noteTitle"></div>
-<div class="field"><label for="noteText">नोट</label><textarea id="noteText"></textarea></div>
-<button id="addNoteButton" type="button">नोट थप्नुहोस्</button>
-<div class="msg" id="noteMessage" role="status"></div>
-<div id="notesAdminList"></div>
-</div>
-
-<div class="admin-section">
-<h3>📣 विज्ञापन</h3>
-<div class="field"><label for="adTitle">शीर्षक</label><input id="adTitle"></div>
-<div class="field"><label for="adText">विवरण</label><textarea id="adText"></textarea></div>
-<div class="field"><label for="adLink">Link (वैकल्पिक)</label><input id="adLink" type="url" placeholder="https://..."></div>
-<div class="field"><label for="adImage">फोटो (वैकल्पिक, 5 MB सम्म)</label><input id="adImage" type="file" accept="image/*"></div>
-<button id="addAdButton" type="button">विज्ञापन थप्नुहोस्</button>
-<div class="msg" id="adMessage" role="status"></div>
-<div id="adsAdminList"></div>
-</div>
-
-<div class="actions">
-<button id="saveButton" type="button">Save Changes</button>
-<button id="logoutButton" class="outline" type="button">Logout</button>
-<a class="btn outline" href="./">Website</a>
-</div>
-<div class="msg" id="saveMessage" role="status"></div>
-</div>
 </div>
 </section>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+
 <script>
 "use strict";
 
@@ -248,572 +317,557 @@ const SUPABASE_KEY="sb_publishable_BZJ869pO2xNlrUTgiBZG6Q_cVrbKuz8";
 const $=id=>document.getElementById(id);
 
 const DEFAULT={
-name:"Dilip Rimal",
-tagline:"सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।",
-quote:"जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।",
-about:"म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु।",
-journey:["मेरो सुरुवात|नयाँ सपना र लक्ष्यसहित अगाडि बढ्दै।","नयाँ अनुभव|हरेक अनुभवबाट सिक्दै।"],
-gallery:["🇳🇵 नेपाल","सम्झनाहरू","नयाँ यात्रा"],
-email:"dlprml@gmail.com",
-photo:"./dilip_rimal.jpg",
-notice:"",
-facebook:"",
-youtube:"",
-instagram:"",
-notes:[],
-ads:[],
-media:[]
+ name:"Dilip Rimal",
+ tagline:"सपना ठूलो राखौँ, मेहनत निरन्तर गरौँ र आफ्नो पहिचान आफैँ बनाऔँ।",
+ quote:"जीवन एउटा यात्रा हो, हरेक दिन नयाँ सम्भावना हो।",
+ about:"म Dilip Rimal हुँ। आफ्नो लक्ष्य, मेहनत र सकारात्मक सोचका साथ अगाडि बढ्न मन पराउँछु।",
+ journey:["मेरो सुरुवात|नयाँ सपना र लक्ष्यसहित अगाडि बढ्दै।","नयाँ अनुभव|हरेक अनुभवबाट सिक्दै।"],
+ gallery:["🇳🇵 नेपाल","सम्झनाहरू","नयाँ यात्रा"],
+ email:"dlprml@gmail.com",
+ photo:"./dilip_rimal.jpg",
+ notice:"",
+ facebook:"https://www.facebook.com/share/1AN19BDiZm/",
+ youtube:"https://youtube.com/@diliprimal4991",
+ instagram:"https://www.instagram.com/dilip.rimal/",
+ notes:[],
+ ads:[],
+ media:[]
 };
 
-// Supabase library load भएन भने पनि साइट चल्छ (default सामग्रीसहित)
 const db=(window.supabase&&window.supabase.createClient)
-?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY)
-:null;
+ ?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY)
+ :null;
 
 let currentUser=null;
 let busy=false;
 let noteItems=[],adItems=[],mediaItems=[];
 
 function getContent(data){
-return {...DEFAULT,...(data||{})};
+ const x={...DEFAULT,...(data||{})};
+ ["facebook","youtube","instagram"].forEach(k=>{
+  if(!x[k])x[k]=DEFAULT[k];
+ });
+ return x;
 }
 
 function setMessage(id,text,type="info"){
-const el=$(id);
-el.textContent=text;
-el.style.color=type==="error"?"#ffaaa5":type==="success"?"#a9f0bc":"#ffd98a";
+ const el=$(id);
+ el.textContent=text;
+ el.style.color=type==="error"?"#ffaaa5":type==="success"?"#a9f0bc":"#ffd98a";
 }
 
 async function safeSignOut(){
-try{await db.auth.signOut({scope:"local"});}catch(e){console.error("Sign out:",e.message);}
+ try{if(db)await db.auth.signOut({scope:"local"});}
+ catch(e){console.error(e.message);}
 }
 
-// फोटो लोड नभए default फोटो देखाउने
 $("profilePhoto").addEventListener("error",()=>{
-const img=$("profilePhoto");
-const fallback=new URL(DEFAULT.photo,location.href).href;
-if(img.src!==fallback)img.src=DEFAULT.photo;
+ const img=$("profilePhoto");
+ if(!img.dataset.fallback){
+  img.dataset.fallback="1";
+  img.src=DEFAULT.photo;
+ }
 });
 
 function safeUrl(u){
-try{
-const p=new URL(String(u||""),location.href);
-return ["https:","http:"].includes(p.protocol)?p.href:"";
-}catch(e){return "";}
+ try{
+  const p=new URL(String(u||""),location.href);
+  return ["https:","http:"].includes(p.protocol)?p.href:"";
+ }catch(e){return "";}
 }
 
 function renderExtras(x){
-const grid=$("mediaGrid");
-grid.replaceChildren();
-(x.media||[]).forEach(m=>{
-const url=safeUrl(m.url);
-if(!url)return;
-const box=document.createElement("div");
-box.className="media-item";
-let el;
-if(m.type==="video"){
-el=document.createElement("video");
-el.controls=true;
-el.preload="metadata";
-el.playsInline=true;
-}else{
-el=document.createElement("img");
-el.loading="lazy";
-el.alt=m.caption||"Gallery";
-}
-el.src=url;
-box.append(el);
-if(m.caption){
-const p=document.createElement("p");
-p.textContent=m.caption;
-box.append(p);
-}
-grid.append(box);
-});
+ const grid=$("mediaGrid");
+ grid.replaceChildren();
 
-const notesBox=$("notesList");
-notesBox.replaceChildren();
-(x.notes||[]).forEach(n=>{
-const card=document.createElement("div");
-card.className="card";
-const h=document.createElement("h3");
-h.textContent=n.title||"नोट";
-const d=document.createElement("div");
-d.className="note-date";
-d.textContent=n.date||"";
-const t=document.createElement("div");
-t.style.whiteSpace="pre-line";
-t.textContent=n.text||"";
-card.append(h,d,t);
-notesBox.append(card);
-});
-const hasNotes=(x.notes||[]).length>0;
-$("notes").classList.toggle("hidden",!hasNotes);
-$("navNotes").classList.toggle("hidden",!hasNotes);
+ (x.media||[]).forEach(m=>{
+  const url=safeUrl(m.url);
+  if(!url)return;
+  const box=document.createElement("div");
+  box.className="media-item";
+  let el;
+  if(m.type==="video"){
+   el=document.createElement("video");
+   el.controls=true;
+   el.preload="metadata";
+   el.playsInline=true;
+  }else{
+   el=document.createElement("img");
+   el.loading="lazy";
+   el.alt=m.caption||"Gallery";
+  }
+  el.src=url;
+  box.append(el);
+  if(m.caption){
+   const p=document.createElement("p");
+   p.textContent=m.caption;
+   box.append(p);
+  }
+  grid.append(box);
+ });
 
-const adsBox=$("adsList");
-adsBox.replaceChildren();
-(x.ads||[]).forEach(a=>{
-const card=document.createElement("div");
-card.className="card ad-card";
-const tag=document.createElement("span");
-tag.className="ad-tag";
-tag.textContent="विज्ञापन";
-card.append(tag);
-const imgUrl=safeUrl(a.image);
-if(a.image&&imgUrl){
-const im=document.createElement("img");
-im.src=imgUrl;
-im.alt=a.title||"विज्ञापन";
-im.loading="lazy";
-card.append(im);
-}
-const h=document.createElement("h3");
-h.textContent=a.title||"";
-const t=document.createElement("div");
-t.style.whiteSpace="pre-line";
-t.textContent=a.text||"";
-card.append(h,t);
-const link=a.link?safeUrl(a.link):"";
-if(link){
-const b=document.createElement("a");
-b.className="btn";
-b.href=link;
-b.target="_blank";
-b.rel="noopener noreferrer sponsored";
-b.textContent="थप हेर्नुहोस्";
-b.style.marginTop="12px";
-card.append(b);
-}
-adsBox.append(card);
-});
-const hasAds=(x.ads||[]).length>0;
-$("ads").classList.toggle("hidden",!hasAds);
-$("navAds").classList.toggle("hidden",!hasAds);
+ const notesBox=$("notesList");
+ notesBox.replaceChildren();
+ (x.notes||[]).forEach(n=>{
+  const card=document.createElement("div");
+  card.className="card";
+  const h=document.createElement("h3");
+  h.textContent=n.title||"नोट";
+  const d=document.createElement("div");
+  d.className="note-date";
+  d.textContent=n.date||"";
+  const t=document.createElement("div");
+  t.style.whiteSpace="pre-line";
+  t.textContent=n.text||"";
+  card.append(h,d,t);
+  notesBox.append(card);
+ });
+
+ const hasNotes=(x.notes||[]).length>0;
+ $("notes").classList.toggle("hidden",!hasNotes);
+ $("navNotes").classList.toggle("hidden",!hasNotes);
+
+ const adsBox=$("adsList");
+ adsBox.replaceChildren();
+ (x.ads||[]).forEach(a=>{
+  const card=document.createElement("div");
+  card.className="card ad-card";
+  const tag=document.createElement("span");
+  tag.className="ad-tag";
+  tag.textContent="विज्ञापन";
+  card.append(tag);
+  const imgUrl=safeUrl(a.image);
+  if(imgUrl){
+   const im=document.createElement("img");
+   im.src=imgUrl;
+   im.alt=a.title||"विज्ञापन";
+   im.loading="lazy";
+   card.append(im);
+  }
+  const h=document.createElement("h3");
+  h.textContent=a.title||"";
+  const t=document.createElement("div");
+  t.style.whiteSpace="pre-line";
+  t.textContent=a.text||"";
+  card.append(h,t);
+  const link=a.link?safeUrl(a.link):"";
+  if(link){
+   const b=document.createElement("a");
+   b.className="btn";
+   b.href=link;
+   b.target="_blank";
+   b.rel="noopener noreferrer sponsored";
+   b.textContent="थप हेर्नुहोस्";
+   b.style.marginTop="12px";
+   card.append(b);
+  }
+  adsBox.append(card);
+ });
+
+ const hasAds=(x.ads||[]).length>0;
+ $("ads").classList.toggle("hidden",!hasAds);
+ $("navAds").classList.toggle("hidden",!hasAds);
 }
 
 function render(data){
-const x=getContent(data);
-$("heroName").textContent=x.name||DEFAULT.name;
-$("heroTagline").textContent=x.tagline;
-$("heroQuote").textContent=x.quote;
-$("aboutText").textContent=x.about;
-$("profilePhoto").src=x.photo||DEFAULT.photo;
+ const x=getContent(data);
+ $("heroName").textContent=x.name||DEFAULT.name;
+ $("heroTagline").textContent=x.tagline;
+ $("heroQuote").textContent=x.quote;
+ $("aboutText").textContent=x.about;
+ $("profilePhoto").dataset.fallback="";
+ $("profilePhoto").src=x.photo||DEFAULT.photo;
 
-$("journeyList").replaceChildren();
-(x.journey||[]).forEach(item=>{
-const p=document.createElement("p");
-p.textContent=String(item).replace("|"," — ");
-$("journeyList").append(p);
-});
+ $("journeyList").replaceChildren();
+ (x.journey||[]).forEach(item=>{
+  const p=document.createElement("p");
+  p.textContent=String(item).replace("|"," — ");
+  $("journeyList").append(p);
+ });
 
-$("galleryList").textContent=(x.gallery||[]).join(" | ");
-renderExtras(x);
+ $("galleryList").textContent=(x.gallery||[]).join(" | ");
+ renderExtras(x);
 
-const emailEl=$("contactEmail");
-emailEl.textContent=x.email||"";
-emailEl.href=x.email?"mailto:"+x.email:"#contact";
+ const emailEl=$("contactEmail");
+ emailEl.textContent=x.email||"";
+ emailEl.href=x.email?"mailto:"+x.email:"#contact";
 
-const notice=$("publicNotice");
-notice.textContent=x.notice||"";
-notice.classList.toggle("hidden",!x.notice);
+ const socials=$("socialLinks");
+ socials.replaceChildren();
 
-const socials=$("socialLinks");
-socials.replaceChildren();
-[
-["Facebook",x.facebook],
-["YouTube",x.youtube],
-["Instagram",x.instagram]
-].forEach(([name,url])=>{
-if(url){
-try{
-const parsed=new URL(url);
-if(!["https:","http:"].includes(parsed.protocol))return;
-const a=document.createElement("a");
-a.href=parsed.href;
-a.target="_blank";
-a.rel="noopener noreferrer";
-a.textContent=name;
-socials.append(a);
-}catch(e){}
-}
-});
+ [
+  ["📘 Facebook",x.facebook],
+  ["▶ YouTube",x.youtube],
+  ["📸 Instagram",x.instagram]
+ ].forEach(([name,url])=>{
+  const parsed=safeUrl(url);
+  if(!parsed)return;
+  const a=document.createElement("a");
+  a.href=parsed;
+  a.target="_blank";
+  a.rel="noopener noreferrer";
+  a.textContent=name;
+  socials.append(a);
+ });
+
+ const notice=$("publicNotice");
+ notice.textContent=x.notice||"";
+ notice.classList.toggle("hidden",!x.notice);
 }
 
 async function loadPublic(){
-if(!db)return;
-try{
-const {data,error}=await db.from("site_content")
-.select("content").eq("id","main").maybeSingle();
-if(error)throw error;
-if(data?.content)render(data.content);
-}catch(e){
-console.error("Public content:",e.message);
-}
+ if(!db)return;
+ try{
+  const {data,error}=await db.from("site_content")
+   .select("content").eq("id","main").maybeSingle();
+  if(error)throw error;
+  if(data?.content)render(data.content);
+  else render(DEFAULT);
+ }catch(e){
+  console.error("Public content:",e.message);
+  render(DEFAULT);
+ }
 }
 
 function showLogin(){
-currentUser=null;
-$("loginPanel").classList.remove("hidden");
-$("dashboardPanel").classList.add("hidden");
-$("adminPassword").value="";
+ currentUser=null;
+ $("loginPanel").classList.remove("hidden");
+ $("dashboardPanel").classList.add("hidden");
+ $("adminPassword").value="";
 }
 
 async function verifyAdmin(user){
-const {data,error}=await db.from("admin_users")
-.select("id,email,role").eq("id",user.id).maybeSingle();
-if(error)throw new Error("Admin table error: "+error.message);
-if(!data)throw new Error("Admin user भेटिएन।");
-if(data.role!=="admin")throw new Error("यो User को role admin छैन।");
-return true;
+ const {data,error}=await db.from("admin_users")
+  .select("id,email,role").eq("id",user.id).maybeSingle();
+ if(error)throw new Error("Admin table error: "+error.message);
+ if(!data)throw new Error("Admin user भेटिएन।");
+ if(data.role!=="admin")throw new Error("यो User को role admin छैन।");
+ return true;
 }
 
 function adminRow(text,sub,onDelete){
-const row=document.createElement("div");
-row.className="item-row";
-const info=document.createElement("div");
-const b=document.createElement("div");
-b.textContent=text;
-info.append(b);
-if(sub){
-const sm=document.createElement("small");
-sm.textContent=sub;
-info.append(sm);
-}
-const del=document.createElement("button");
-del.type="button";
-del.className="danger";
-del.textContent="हटाउनुहोस्";
-del.addEventListener("click",onDelete);
-row.append(info,del);
-return row;
+ const row=document.createElement("div");
+ row.className="item-row";
+ const info=document.createElement("div");
+ const b=document.createElement("div");
+ b.textContent=text;
+ info.append(b);
+ if(sub){
+  const sm=document.createElement("small");
+  sm.textContent=sub;
+  info.append(sm);
+ }
+ const del=document.createElement("button");
+ del.type="button";
+ del.className="danger";
+ del.textContent="हटाउनुहोस्";
+ del.addEventListener("click",onDelete);
+ row.append(info,del);
+ return row;
 }
 
 function renderAdminLists(){
-const m=$("mediaAdminList");
-m.replaceChildren();
-mediaItems.forEach((it,i)=>{
-m.append(adminRow((it.type==="video"?"🎬 ":"🖼️ ")+(it.caption||"(शीर्षक छैन)"),it.url,()=>{
-mediaItems.splice(i,1);
-renderAdminLists();
-setMessage("mediaMessage","हटाइयो। अब Save Changes थिच्नुहोस्।");
-}));
-});
+ const m=$("mediaAdminList");
+ m.replaceChildren();
+ mediaItems.forEach((it,i)=>{
+  m.append(adminRow((it.type==="video"?"🎬 ":"🖼️ ")+(it.caption||"(शीर्षक छैन)"),it.url,()=>{
+   mediaItems.splice(i,1);
+   renderAdminLists();
+   setMessage("mediaMessage","हटाइयो। अब Save Changes थिच्नुहोस्।");
+  }));
+ });
 
-const n=$("notesAdminList");
-n.replaceChildren();
-noteItems.forEach((it,i)=>{
-n.append(adminRow(it.title||"नोट",it.date||"",()=>{
-noteItems.splice(i,1);
-renderAdminLists();
-setMessage("noteMessage","हटाइयो। अब Save Changes थिच्नुहोस्।");
-}));
-});
+ const n=$("notesAdminList");
+ n.replaceChildren();
+ noteItems.forEach((it,i)=>{
+  n.append(adminRow(it.title||"नोट",it.date||"",()=>{
+   noteItems.splice(i,1);
+   renderAdminLists();
+   setMessage("noteMessage","हटाइयो। अब Save Changes थिच्नुहोस्।");
+  }));
+ });
 
-const a=$("adsAdminList");
-a.replaceChildren();
-adItems.forEach((it,i)=>{
-a.append(adminRow("📣 "+(it.title||"विज्ञापन"),it.link||"",()=>{
-adItems.splice(i,1);
-renderAdminLists();
-setMessage("adMessage","हटाइयो। अब Save Changes थिच्नुहोस्।");
-}));
-});
+ const a=$("adsAdminList");
+ a.replaceChildren();
+ adItems.forEach((it,i)=>{
+  a.append(adminRow("📣 "+(it.title||"विज्ञापन"),it.link||"",()=>{
+   adItems.splice(i,1);
+   renderAdminLists();
+   setMessage("adMessage","हटाइयो। अब Save Changes थिच्नुहोस्।");
+  }));
+ });
 }
 
 async function uploadFile(file,folder){
-const dot=file.name.lastIndexOf(".");
-const rawExt=dot>-1?file.name.slice(dot+1):"";
-const ext=rawExt.replace(/[^a-zA-Z0-9]/g,"")||(file.type.startsWith("video/")?"mp4":"jpg");
-const path=folder+"/"+currentUser.id+"-"+Date.now()+"."+ext;
-const {error}=await db.storage.from("site-media").upload(path,file,{
-upsert:true,
-contentType:file.type
-});
-if(error)throw error;
-return db.storage.from("site-media").getPublicUrl(path).data.publicUrl;
+ const dot=file.name.lastIndexOf(".");
+ const rawExt=dot>-1?file.name.slice(dot+1):"";
+ const ext=rawExt.replace(/[^a-zA-Z0-9]/g,"")||(file.type.startsWith("video/")?"mp4":"jpg");
+ const path=folder+"/"+currentUser.id+"-"+Date.now()+"."+ext;
+ const {error}=await db.storage.from("site-media").upload(path,file,{
+  upsert:true,contentType:file.type
+ });
+ if(error)throw error;
+ return db.storage.from("site-media").getPublicUrl(path).data.publicUrl;
 }
 
 async function openDashboard(user){
-const {data,error}=await db.from("site_content")
-.select("content").eq("id","main").maybeSingle();
-if(error)throw new Error("Dashboard content error: "+error.message);
+ const {data,error}=await db.from("site_content")
+  .select("content").eq("id","main").maybeSingle();
+ if(error)throw new Error("Dashboard content error: "+error.message);
 
-const c=getContent(data?.content);
-$("adminIdentity").textContent=user.email||user.id;
-$("editName").value=c.name;
-$("editTagline").value=c.tagline;
-$("editQuote").value=c.quote;
-$("editAbout").value=c.about;
-$("editJourney").value=(c.journey||[]).join("\n");
-$("editGallery").value=(c.gallery||[]).join("\n");
-$("editEmail").value=c.email;
-$("editPhotoUrl").value=c.photo;
-$("editNotice").value=c.notice;
-$("editFacebook").value=c.facebook;
-$("editYoutube").value=c.youtube;
-$("editInstagram").value=c.instagram;
-mediaItems=Array.isArray(c.media)?[...c.media]:[];
-noteItems=Array.isArray(c.notes)?[...c.notes]:[];
-adItems=Array.isArray(c.ads)?[...c.ads]:[];
-renderAdminLists();
+ const c=getContent(data?.content);
+ $("adminIdentity").textContent=user.email||user.id;
+ $("editName").value=c.name;
+ $("editTagline").value=c.tagline;
+ $("editQuote").value=c.quote;
+ $("editAbout").value=c.about;
+ $("editJourney").value=(c.journey||[]).join("\n");
+ $("editGallery").value=(c.gallery||[]).join("\n");
+ $("editEmail").value=c.email;
+ $("editPhotoUrl").value=c.photo;
+ $("editNotice").value=c.notice;
+ $("editFacebook").value=c.facebook;
+ $("editYoutube").value=c.youtube;
+ $("editInstagram").value=c.instagram;
 
-currentUser=user;
-$("loginPanel").classList.add("hidden");
-$("dashboardPanel").classList.remove("hidden");
-setMessage("saveMessage","Dashboard खुल्यो।","success");
+ mediaItems=Array.isArray(c.media)?[...c.media]:[];
+ noteItems=Array.isArray(c.notes)?[...c.notes]:[];
+ adItems=Array.isArray(c.ads)?[...c.ads]:[];
+ renderAdminLists();
+
+ currentUser=user;
+ $("loginPanel").classList.add("hidden");
+ $("dashboardPanel").classList.remove("hidden");
+ setMessage("saveMessage","Dashboard खुल्यो।","success");
 }
 
 async function startAdmin(){
-showLogin();
-
-if(!db){
-setMessage("loginMessage","Supabase लोड भएन। Internet जाँच गरी पेज Refresh गर्नुहोस्।","error");
-$("loginButton").disabled=true;
-return;
-}
-
-setMessage("loginMessage","Login गर्नुहोस्।");
-
-try{
-const {data,error}=await db.auth.getSession();
-if(error)throw error;
-if(data.session?.user){
-await verifyAdmin(data.session.user);
-await openDashboard(data.session.user);
-}
-}catch(e){
-await safeSignOut();
-showLogin();
-setMessage("loginMessage",e.message,"error");
-}
+ showLogin();
+ if(!db){
+  setMessage("loginMessage","Supabase लोड भएन। Internet जाँच गरी Refresh गर्नुहोस्।","error");
+  $("loginButton").disabled=true;
+  return;
+ }
+ setMessage("loginMessage","Login गर्नुहोस्।");
+ try{
+  const {data,error}=await db.auth.getSession();
+  if(error)throw error;
+  if(data.session?.user){
+   await verifyAdmin(data.session.user);
+   await openDashboard(data.session.user);
+  }
+ }catch(e){
+  await safeSignOut();
+  showLogin();
+  setMessage("loginMessage",e.message,"error");
+ }
 }
 
 $("loginForm").addEventListener("submit",async e=>{
-e.preventDefault();
-if(busy||!db)return;
-busy=true;
-const btn=$("loginButton");
-btn.disabled=true;
-setMessage("loginMessage","Login जाँच हुँदैछ...");
-
-try{
-const {data,error}=await db.auth.signInWithPassword({
-email:$("adminEmail").value.trim(),
-password:$("adminPassword").value
-});
-if(error)throw error;
-if(!data.user)throw new Error("Authentication User भेटिएन।");
-await verifyAdmin(data.user);
-await openDashboard(data.user);
-}catch(e){
-await safeSignOut();
-showLogin();
-setMessage("loginMessage","Login असफल: "+e.message,"error");
-}finally{
-busy=false;
-btn.disabled=false;
-}
+ e.preventDefault();
+ if(busy||!db)return;
+ busy=true;
+ const btn=$("loginButton");
+ btn.disabled=true;
+ setMessage("loginMessage","Login जाँच हुँदैछ...");
+ try{
+  const {data,error}=await db.auth.signInWithPassword({
+   email:$("adminEmail").value.trim(),
+   password:$("adminPassword").value
+  });
+  if(error)throw error;
+  if(!data.user)throw new Error("Authentication User भेटिएन।");
+  await verifyAdmin(data.user);
+  await openDashboard(data.user);
+ }catch(e){
+  await safeSignOut();
+  showLogin();
+  setMessage("loginMessage","Login असफल: "+e.message,"error");
+ }finally{
+  busy=false;
+  btn.disabled=false;
+ }
 });
 
 $("uploadPhotoButton").addEventListener("click",async()=>{
-if(!currentUser){
-setMessage("photoMessage","पहिले Login गर्नुहोस्।","error");
-return;
-}
-const file=$("photoFile").files[0];
-if(!file){
-setMessage("photoMessage","पहिले फोटो छान्नुहोस्।","error");
-return;
-}
-if(!file.type.startsWith("image/")){
-setMessage("photoMessage","Image फाइल मात्र छान्नुहोस्।","error");
-return;
-}
-if(file.size>5*1024*1024){
-setMessage("photoMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","error");
-return;
-}
-
-const button=$("uploadPhotoButton");
-button.disabled=true;
-setMessage("photoMessage","फोटो Upload हुँदैछ...");
-
-try{
-// फाइल नामामा "." नभए पनि सही extension निकाल्ने
-const dot=file.name.lastIndexOf(".");
-const rawExt=dot>-1?file.name.slice(dot+1):"";
-const ext=rawExt.replace(/[^a-zA-Z0-9]/g,"")||"jpg";
-const path="profile/"+currentUser.id+"-"+Date.now()+"."+ext;
-const {error}=await db.storage.from("site-media").upload(path,file,{
-upsert:true,
-contentType:file.type
-});
-if(error)throw error;
-
-const {data}=db.storage.from("site-media").getPublicUrl(path);
-$("editPhotoUrl").value=data.publicUrl;
-$("profilePhoto").src=data.publicUrl;
-setMessage("photoMessage","फोटो Upload भयो। अब Save Changes थिच्नुहोस्।","success");
-}catch(e){
-setMessage("photoMessage","Upload Error: "+e.message,"error");
-}finally{
-button.disabled=false;
-}
+ if(!currentUser){
+  setMessage("photoMessage","पहिले Login गर्नुहोस्।","error");
+  return;
+ }
+ const file=$("photoFile").files[0];
+ if(!file||!file.type.startsWith("image/")){
+  setMessage("photoMessage","Image फोटो छान्नुहोस्।","error");
+  return;
+ }
+ if(file.size>5*1024*1024){
+  setMessage("photoMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","error");
+  return;
+ }
+ const button=$("uploadPhotoButton");
+ button.disabled=true;
+ setMessage("photoMessage","फोटो Upload हुँदैछ...");
+ try{
+  const url=await uploadFile(file,"profile");
+  $("editPhotoUrl").value=url;
+  $("profilePhoto").src=url;
+  setMessage("photoMessage","फोटो Upload भयो। अब Save Changes थिच्नुहोस्।","success");
+ }catch(e){
+  setMessage("photoMessage","Upload Error: "+e.message,"error");
+ }finally{
+  button.disabled=false;
+ }
 });
 
 $("addMediaButton").addEventListener("click",async()=>{
-if(!currentUser){
-setMessage("mediaMessage","पहिले Login गर्नुहोस्।","error");
-return;
-}
-const file=$("mediaFile").files[0];
-if(!file){
-setMessage("mediaMessage","पहिले फोटो वा भिडियो छान्नुहोस्।","error");
-return;
-}
-const isVideo=file.type.startsWith("video/");
-const isImage=file.type.startsWith("image/");
-if(!isVideo&&!isImage){
-setMessage("mediaMessage","फोटो वा भिडियो फाइल मात्र छान्नुहोस्।","error");
-return;
-}
-const max=isVideo?50*1024*1024:5*1024*1024;
-if(file.size>max){
-setMessage("mediaMessage",isVideo?"भिडियो 50 MB भन्दा सानो हुनुपर्छ।":"फोटो 5 MB भन्दा सानो हुनुपर्छ।","error");
-return;
-}
-const btn=$("addMediaButton");
-btn.disabled=true;
-setMessage("mediaMessage","Upload हुँदैछ... (भिडियोमा केही समय लाग्न सक्छ)");
-try{
-const url=await uploadFile(file,"gallery");
-mediaItems.push({type:isVideo?"video":"image",url:url,caption:$("mediaCaption").value.trim()});
-$("mediaFile").value="";
-$("mediaCaption").value="";
-renderAdminLists();
-setMessage("mediaMessage","Upload भयो। अब Save Changes थिच्नुहोस्।","success");
-}catch(e){
-setMessage("mediaMessage","Upload Error: "+e.message,"error");
-}finally{
-btn.disabled=false;
-}
+ if(!currentUser){
+  setMessage("mediaMessage","पहिले Login गर्नुहोस्।","error");
+  return;
+ }
+ const file=$("mediaFile").files[0];
+ if(!file){
+  setMessage("mediaMessage","पहिले फोटो वा भिडियो छान्नुहोस्।","error");
+  return;
+ }
+ const isVideo=file.type.startsWith("video/");
+ const isImage=file.type.startsWith("image/");
+ if(!isVideo&&!isImage){
+  setMessage("mediaMessage","फोटो वा भिडियो फाइल मात्र छान्नुहोस्।","error");
+  return;
+ }
+ if(file.size>(isVideo?50:5)*1024*1024){
+  setMessage("mediaMessage","फाइलको आकार सीमा नाघ्यो।","error");
+  return;
+ }
+ const btn=$("addMediaButton");
+ btn.disabled=true;
+ setMessage("mediaMessage","Upload हुँदैछ...");
+ try{
+  const url=await uploadFile(file,"gallery");
+  mediaItems.push({type:isVideo?"video":"image",url,caption:$("mediaCaption").value.trim()});
+  $("mediaFile").value="";
+  $("mediaCaption").value="";
+  renderAdminLists();
+  setMessage("mediaMessage","Upload भयो। अब Save Changes थिच्नुहोस्।","success");
+ }catch(e){
+  setMessage("mediaMessage","Upload Error: "+e.message,"error");
+ }finally{
+  btn.disabled=false;
+ }
 });
 
 $("addNoteButton").addEventListener("click",()=>{
-if(!currentUser){
-setMessage("noteMessage","पहिले Login गर्नुहोस्।","error");
-return;
-}
-const title=$("noteTitle").value.trim();
-const text=$("noteText").value.trim();
-if(!title&&!text){
-setMessage("noteMessage","शीर्षक वा नोट लेख्नुहोस्।","error");
-return;
-}
-noteItems.unshift({id:Date.now(),title:title,text:text,date:new Date().toISOString().slice(0,10)});
-$("noteTitle").value="";
-$("noteText").value="";
-renderAdminLists();
-setMessage("noteMessage","नोट थपियो। अब Save Changes थिच्नुहोस्।","success");
+ if(!currentUser){
+  setMessage("noteMessage","पहिले Login गर्नुहोस्।","error");
+  return;
+ }
+ const title=$("noteTitle").value.trim();
+ const text=$("noteText").value.trim();
+ if(!title&&!text){
+  setMessage("noteMessage","शीर्षक वा नोट लेख्नुहोस्।","error");
+  return;
+ }
+ noteItems.unshift({id:Date.now(),title,text,date:new Date().toISOString().slice(0,10)});
+ $("noteTitle").value="";
+ $("noteText").value="";
+ renderAdminLists();
+ setMessage("noteMessage","नोट थपियो। अब Save Changes थिच्नुहोस्।","success");
 });
 
 $("addAdButton").addEventListener("click",async()=>{
-if(!currentUser){
-setMessage("adMessage","पहिले Login गर्नुहोस्।","error");
-return;
-}
-const title=$("adTitle").value.trim();
-const text=$("adText").value.trim();
-const link=$("adLink").value.trim();
-const file=$("adImage").files[0];
-if(!title){
-setMessage("adMessage","विज्ञापनको शीर्षक लेख्नुहोस्।","error");
-return;
-}
-if(link&&!/^https?:\/\//i.test(link)){
-setMessage("adMessage","Link https:// वा http:// बाट सुरु हुनुपर्छ।","error");
-return;
-}
-if(file&&(!file.type.startsWith("image/")||file.size>5*1024*1024)){
-setMessage("adMessage","फोटो Image हुनुपर्छ र 5 MB भन्दा सानो हुनुपर्छ।","error");
-return;
-}
-const btn=$("addAdButton");
-btn.disabled=true;
-setMessage("adMessage","थपिँदैछ...");
-try{
-let image="";
-if(file)image=await uploadFile(file,"ads");
-adItems.unshift({id:Date.now(),title:title,text:text,link:link,image:image});
-$("adTitle").value="";
-$("adText").value="";
-$("adLink").value="";
-$("adImage").value="";
-renderAdminLists();
-setMessage("adMessage","विज्ञापन थपियो। अब Save Changes थिच्नुहोस्।","success");
-}catch(e){
-setMessage("adMessage","Error: "+e.message,"error");
-}finally{
-btn.disabled=false;
-}
+ if(!currentUser){
+  setMessage("adMessage","पहिले Login गर्नुहोस्।","error");
+  return;
+ }
+ const title=$("adTitle").value.trim();
+ const text=$("adText").value.trim();
+ const link=$("adLink").value.trim();
+ const file=$("adImage").files[0];
+ if(!title){
+  setMessage("adMessage","विज्ञापनको शीर्षक लेख्नुहोस्।","error");
+  return;
+ }
+ if(link&&!/^https?:\/\//i.test(link)){
+  setMessage("adMessage","Link https:// बाट सुरु हुनुपर्छ।","error");
+  return;
+ }
+ if(file&&(!file.type.startsWith("image/")||file.size>5*1024*1024)){
+  setMessage("adMessage","फोटो Image हुनुपर्छ र 5 MB भन्दा सानो हुनुपर्छ।","error");
+  return;
+ }
+ const btn=$("addAdButton");
+ btn.disabled=true;
+ setMessage("adMessage","थपिँदैछ...");
+ try{
+  let image="";
+  if(file)image=await uploadFile(file,"ads");
+  adItems.unshift({id:Date.now(),title,text,link,image});
+  $("adTitle").value="";
+  $("adText").value="";
+  $("adLink").value="";
+  $("adImage").value="";
+  renderAdminLists();
+  setMessage("adMessage","विज्ञापन थपियो। अब Save Changes थिच्नुहोस्।","success");
+ }catch(e){
+  setMessage("adMessage","Error: "+e.message,"error");
+ }finally{
+  btn.disabled=false;
+ }
 });
 
 $("saveButton").addEventListener("click",async()=>{
-if(!currentUser){
-setMessage("saveMessage","पहिले Login गर्नुहोस्।","error");
-return;
-}
-
-const content={
-name:$("editName").value.trim()||DEFAULT.name,
-tagline:$("editTagline").value.trim(),
-quote:$("editQuote").value.trim(),
-about:$("editAbout").value.trim(),
-journey:$("editJourney").value.split("\n").map(x=>x.trim()).filter(Boolean),
-gallery:$("editGallery").value.split("\n").map(x=>x.trim()).filter(Boolean),
-email:$("editEmail").value.trim()||DEFAULT.email,
-photo:$("editPhotoUrl").value.trim()||DEFAULT.photo,
-notice:$("editNotice").value.trim(),
-facebook:$("editFacebook").value.trim(),
-youtube:$("editYoutube").value.trim(),
-instagram:$("editInstagram").value.trim(),
-media:mediaItems,
-notes:noteItems,
-ads:adItems
-};
-
-const saveBtn=$("saveButton");
-try{
-saveBtn.disabled=true;
-setMessage("saveMessage","Save हुँदैछ...");
-const {error}=await db.from("site_content").upsert({
-id:"main",
-content:content,
-updated_at:new Date().toISOString()
-},{onConflict:"id"});
-if(error)throw error;
-render(content);
-setMessage("saveMessage","Website Save भयो।","success");
-}catch(e){
-setMessage("saveMessage","Save Error: "+e.message,"error");
-}finally{
-saveBtn.disabled=false;
-}
+ if(!currentUser||!db){
+  setMessage("saveMessage","पहिले Login गर्नुहोस्।","error");
+  return;
+ }
+ const content={
+  name:$("editName").value.trim()||DEFAULT.name,
+  tagline:$("editTagline").value.trim(),
+  quote:$("editQuote").value.trim(),
+  about:$("editAbout").value.trim(),
+  journey:$("editJourney").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  gallery:$("editGallery").value.split("\n").map(x=>x.trim()).filter(Boolean),
+  email:$("editEmail").value.trim()||DEFAULT.email,
+  photo:$("editPhotoUrl").value.trim()||DEFAULT.photo,
+  notice:$("editNotice").value.trim(),
+  facebook:$("editFacebook").value.trim()||DEFAULT.facebook,
+  youtube:$("editYoutube").value.trim()||DEFAULT.youtube,
+  instagram:$("editInstagram").value.trim()||DEFAULT.instagram,
+  media:mediaItems,
+  notes:noteItems,
+  ads:adItems
+ };
+ const saveBtn=$("saveButton");
+ try{
+  saveBtn.disabled=true;
+  setMessage("saveMessage","Save हुँदैछ...");
+  const {error}=await db.from("site_content").upsert({
+   id:"main",
+   content:content,
+   updated_at:new Date().toISOString()
+  },{onConflict:"id"});
+  if(error)throw error;
+  render(content);
+  setMessage("saveMessage","Website Save भयो।","success");
+ }catch(e){
+  setMessage("saveMessage","Save Error: "+e.message,"error");
+ }finally{
+  saveBtn.disabled=false;
+ }
 });
 
 $("logoutButton").addEventListener("click",async()=>{
-await safeSignOut();
-showLogin();
-setMessage("loginMessage","Logout सफल भयो।");
+ await safeSignOut();
+ showLogin();
+ setMessage("loginMessage","Logout सफल भयो।");
 });
 
 $("year").textContent=new Date().getFullYear();
 
 if(document.documentElement.classList.contains("admin-mode")){
-startAdmin();
+ startAdmin();
 }else{
-loadPublic();
+ render(DEFAULT);
+ loadPublic();
 }
 </script>
 </body>
