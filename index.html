@@ -173,7 +173,7 @@ html.admin-mode #adminPage{display:flex}
   <div class="field"><label for="editInstagram">Instagram URL</label><input id="editInstagram" type="url"></div>
  </div>
  <div class="asec"><h3>🖼️🎬 फोटो / भिडियो (फोटो 5 MB, भिडियो 50 MB सम्म)</h3>
-  <div class="field"><input id="mediaFile" type="file" accept="image/*,video/*"></div>
+  <div class="field"><input id="mediaFile" type="file" accept="image/*,video/*" multiple></div>
   <div class="field"><label for="mediaCaption">शीर्षक</label><input id="mediaCaption"></div>
   <button id="addMediaButton" type="button">Upload गर्नुहोस्</button>
   <div class="msg" id="mediaMessage"></div><div id="mediaAdminList"></div>
@@ -206,6 +206,7 @@ const db=(window.supabase&&window.supabase.createClient)?window.supabase.createC
 let user=null,busy=false,media=[];
 const getC=d=>{const x={...D,...(d||{})};["facebook","youtube","instagram"].forEach(k=>{if(!x[k])x[k]=D[k]});return x};
 const msg=(id,t,ty)=>{const e=$(id);e.textContent=t;e.style.color=ty==="e"?"#ffaaa5":ty==="s"?"#a9f0bc":"#ffd98a"};
+const nep=n=>String(n).replace(/[0-9]/g,d=>"०१२३४५६७८९"[+d]);
 const safeUrl=u=>{try{const p=new URL(String(u||""),location.href);return /^https?:$/.test(p.protocol)?p.href:""}catch(e){return""}};
 const signOut=async()=>{try{if(db)await db.auth.signOut({scope:"local"})}catch(e){console.error(e.message)}};
 
@@ -338,18 +339,24 @@ $("uploadPhotoButton").addEventListener("click",async()=>{
 
 $("addMediaButton").addEventListener("click",async()=>{
  if(!user)return msg("mediaMessage","पहिले Login गर्नुहोस्।","e");
- const f=$("mediaFile").files[0];
- if(!f)return msg("mediaMessage","फोटो वा भिडियो छान्नुहोस्।","e");
- const v=f.type.startsWith("video/");
- if(!v&&!f.type.startsWith("image/"))return msg("mediaMessage","फोटो वा भिडियो मात्र छान्नुहोस्।","e");
- if(f.size>(v?50:5)*1024*1024)return msg("mediaMessage","फाइलको आकार सीमा नाघ्यो।","e");
- const b=$("addMediaButton");b.disabled=true;msg("mediaMessage","Upload हुँदैछ...");
- try{
-  const url=await uploadFile(f,"gallery");
-  media.push({type:v?"video":"image",url,caption:$("mediaCaption").value.trim()});
-  $("mediaFile").value="";$("mediaCaption").value="";renderMediaAdmin();
-  msg("mediaMessage","Upload भयो। अब Save Changes थिच्नुहोस्।","s");
- }catch(e){msg("mediaMessage","Upload Error: "+e.message,"e")}finally{b.disabled=false}
+ const files=[...$("mediaFile").files];
+ if(!files.length)return msg("mediaMessage","फोटो वा भिडियो छान्नुहोस् (एकैपटक धेरै छान्न मिल्छ)।","e");
+ const b=$("addMediaButton");b.disabled=true;
+ let ok=0,bad=[];
+ for(let i=0;i<files.length;i++){
+  const f=files[i],v=f.type.startsWith("video/");
+  if(!v&&!f.type.startsWith("image/")){bad.push(f.name+" (फाइल प्रकार मिलेन)");continue}
+  if(f.size>(v?50:5)*1024*1024){bad.push(f.name+" (साइज धेरै ठूलो)");continue}
+  msg("mediaMessage","Upload हुँदैछ... "+nep(i+1)+"/"+nep(files.length));
+  try{
+   const url=await uploadFile(f,"gallery");
+   media.push({type:v?"video":"image",url,caption:files.length===1?$("mediaCaption").value.trim():""});
+   ok++;renderMediaAdmin();
+  }catch(er){bad.push(f.name+" ("+er.message+")")}
+ }
+ $("mediaFile").value="";$("mediaCaption").value="";
+ msg("mediaMessage",nep(ok)+" वटा Upload भयो। अब Save Changes थिच्नुहोस्।"+(bad.length?" असफल: "+bad.join(", "):""),bad.length?"e":"s");
+ b.disabled=false;
 });
 
 $("saveButton").addEventListener("click",async()=>{
@@ -366,7 +373,10 @@ $("saveButton").addEventListener("click",async()=>{
  try{
   const {error}=await db.from("site_content").upsert({id:"main",content,updated_at:new Date().toISOString()},{onConflict:"id"});
   if(error)throw error;
-  render(content);msg("saveMessage","Website Save भयो।","s");
+  const chk=await db.from("site_content").select("content").eq("id","main").maybeSingle();
+  if(chk.error)throw chk.error;
+  const n=((chk.data&&chk.data.content&&chk.data.content.media)||[]).length;
+  render(content);msg("saveMessage","Website Save भयो। सार्वजनिक साइटमा ग्यालरीका "+nep(n)+" फोटो/भिडियो सेभ भएको पुष्टि भयो।","s");
  }catch(e){msg("saveMessage","Save Error: "+e.message,"e")}finally{b.disabled=false}
 });
 
