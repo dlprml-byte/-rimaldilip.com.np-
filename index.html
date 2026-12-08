@@ -30,6 +30,7 @@ background:linear-gradient(135deg,transparent 48%,#f4f8ff 49%,#9fb6d8 60%,#4a6aa
 .brand h2{font-size:30px;color:var(--navy);font-weight:800;line-height:1}
 .brand .off{font-family:'Great Vibes',cursive;font-size:32px;color:var(--red)}
 .brand small{display:block;color:var(--blue);font-weight:600;font-size:13px}
+.brand .role{color:var(--red);font-weight:700;font-size:14px;margin-top:2px}
 nav{margin-left:auto;background:rgba(255,255,255,.93);border-radius:16px;display:flex;overflow:hidden;flex-wrap:wrap;box-shadow:0 6px 20px rgba(0,0,0,.2)}
 nav a{color:var(--navy);font-size:14px;font-weight:600;padding:12px 18px;text-align:center}
 nav a:hover{background:#e7eefc}
@@ -98,7 +99,7 @@ html.admin-mode #adminPage{display:flex}
  <div class="hrow">
   <div class="prof">
    <img class="photo" id="profilePhoto" src="./dilip_rimal.jpg" alt="Dilip Rimal">
-   <div class="brand"><h2>DILIP RIMAL</h2><div class="off">Official Website</div><small>Dream • Develop • Digital Nepal</small></div>
+   <div class="brand"><h2>DILIP RIMAL</h2><div class="off">Official Website</div><small>Dream • Develop • Digital Nepal</small><small class="role">Founder &amp; Developer of D SATHI</small></div>
   </div>
   <nav>
    <a class="on" href="#home">Home</a><a href="#about">About Me</a><a href="#journey">मेरो यात्रा</a><a href="#gallery">ग्यालरी</a>
@@ -263,7 +264,15 @@ function renderMediaAdmin(){
  const m=$("mediaAdminList");m.replaceChildren();
  media.forEach((it,i)=>{
   const row=document.createElement("div");row.className="row";
-  const t=document.createElement("div");t.textContent=(it.type==="video"?"🎬 ":"🖼️ ")+(it.caption||"(शीर्षक छैन)");
+  const t=document.createElement("div");
+  const nm=document.createElement("div");nm.textContent=(it.type==="video"?"🎬 ":"🖼️ ")+(it.caption||"(शीर्षक छैन)");t.append(nm);
+  const u=safeUrl(it.url);
+  if(it.type!=="video"&&u){
+   const im=document.createElement("img");im.src=u;im.alt="";im.style.cssText="width:90px;height:70px;object-fit:cover;border-radius:6px;margin-top:6px;display:block";
+   const w=document.createElement("small");w.style.cssText="color:#a9f0bc;display:block";w.textContent="✅ फोटो खुल्यो";
+   im.onerror=function(){im.remove();w.style.color="#ffaaa5";w.textContent="⚠️ फोटो खुलेन: Supabase Storage मा site-media Bucket Public छैन होला"};
+   t.append(im,w);
+  }
   const d=document.createElement("button");d.type="button";d.className="danger";d.textContent="हटाउनुहोस्";
   d.addEventListener("click",()=>{media.splice(i,1);renderMediaAdmin();msg("mediaMessage","हटाइयो। अब Save Changes थिच्नुहोस्।")});
   row.append(t,d);m.append(row);
