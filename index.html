@@ -76,6 +76,15 @@ button:disabled{opacity:.6}
 .msg{padding:8px 0;overflow-wrap:anywhere}
 .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 .row{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#07152f;border-radius:8px;padding:10px 12px;margin:8px 0;overflow-wrap:anywhere}
+.ad-card{max-width:728px;margin:16px auto;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.35);text-align:center;display:block}
+.ad-card img{width:100%;height:auto;display:block}
+.ad-card .ab{padding:14px 16px}
+.ad-card h3{margin:0 0 6px;font-size:24px;line-height:1.3}
+.ad-card p{margin:0;font-size:16px;line-height:1.6;white-space:pre-line}
+.ad-card small{display:block;padding:0 0 8px;color:#777;font-size:12px}
+.crow{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0}
+.crow label{display:flex;align-items:center;gap:8px}
+.crow input[type=color]{width:54px;height:40px;padding:2px;border:1px solid #64748b;border-radius:8px;background:#07152f;cursor:pointer}
 html.admin-mode #siteTop,html.admin-mode #publicSite,html.admin-mode #siteFooter{display:none!important}
 html.admin-mode #adminPage{display:flex}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}nav{margin-left:0;width:100%;justify-content:center}}
@@ -126,6 +135,8 @@ html.admin-mode #adminPage{display:flex}
  <a class="cd" href="#gallery"><i>🖼️</i><b>Gallery</b><small>ग्यालरी</small></a>
  <a class="cd" href="#contact"><i>✉️</i><b>Contact</b><small>सम्पर्क</small></a>
 </section>
+
+<section class="content hidden" id="ads" style="padding-top:25px;padding-bottom:5px"><h2>📢 विज्ञापन</h2><div id="adBox"></div></section>
 
 <section class="content" id="about"><h2>मेरो बारेमा</h2><div class="card" id="aboutText"></div></section>
 <section class="content" id="journey"><h2>मेरो यात्रा</h2><div class="card" id="journeyList"></div></section>
@@ -178,6 +189,19 @@ html.admin-mode #adminPage{display:flex}
   <button id="addMediaButton" type="button">Upload गर्नुहोस्</button>
   <div class="msg" id="mediaMessage"></div><div id="mediaAdminList"></div>
  </div>
+ <div class="asec"><h3>📢 विज्ञापन</h3>
+  <div class="field"><label for="adFile">विज्ञापनको फोटो (5 MB सम्म)</label><input id="adFile" type="file" accept="image/*"></div>
+  <div class="field"><label for="adTitle">शीर्षक</label><input id="adTitle"></div>
+  <div class="field"><label for="adDesc">विज्ञापनको लेख</label><textarea id="adDesc"></textarea></div>
+  <div class="field"><label for="adLink">क्लिक गर्दा जाने लिङ्क (https://...)</label><input id="adLink" type="url"></div>
+  <div class="crow">
+   <label>शीर्षकको रङ <input id="adTitleColor" type="color" value="#d32f2f"></label>
+   <label>लेखको रङ <input id="adTextColor" type="color" value="#333333"></label>
+   <label>पृष्ठभूमिको रङ <input id="adBgColor" type="color" value="#fff8e1"></label>
+  </div>
+  <button id="addAdButton" type="button">विज्ञापन थप्नुहोस्</button>
+  <div class="msg" id="adMessage"></div><div id="adAdminList"></div>
+ </div>
  <div class="acts"><button id="saveButton" type="button">Save Changes</button><button id="logoutButton" class="outline" type="button">Logout</button><a class="btn outline" href="./">Website</a></div>
  <div class="msg" id="saveMessage"></div>
 </div>
@@ -200,10 +224,10 @@ const D={
  facebook:"https://www.facebook.com/share/1AN19BDiZm/",
  youtube:"https://youtube.com/@diliprimal4991",
  instagram:"https://www.instagram.com/dilip.rimal/",
- media:[]
+ media:[],ads:[]
 };
 const db=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
-let user=null,busy=false,media=[];
+let user=null,busy=false,media=[],ads=[];
 const getC=d=>{const x={...D,...(d||{})};["facebook","youtube","instagram"].forEach(k=>{if(!x[k])x[k]=D[k]});return x};
 const msg=(id,t,ty)=>{const e=$(id);e.textContent=t;e.style.color=ty==="e"?"#ffaaa5":ty==="s"?"#a9f0bc":"#ffd98a"};
 const nep=n=>String(n).replace(/[0-9]/g,d=>"०१२३४५६७८९"[+d]);
@@ -211,6 +235,30 @@ const safeUrl=u=>{try{const p=new URL(String(u||""),location.href);return /^http
 const signOut=async()=>{try{if(db)await db.auth.signOut({scope:"local"})}catch(e){console.error(e.message)}};
 
 $("profilePhoto").addEventListener("error",()=>{const i=$("profilePhoto");if(!i.dataset.fb){i.dataset.fb="1";i.src=D.photo}});
+
+const colorOk=c=>/^#[0-9a-fA-F]{6}$/.test(c||"");
+function buildAd(a){
+ const link=safeUrl(a.link);
+ const card=document.createElement(link?"a":"div");card.className="ad-card";
+ if(link){card.href=link;card.target="_blank";card.rel="sponsored noopener"}
+ card.style.background=colorOk(a.bgColor)?a.bgColor:"#fff8e1";
+ const u=safeUrl(a.image);
+ if(u){const im=document.createElement("img");im.src=u;im.alt=a.title||"विज्ञापन";im.loading="lazy";card.append(im)}
+ if(a.title||a.desc){
+  const b=document.createElement("div");b.className="ab";
+  if(a.title){const h=document.createElement("h3");h.textContent=a.title;h.style.color=colorOk(a.titleColor)?a.titleColor:"#d32f2f";b.append(h)}
+  if(a.desc){const p=document.createElement("p");p.textContent=a.desc;p.style.color=colorOk(a.textColor)?a.textColor:"#333333";b.append(p)}
+  card.append(b);
+ }
+ const sm=document.createElement("small");sm.textContent="विज्ञापन";card.append(sm);
+ return card;
+}
+function renderAds(list){
+ const box=$("adBox");box.replaceChildren();
+ const act=(Array.isArray(list)?list:[]).filter(a=>a&&a.active!==false&&safeUrl(a.image));
+ act.forEach(a=>box.append(buildAd(a)));
+ $("ads").classList.toggle("hidden",!act.length);
+}
 
 function render(data){
  const x=getC(data);
@@ -240,6 +288,7 @@ function render(data){
   $(id).href=p;
   const a=document.createElement("a");a.href=p;a.target="_blank";a.rel="noopener noreferrer";a.textContent=n;s.append(a);
  });
+ renderAds(x.ads);
  const nt=$("publicNotice");nt.textContent=x.notice||"";nt.classList.toggle("hidden",!x.notice);
 }
 
@@ -280,6 +329,23 @@ function renderMediaAdmin(){
  });
 }
 
+function renderAdsAdmin(){
+ const m=$("adAdminList");m.replaceChildren();
+ ads.forEach((a,i)=>{
+  const row=document.createElement("div");row.className="row";
+  const t=document.createElement("div");
+  const nm=document.createElement("div");nm.textContent=(a.active===false?"⏸️ बन्द: ":"✅ चलिरहेको: ")+(a.title||"(शीर्षक छैन)");t.append(nm);
+  const u=safeUrl(a.image);
+  if(u){const im=document.createElement("img");im.src=u;im.alt="";im.style.cssText="width:90px;height:70px;object-fit:cover;border-radius:6px;margin-top:6px;display:block";t.append(im)}
+  const bx=document.createElement("div");bx.style.cssText="display:flex;gap:8px;flex-wrap:wrap";
+  const tg=document.createElement("button");tg.type="button";tg.className="outline";tg.textContent=a.active===false?"चालु गर्नुहोस्":"बन्द गर्नुहोस्";
+  tg.addEventListener("click",()=>{a.active=a.active===false;renderAdsAdmin();msg("adMessage","बदलियो। अब Save Changes थिच्नुहोस्।")});
+  const d=document.createElement("button");d.type="button";d.className="danger";d.textContent="हटाउनुहोस्";
+  d.addEventListener("click",()=>{ads.splice(i,1);renderAdsAdmin();msg("adMessage","हटाइयो। अब Save Changes थिच्नुहोस्।")});
+  bx.append(tg,d);row.append(t,bx);m.append(row);
+ });
+}
+
 async function uploadFile(file,folder){
  const dot=file.name.lastIndexOf(".");
  const ext=(dot>-1?file.name.slice(dot+1):"").replace(/[^a-zA-Z0-9]/g,"")||(file.type.startsWith("video/")?"mp4":"jpg");
@@ -300,6 +366,7 @@ async function openDashboard(u){
  $("editEmail").value=c.email;$("editPhotoUrl").value=c.photo;
  $("editFacebook").value=c.facebook;$("editYoutube").value=c.youtube;$("editInstagram").value=c.instagram;
  media=Array.isArray(c.media)?[...c.media]:[];renderMediaAdmin();
+ ads=Array.isArray(c.ads)?c.ads.map(a=>({...a})):[];renderAdsAdmin();
  user=u;
  $("loginPanel").classList.add("hidden");$("dashboardPanel").classList.remove("hidden");
  msg("saveMessage","Dashboard खुल्यो।","s");
@@ -359,6 +426,24 @@ $("addMediaButton").addEventListener("click",async()=>{
  b.disabled=false;
 });
 
+$("addAdButton").addEventListener("click",async()=>{
+ if(!user)return msg("adMessage","पहिले Login गर्नुहोस्।","e");
+ const f=$("adFile").files[0];
+ if(!f||!f.type.startsWith("image/"))return msg("adMessage","विज्ञापनको फोटो छान्नुहोस्।","e");
+ if(f.size>5*1024*1024)return msg("adMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","e");
+ const link=$("adLink").value.trim();
+ if(link&&!safeUrl(link))return msg("adMessage","लिङ्क https:// बाट सुरु हुनुपर्छ।","e");
+ const b=$("addAdButton");b.disabled=true;msg("adMessage","Upload हुँदैछ...");
+ try{
+  const image=await uploadFile(f,"ads");
+  ads.push({image,title:$("adTitle").value.trim(),desc:$("adDesc").value.trim(),link,
+   titleColor:$("adTitleColor").value,textColor:$("adTextColor").value,bgColor:$("adBgColor").value,active:true});
+  renderAdsAdmin();
+  $("adFile").value="";$("adTitle").value="";$("adDesc").value="";$("adLink").value="";
+  msg("adMessage","विज्ञापन थपियो। अब Save Changes थिच्नुहोस्।","s");
+ }catch(e){msg("adMessage","Upload Error: "+e.message,"e")}finally{b.disabled=false}
+});
+
 $("saveButton").addEventListener("click",async()=>{
  if(!user||!db)return msg("saveMessage","पहिले Login गर्नुहोस्।","e");
  const lines=id=>$(id).value.split("\n").map(x=>x.trim()).filter(Boolean);
@@ -367,7 +452,7 @@ $("saveButton").addEventListener("click",async()=>{
   about:$("editAbout").value.trim(),journey:lines("editJourney"),gallery:lines("editGallery"),
   email:$("editEmail").value.trim()||D.email,photo:$("editPhotoUrl").value.trim()||D.photo,notice:$("editNotice").value.trim(),
   facebook:$("editFacebook").value.trim()||D.facebook,youtube:$("editYoutube").value.trim()||D.youtube,
-  instagram:$("editInstagram").value.trim()||D.instagram,media
+  instagram:$("editInstagram").value.trim()||D.instagram,media,ads
  };
  const b=$("saveButton");b.disabled=true;msg("saveMessage","Save हुँदैछ...");
  try{
