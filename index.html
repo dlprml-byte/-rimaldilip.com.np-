@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ne">
 <head>
@@ -6,7 +7,10 @@
 <meta name="theme-color" content="#0a1f55">
 <meta name="description" content="Dilip Rimal को आधिकारिक वेबसाइट">
 <title>DILIP RIMAL | Official Website</title>
-<script>if(new URLSearchParams(location.search).has("admin"))document.documentElement.classList.add("admin-mode");</script>
+<script>
+if(new URLSearchParams(location.search).has("admin"))
+document.documentElement.classList.add("admin-mode");
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@500;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
@@ -21,8 +25,7 @@ a{color:inherit;text-decoration:none}
 .s1{background:#e00}.s2{background:#1877f2}.s3{background:#c13584}
 .notice{background:var(--gold);color:var(--navy);padding:12px 20px;text-align:center;font-weight:700}
 .hero{position:relative;padding:18px 20px 40px;overflow:hidden;background:linear-gradient(180deg,#2f7fe0,#7db9f2 40%,#cfe6fb 62%,#2b5aa8)}
-.hero::before{content:"";position:absolute;left:0;right:0;bottom:180px;height:250px;opacity:.9;
-background:linear-gradient(135deg,transparent 48%,#f4f8ff 49%,#9fb6d8 60%,#4a6aa5 61%) 0 100%/320px 230px repeat-x,linear-gradient(225deg,transparent 48%,#fff 49%,#a9bedb 60%,#557ab5 61%) 160px 100%/320px 190px repeat-x}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:180px;height:250px;opacity:.9;background:linear-gradient(135deg,transparent 48%,#f4f8ff 49%,#9fb6d8 60%,#4a6aa5 61%) 0 100%/320px 230px repeat-x,linear-gradient(225deg,transparent 48%,#fff 49%,#a9bedb 60%,#557ab5 61%) 160px 100%/320px 190px repeat-x}
 .hero>*{position:relative}
 .hrow{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .prof{display:flex;align-items:center;gap:14px}
@@ -54,6 +57,7 @@ nav a.ds{background:var(--navy);color:#fff}
 .cd b{display:block;font-size:18px}
 .cd small{font-size:14px}
 section.content{max-width:1000px;margin:auto;padding:45px 6%}
+#ads{padding-top:25px;padding-bottom:5px}
 .card{background:#10264a;padding:25px;border-radius:14px;margin:15px 0;line-height:1.8;overflow-wrap:anywhere}
 h2{color:var(--gold)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:15px}
@@ -128,6 +132,13 @@ html.admin-mode #adminPage{display:flex}
  </div>
 </section>
 
+<!-- विज्ञापन Hero Section को तुरुन्तै तल -->
+<section class="content hidden" id="ads">
+ <h2>📢 विज्ञापन</h2>
+ <div id="adBox"></div>
+</section>
+
+<!-- Cards Section विज्ञापनपछि -->
 <section class="cards">
  <a class="cd" href="#about"><i>🏔️</i><b>About Me</b><small>मेरो बारेमा</small></a>
  <a class="cd" href="#journey"><i>🛤️</i><b>My Journey</b><small>मेरो यात्रा</small></a>
@@ -135,8 +146,6 @@ html.admin-mode #adminPage{display:flex}
  <a class="cd" href="#gallery"><i>🖼️</i><b>Gallery</b><small>ग्यालरी</small></a>
  <a class="cd" href="#contact"><i>✉️</i><b>Contact</b><small>सम्पर्क</small></a>
 </section>
-
-<section class="content hidden" id="ads" style="padding-top:25px;padding-bottom:5px"><h2>📢 विज्ञापन</h2><div id="adBox"></div></section>
 
 <section class="content" id="about"><h2>मेरो बारेमा</h2><div class="card" id="aboutText"></div></section>
 <section class="content" id="journey"><h2>मेरो यात्रा</h2><div class="card" id="journeyList"></div></section>
@@ -468,7 +477,12 @@ $("saveButton").addEventListener("click",async()=>{
 $("logoutButton").addEventListener("click",async()=>{await signOut();showLogin();msg("loginMessage","Logout सफल भयो।")});
 
 $("year").textContent=new Date().getFullYear();
-if(document.documentElement.classList.contains("admin-mode")){startAdmin()}else{render(D);loadPublic()}
+if(document.documentElement.classList.contains("admin-mode")){
+ startAdmin();
+}else{
+ render(D);
+ loadPublic();
+}
 </script>
 </body>
 </html>
