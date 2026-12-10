@@ -516,7 +516,7 @@ function render(data){
  });
 
  renderAds(x.ads);
-
+ 
  const nt=$("publicNotice");
  nt.textContent=x.notice||"";
  nt.classList.toggle("hidden",!x.notice);
@@ -571,11 +571,17 @@ async function uploadFile(file,folder){
 
  if(error)throw error;
 
- return db.storage.from("site-media")
-  .getPublicUrl(path).data.publicUrl;
+ const result=db.storage.from("site-media").getPublicUrl(path);
+ const publicUrl=result&&result.data?result.data.publicUrl:"";
+
+ if(!safeUrl(publicUrl)){
+  throw new Error("Upload भयो तर Public URL प्राप्त भएन।");
+ }
+
+ return publicUrl;
 }
 
-/* सबै विवरण Save गर्ने साझा Function */
+/* सबै विवरण Save गर्ने र Database बाट पुष्टि गर्ने Function */
 async function saveCurrentContent(messageId="saveMessage"){
  if(!user||!db){
   msg(messageId,"पहिले Login गर्नुहोस्।","e");
@@ -583,7 +589,7 @@ async function saveCurrentContent(messageId="saveMessage"){
  }
 
  if(saving){
-  msg(messageId,"Save हुँदैछ, कृपया पर्खनुहोस्।");
+  msg(messageId,"Save हुँदैछ, कृपया पर्खनुहोस्।","e");
   return false;
  }
 
@@ -604,39 +610,55 @@ async function saveCurrentContent(messageId="saveMessage"){
   facebook:$("editFacebook").value.trim()||D.facebook,
   youtube:$("editYoutube").value.trim()||D.youtube,
   instagram:$("editInstagram").value.trim()||D.instagram,
-  media:media,
-  ads:ads
+  media:media.map(a=>({...a})),
+  ads:ads.map(a=>({...a}))
  };
 
  try{
   msg(messageId,"Database मा Save हुँदैछ...");
 
-  const {error}=await db.from("site_content").upsert({
-   id:"main",
-   content:content,
-   updated_at:new Date().toISOString()
-  },{onConflict:"id"});
+  const {data,error}=await db.from("site_content")
+   .upsert({
+    id:"main",
+    content:content,
+    updated_at:new Date().toISOString()
+   },{onConflict:"id"})
+   .select("content")
+   .single();
 
   if(error)throw error;
 
-  const check=await db.from("site_content")
-   .select("content")
-   .eq("id","main")
-   .maybeSingle();
-
-  if(check.error)throw check.error;
-
-  if(!check.data||!check.data.content){
-   throw new Error("Save पछि Database मा विवरण भेटिएन।");
+  if(!data||!data.content){
+   throw new Error("Database बाट Save भएको विवरण आएन।");
   }
 
-  render(check.data.content);
-  msg(messageId,"✅ सफल भयो! वेबसाइटमा Save भयो।","s");
+  const savedAds=data.content.ads;
+
+  if(!Array.isArray(savedAds)){
+   throw new Error("Database मा ads array भेटिएन।");
+  }
+
+  if(savedAds.length!==content.ads.length){
+   throw new Error(
+    "विज्ञापन संख्या मिलेन। पठाइएको: "+
+    content.ads.length+
+    ", Database मा: "+
+    savedAds.length
+   );
+  }
+
+  ads=savedAds.map(a=>({...a}));
+  render(data.content);
+  renderAdsAdmin();
+
+  msg(messageId,"✅ Database मा सफलतापूर्वक Save भयो।","s");
   return true;
 
  }catch(e){
+  console.error("Save Error:",e);
   msg(messageId,"❌ Save Error: "+e.message,"e");
   return false;
+
  }finally{
   saving=false;
  }
@@ -682,7 +704,7 @@ function renderMediaAdmin(){
   d.textContent="हटाउनुहोस्";
 
   d.addEventListener("click",async()=>{
-   const old=[...media];
+   const old=media.map(a=>({...a}));
    media.splice(i,1);
    renderMediaAdmin();
 
@@ -751,7 +773,7 @@ function renderAdsAdmin(){
   d.textContent="हटाउनुहोस्";
 
   d.addEventListener("click",async()=>{
-   const old=[...ads];
+   const old=ads.map(x=>({...x}));
    ads.splice(i,1);
    renderAdsAdmin();
 
@@ -794,7 +816,7 @@ async function openDashboard(u){
  $("editYoutube").value=c.youtube;
  $("editInstagram").value=c.instagram;
 
- media=Array.isArray(c.media)?[...c.media]:[];
+ media=Array.isArray(c.media)?c.media.map(a=>({...a})):[];
  renderMediaAdmin();
 
  ads=Array.isArray(c.ads)?c.ads.map(a=>({...a})):[];
@@ -967,9 +989,15 @@ $("addMediaButton").addEventListener("click",async()=>{
  b.disabled=false;
 });
 
-/* विज्ञापन थप्ने र स्वतः Save गर्ने */
+/* विज्ञापन थप्ने र Database मा पुष्टि गर्ने */
 $("addAdButton").addEventListener("click",async()=>{
- if(!user)return msg("adMessage","पहिले Login गर्नुहोस्।","e");
+ if(!user){
+  return msg("adMessage","पहिले Admin Login गर्नुहोस्।","e");
+ }
+
+ if(saving){
+  return msg("adMessage","अर्को Save प्रक्रिया चलिरहेको छ।","e");
+ }
 
  const f=$("adFile").files[0];
 
@@ -989,6 +1017,8 @@ $("addAdButton").addEventListener("click",async()=>{
 
  const b=$("addAdButton");
  b.disabled=true;
+
+ const oldAds=ads.map(a=>({...a}));
 
  try{
   msg("adMessage","विज्ञापन फोटो Upload हुँदैछ...");
@@ -1016,14 +1046,18 @@ $("addAdButton").addEventListener("click",async()=>{
    $("adTitle").value="";
    $("adDesc").value="";
    $("adLink").value="";
-   msg("adMessage","✅ विज्ञापन थपियो र स्वतः Save भयो।","s");
+   msg("adMessage","✅ विज्ञापन Database मा सुरक्षित भयो।","s");
   }else{
-   ads.pop();
+   ads=oldAds;
    renderAdsAdmin();
   }
 
  }catch(e){
-  msg("adMessage","Upload Error: "+e.message,"e");
+  ads=oldAds;
+  renderAdsAdmin();
+  msg("adMessage","❌ Upload Error: "+e.message,"e");
+  console.error(e);
+
  }finally{
   b.disabled=false;
  }
