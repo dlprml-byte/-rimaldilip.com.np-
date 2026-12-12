@@ -9,7 +9,7 @@
 <title>DILIP RIMAL | Official Website</title>
 
 <script>
-if(new URLSearchParams(location.search).has("admin")){
+if(new URLSearchParams(location.search).has("control")){
  document.documentElement.classList.add("admin-mode");
 }
 </script>
@@ -119,7 +119,6 @@ html.admin-mode #adminPage{display:flex}
 </div>
 
 <main id="publicSite">
-
 <section class="hero" id="home">
  <div class="hrow">
   <div class="prof">
@@ -131,7 +130,6 @@ html.admin-mode #adminPage{display:flex}
     <small class="role">Founder &amp; Developer of D SATHI</small>
    </div>
   </div>
-
   <nav>
    <a class="on" href="#home">Home</a>
    <a href="#about">About Me</a>
@@ -141,7 +139,6 @@ html.admin-mode #adminPage{display:flex}
    <a href="#contact">Contact</a>
   </nav>
  </div>
-
  <div class="ct">
   <div class="jay">जय नेपाल</div>
   <div class="ln"></div>
@@ -150,7 +147,6 @@ html.admin-mode #adminPage{display:flex}
   <div class="tg" id="heroTagline"></div>
   <div class="qt" id="heroQuote"></div>
  </div>
-
  <div class="dsb">
   <div><h3>D SATHI</h3><p>नेपालको आफ्नै डिजिटल साथी</p></div>
   <a class="ob" href="https://dlprml-byte.github.io/D-SATHI-NEW/">अहिले खोल्नुहोस् →</a>
@@ -171,21 +167,16 @@ html.admin-mode #adminPage{display:flex}
 </section>
 
 <section class="content" id="about">
- <h2>मेरो बारेमा</h2>
- <div class="card" id="aboutText"></div>
+ <h2>मेरो बारेमा</h2><div class="card" id="aboutText"></div>
 </section>
-
 <section class="content" id="journey">
- <h2>मेरो यात्रा</h2>
- <div class="card" id="journeyList"></div>
+ <h2>मेरो यात्रा</h2><div class="card" id="journeyList"></div>
 </section>
-
 <section class="content" id="gallery">
  <h2>ग्यालरी</h2>
  <div class="card" id="galleryList"></div>
  <div class="grid" id="mediaGrid"></div>
 </section>
-
 <section class="content" id="contact">
  <h2>सम्पर्क तथा Social Media</h2>
  <div class="card">
@@ -193,7 +184,6 @@ html.admin-mode #adminPage{display:flex}
   <div class="social" id="socialLinks"></div>
  </div>
 </section>
-
 </main>
 
 <footer id="siteFooter">
@@ -205,7 +195,7 @@ html.admin-mode #adminPage{display:flex}
 <div class="abox">
 
 <div id="loginPanel">
- <h2>🔐 Admin Login</h2>
+ <h2>🔐 CONTROL PANEL</h2>
  <p>Authorized administrator only</p>
  <form id="loginForm">
   <div class="field">
@@ -223,7 +213,7 @@ html.admin-mode #adminPage{display:flex}
 </div>
 
 <div id="dashboardPanel" class="hidden">
- <h2>⚙️ Admin Dashboard</h2>
+ <h2>⚙️ CONTROL PANEL Dashboard</h2>
  <p>Login: <span id="adminIdentity"></span></p>
 
  <div class="asec">
@@ -323,11 +313,7 @@ const db=(window.supabase&&window.supabase.createClient)
  ?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY)
  :null;
 
-let user=null;
-let busy=false;
-let saving=false;
-let media=[];
-let ads=[];
+let user=null,busy=false,saving=false,media=[],ads=[];
 
 const getC=d=>{
  const x={...D,...(d||{})};
@@ -349,25 +335,17 @@ const safeUrl=u=>{
  try{
   const p=new URL(String(u||""),location.href);
   return /^https?:$/.test(p.protocol)?p.href:"";
- }catch(e){
-  return "";
- }
+ }catch(e){return "";}
 };
 
 const signOut=async()=>{
- try{
-  if(db)await db.auth.signOut({scope:"local"});
- }catch(e){
-  console.error(e.message);
- }
+ try{if(db)await db.auth.signOut({scope:"local"});}
+ catch(e){console.error(e.message);}
 };
 
 $("profilePhoto").addEventListener("error",()=>{
  const i=$("profilePhoto");
- if(!i.dataset.fb){
-  i.dataset.fb="1";
-  i.src=D.photo;
- }
+ if(!i.dataset.fb){i.dataset.fb="1";i.src=D.photo;}
 });
 
 const colorOk=c=>/^#[0-9a-fA-F]{6}$/.test(c||"");
@@ -376,116 +354,76 @@ function buildAd(a){
  const link=safeUrl(a.link);
  const card=document.createElement(link?"a":"div");
  card.className="ad-card";
-
  if(link){
-  card.href=link;
-  card.target="_blank";
-  card.rel="sponsored noopener";
+  card.href=link;card.target="_blank";card.rel="sponsored noopener";
  }
-
  card.style.background=colorOk(a.bgColor)?a.bgColor:"#fff8e1";
-
  const u=safeUrl(a.image);
  if(u){
   const im=document.createElement("img");
-  im.src=u;
-  im.alt=a.title||"विज्ञापन";
-  im.loading="lazy";
-  card.append(im);
+  im.src=u;im.alt=a.title||"विज्ञापन";im.loading="lazy";card.append(im);
  }
-
  if(a.title||a.desc){
-  const b=document.createElement("div");
-  b.className="ab";
-
+  const b=document.createElement("div");b.className="ab";
   if(a.title){
    const h=document.createElement("h3");
    h.textContent=a.title;
    h.style.color=colorOk(a.titleColor)?a.titleColor:"#d32f2f";
    b.append(h);
   }
-
   if(a.desc){
    const p=document.createElement("p");
    p.textContent=a.desc;
    p.style.color=colorOk(a.textColor)?a.textColor:"#333333";
    b.append(p);
   }
-
   card.append(b);
  }
-
  const sm=document.createElement("small");
- sm.textContent="विज्ञापन";
- card.append(sm);
-
+ sm.textContent="विज्ञापन";card.append(sm);
  return card;
 }
 
 function renderAds(list){
- const box=$("adBox");
- box.replaceChildren();
-
+ const box=$("adBox");box.replaceChildren();
  const act=(Array.isArray(list)?list:[])
   .filter(a=>a&&a.active!==false&&safeUrl(a.image));
-
  act.forEach(a=>box.append(buildAd(a)));
  $("ads").classList.toggle("hidden",!act.length);
 }
 
 function render(data){
  const x=getC(data);
-
  $("heroName").textContent=x.name||D.name;
  $("heroTagline").textContent=x.tagline;
  $("heroQuote").textContent=x.quote;
  $("aboutText").textContent=x.about;
-
  $("profilePhoto").dataset.fb="";
  $("profilePhoto").src=x.photo||D.photo;
 
- const j=$("journeyList");
- j.replaceChildren();
-
+ const j=$("journeyList");j.replaceChildren();
  (x.journey||[]).forEach(t=>{
   const p=document.createElement("p");
-  p.textContent=String(t).replace("|"," — ");
-  j.append(p);
+  p.textContent=String(t).replace("|"," — ");j.append(p);
  });
-
  $("galleryList").textContent=(x.gallery||[]).join(" | ");
 
- const g=$("mediaGrid");
- g.replaceChildren();
-
+ const g=$("mediaGrid");g.replaceChildren();
  (x.media||[]).forEach(m=>{
-  const u=safeUrl(m.url);
-  if(!u)return;
-
-  const box=document.createElement("div");
-  box.className="mi";
-
+  const u=safeUrl(m.url);if(!u)return;
+  const box=document.createElement("div");box.className="mi";
   let el;
   if(m.type==="video"){
    el=document.createElement("video");
-   el.controls=true;
-   el.preload="metadata";
-   el.playsInline=true;
+   el.controls=true;el.preload="metadata";el.playsInline=true;
   }else{
    el=document.createElement("img");
-   el.loading="lazy";
-   el.alt=m.caption||"Gallery";
+   el.loading="lazy";el.alt=m.caption||"Gallery";
   }
-
-  el.src=u;
-  box.append(el);
-
+  el.src=u;box.append(el);
   if(m.caption){
-   const p=document.createElement("p");
-   p.textContent=m.caption;
-   box.append(p);
+   const p=document.createElement("p");p.textContent=m.caption;box.append(p);
   }
-
   g.append(box);
  });
 
@@ -494,29 +432,19 @@ function render(data){
   e.href=x.email?"mailto:"+x.email:"#contact";
  });
 
- const s=$("socialLinks");
- s.replaceChildren();
-
+ const s=$("socialLinks");s.replaceChildren();
  [
   ["📘 Facebook",x.facebook,"sFb"],
   ["▶ YouTube",x.youtube,"sYt"],
   ["📸 Instagram",x.instagram,"sIg"]
  ].forEach(([n,u,id])=>{
-  const p=safeUrl(u);
-  if(!p)return;
-
+  const p=safeUrl(u);if(!p)return;
   $(id).href=p;
-
   const a=document.createElement("a");
-  a.href=p;
-  a.target="_blank";
-  a.rel="noopener noreferrer";
-  a.textContent=n;
-  s.append(a);
+  a.href=p;a.target="_blank";a.rel="noopener noreferrer";
+  a.textContent=n;s.append(a);
  });
-
  renderAds(x.ads);
- 
  const nt=$("publicNotice");
  nt.textContent=x.notice||"";
  nt.classList.toggle("hidden",!x.notice);
@@ -524,19 +452,13 @@ function render(data){
 
 async function loadPublic(){
  if(!db)return;
-
  try{
   const {data,error}=await db.from("site_content")
-   .select("content")
-   .eq("id","main")
-   .maybeSingle();
-
+   .select("content").eq("id","main").maybeSingle();
   if(error)throw error;
   render(data&&data.content?data.content:D);
-
  }catch(e){
-  console.error("Public content:",e.message);
-  render(D);
+  console.error("Public content:",e.message);render(D);
  }
 }
 
@@ -549,10 +471,7 @@ function showLogin(){
 
 async function verifyAdmin(u){
  const {data,error}=await db.from("admin_users")
-  .select("id,email,role")
-  .eq("id",u.id)
-  .maybeSingle();
-
+  .select("id,email,role").eq("id",u.id).maybeSingle();
  if(error)throw new Error("Admin table error: "+error.message);
  if(!data)throw new Error("Admin user भेटिएन।");
  if(data.role!=="admin")throw new Error("यो User को role admin छैन।");
@@ -563,40 +482,21 @@ async function uploadFile(file,folder){
  const ext=(dot>-1?file.name.slice(dot+1):"")
   .replace(/[^a-zA-Z0-9]/g,"")
   ||(file.type.startsWith("video/")?"mp4":"jpg");
-
  const path=folder+"/"+user.id+"-"+Date.now()+"."+ext;
-
  const {error}=await db.storage.from("site-media")
   .upload(path,file,{upsert:true,contentType:file.type});
-
  if(error)throw error;
-
  const result=db.storage.from("site-media").getPublicUrl(path);
  const publicUrl=result&&result.data?result.data.publicUrl:"";
-
- if(!safeUrl(publicUrl)){
-  throw new Error("Upload भयो तर Public URL प्राप्त भएन।");
- }
-
+ if(!safeUrl(publicUrl))throw new Error("Upload भयो तर Public URL प्राप्त भएन।");
  return publicUrl;
 }
 
-/* सबै विवरण Save गर्ने र Database बाट पुष्टि गर्ने Function */
 async function saveCurrentContent(messageId="saveMessage"){
- if(!user||!db){
-  msg(messageId,"पहिले Login गर्नुहोस्।","e");
-  return false;
- }
-
- if(saving){
-  msg(messageId,"Save हुँदैछ, कृपया पर्खनुहोस्।","e");
-  return false;
- }
-
+ if(!user||!db){msg(messageId,"पहिले Login गर्नुहोस्।","e");return false;}
+ if(saving){msg(messageId,"Save हुँदैछ, कृपया पर्खनुहोस्।","e");return false;}
  saving=true;
-
  const lines=id=>$(id).value.split("\n").map(x=>x.trim()).filter(Boolean);
-
  const content={
   name:$("editName").value.trim()||D.name,
   tagline:$("editTagline").value.trim(),
@@ -613,196 +513,99 @@ async function saveCurrentContent(messageId="saveMessage"){
   media:media.map(a=>({...a})),
   ads:ads.map(a=>({...a}))
  };
-
  try{
   msg(messageId,"Database मा Save हुँदैछ...");
-
   const {data,error}=await db.from("site_content")
-   .upsert({
-    id:"main",
-    content:content,
-    updated_at:new Date().toISOString()
-   },{onConflict:"id"})
-   .select("content")
-   .single();
-
+   .upsert({id:"main",content:content,updated_at:new Date().toISOString()},{onConflict:"id"})
+   .select("content").single();
   if(error)throw error;
-
-  if(!data||!data.content){
-   throw new Error("Database बाट Save भएको विवरण आएन।");
-  }
-
+  if(!data||!data.content)throw new Error("Database बाट Save भएको विवरण आएन।");
   const savedAds=data.content.ads;
-
-  if(!Array.isArray(savedAds)){
-   throw new Error("Database मा ads array भेटिएन।");
-  }
-
+  if(!Array.isArray(savedAds))throw new Error("Database मा ads array भेटिएन।");
   if(savedAds.length!==content.ads.length){
-   throw new Error(
-    "विज्ञापन संख्या मिलेन। पठाइएको: "+
-    content.ads.length+
-    ", Database मा: "+
-    savedAds.length
-   );
+   throw new Error("विज्ञापन संख्या मिलेन। पठाइएको: "+content.ads.length+", Database मा: "+savedAds.length);
   }
-
   ads=savedAds.map(a=>({...a}));
-  render(data.content);
-  renderAdsAdmin();
-
+  render(data.content);renderAdsAdmin();
   msg(messageId,"✅ Database मा सफलतापूर्वक Save भयो।","s");
   return true;
-
  }catch(e){
   console.error("Save Error:",e);
-  msg(messageId,"❌ Save Error: "+e.message,"e");
-  return false;
-
- }finally{
-  saving=false;
- }
+  msg(messageId,"❌ Save Error: "+e.message,"e");return false;
+ }finally{saving=false;}
 }
 
 function renderMediaAdmin(){
- const m=$("mediaAdminList");
- m.replaceChildren();
-
+ const m=$("mediaAdminList");m.replaceChildren();
  media.forEach((it,i)=>{
-  const row=document.createElement("div");
-  row.className="row";
-
-  const t=document.createElement("div");
-  const nm=document.createElement("div");
+  const row=document.createElement("div");row.className="row";
+  const t=document.createElement("div"),nm=document.createElement("div");
   nm.textContent=(it.type==="video"?"🎬 ":"🖼️ ")+(it.caption||"(शीर्षक छैन)");
   t.append(nm);
-
   const u=safeUrl(it.url);
-
   if(it.type!=="video"&&u){
    const im=document.createElement("img");
-   im.src=u;
-   im.alt="";
+   im.src=u;im.alt="";
    im.style.cssText="width:90px;height:70px;object-fit:cover;border-radius:6px;margin-top:6px;display:block";
-
    const w=document.createElement("small");
-   w.style.cssText="color:#a9f0bc;display:block";
-   w.textContent="✅ फोटो खुल्यो";
-
-   im.onerror=function(){
-    im.remove();
-    w.style.color="#ffaaa5";
-    w.textContent="⚠️ फोटो खुलेन: Storage जाँच गर्नुहोस्";
-   };
-
+   w.style.cssText="color:#a9f0bc;display:block";w.textContent="✅ फोटो खुल्यो";
+   im.onerror=function(){im.remove();w.style.color="#ffaaa5";w.textContent="⚠️ फोटो खुलेन: Storage जाँच गर्नुहोस्";};
    t.append(im,w);
   }
-
   const d=document.createElement("button");
-  d.type="button";
-  d.className="danger";
-  d.textContent="हटाउनुहोस्";
-
+  d.type="button";d.className="danger";d.textContent="हटाउनुहोस्";
   d.addEventListener("click",async()=>{
    const old=media.map(a=>({...a}));
-   media.splice(i,1);
-   renderMediaAdmin();
-
+   media.splice(i,1);renderMediaAdmin();
    const ok=await saveCurrentContent("mediaMessage");
-
-   if(!ok){
-    media=old;
-    renderMediaAdmin();
-   }
+   if(!ok){media=old;renderMediaAdmin();}
   });
-
-  row.append(t,d);
-  m.append(row);
+  row.append(t,d);m.append(row);
  });
 }
 
-/* विज्ञापन व्यवस्थापन */
 function renderAdsAdmin(){
- const m=$("adAdminList");
- m.replaceChildren();
-
+ const m=$("adAdminList");m.replaceChildren();
  ads.forEach((a,i)=>{
-  const row=document.createElement("div");
-  row.className="row";
-
-  const t=document.createElement("div");
-  const nm=document.createElement("div");
-
+  const row=document.createElement("div");row.className="row";
+  const t=document.createElement("div"),nm=document.createElement("div");
   nm.textContent=(a.active===false?"⏸️ बन्द: ":"✅ चलिरहेको: ")+(a.title||"(शीर्षक छैन)");
   t.append(nm);
-
   const u=safeUrl(a.image);
-
   if(u){
-   const im=document.createElement("img");
-   im.src=u;
-   im.alt="";
+   const im=document.createElement("img");im.src=u;im.alt="";
    im.style.cssText="width:90px;height:70px;object-fit:cover;border-radius:6px;margin-top:6px;display:block";
    t.append(im);
   }
-
   const bx=document.createElement("div");
   bx.style.cssText="display:flex;gap:8px;flex-wrap:wrap";
-
   const tg=document.createElement("button");
-  tg.type="button";
-  tg.className="outline";
+  tg.type="button";tg.className="outline";
   tg.textContent=a.active===false?"चालु गर्नुहोस्":"बन्द गर्नुहोस्";
-
   tg.addEventListener("click",async()=>{
-   const old=a.active;
-   a.active=a.active===false;
+   const old=a.active;a.active=a.active===false;
    renderAdsAdmin();
-
    const ok=await saveCurrentContent("adMessage");
-
-   if(!ok){
-    a.active=old;
-    renderAdsAdmin();
-   }
+   if(!ok){a.active=old;renderAdsAdmin();}
   });
-
   const d=document.createElement("button");
-  d.type="button";
-  d.className="danger";
-  d.textContent="हटाउनुहोस्";
-
+  d.type="button";d.className="danger";d.textContent="हटाउनुहोस्";
   d.addEventListener("click",async()=>{
    const old=ads.map(x=>({...x}));
-   ads.splice(i,1);
-   renderAdsAdmin();
-
+   ads.splice(i,1);renderAdsAdmin();
    const ok=await saveCurrentContent("adMessage");
-
-   if(!ok){
-    ads=old;
-    renderAdsAdmin();
-   }
+   if(!ok){ads=old;renderAdsAdmin();}
   });
-
-  bx.append(tg,d);
-  row.append(t,bx);
-  m.append(row);
+  bx.append(tg,d);row.append(t,bx);m.append(row);
  });
 }
 
 async function openDashboard(u){
  const {data,error}=await db.from("site_content")
-  .select("content")
-  .eq("id","main")
-  .maybeSingle();
-
+  .select("content").eq("id","main").maybeSingle();
  if(error)throw new Error("Dashboard content error: "+error.message);
-
  const c=getC(data&&data.content);
-
  $("adminIdentity").textContent=u.email||u.id;
-
  $("editName").value=c.name;
  $("editTagline").value=c.tagline;
  $("editQuote").value=c.quote;
@@ -815,217 +618,112 @@ async function openDashboard(u){
  $("editFacebook").value=c.facebook;
  $("editYoutube").value=c.youtube;
  $("editInstagram").value=c.instagram;
-
  media=Array.isArray(c.media)?c.media.map(a=>({...a})):[];
  renderMediaAdmin();
-
  ads=Array.isArray(c.ads)?c.ads.map(a=>({...a})):[];
  renderAdsAdmin();
-
  user=u;
-
  $("loginPanel").classList.add("hidden");
  $("dashboardPanel").classList.remove("hidden");
-
  msg("saveMessage","Dashboard खुल्यो।","s");
 }
 
 async function startAdmin(){
  showLogin();
-
  if(!db){
   msg("loginMessage","Supabase लोड भएन। Refresh गर्नुहोस्।","e");
-  $("loginButton").disabled=true;
-  return;
+  $("loginButton").disabled=true;return;
  }
-
  msg("loginMessage","Login गर्नुहोस्।");
-
  try{
   const {data,error}=await db.auth.getSession();
   if(error)throw error;
-
   if(data.session&&data.session.user){
    await verifyAdmin(data.session.user);
    await openDashboard(data.session.user);
   }
  }catch(e){
-  await signOut();
-  showLogin();
-  msg("loginMessage",e.message,"e");
+  await signOut();showLogin();msg("loginMessage",e.message,"e");
  }
 }
 
 $("loginForm").addEventListener("submit",async e=>{
  e.preventDefault();
  if(busy||!db)return;
-
  busy=true;
- const btn=$("loginButton");
- btn.disabled=true;
+ const btn=$("loginButton");btn.disabled=true;
  msg("loginMessage","Login जाँच हुँदैछ...");
-
  try{
   const {data,error}=await db.auth.signInWithPassword({
    email:$("adminEmail").value.trim(),
    password:$("adminPassword").value
   });
-
   if(error)throw error;
   if(!data.user)throw new Error("Authentication User भेटिएन।");
-
   await verifyAdmin(data.user);
   await openDashboard(data.user);
-
  }catch(er){
-  await signOut();
-  showLogin();
+  await signOut();showLogin();
   msg("loginMessage","Login असफल: "+er.message,"e");
- }finally{
-  busy=false;
-  btn.disabled=false;
- }
+ }finally{busy=false;btn.disabled=false;}
 });
 
-/* Profile Photo Upload */
 $("uploadPhotoButton").addEventListener("click",async()=>{
  if(!user)return msg("photoMessage","पहिले Login गर्नुहोस्।","e");
-
  const f=$("photoFile").files[0];
-
- if(!f||!f.type.startsWith("image/")){
-  return msg("photoMessage","Image फोटो छान्नुहोस्।","e");
- }
-
- if(f.size>5*1024*1024){
-  return msg("photoMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","e");
- }
-
- const b=$("uploadPhotoButton");
- b.disabled=true;
+ if(!f||!f.type.startsWith("image/"))return msg("photoMessage","Image फोटो छान्नुहोस्।","e");
+ if(f.size>5*1024*1024)return msg("photoMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","e");
+ const b=$("uploadPhotoButton");b.disabled=true;
  msg("photoMessage","Upload हुँदैछ...");
-
  try{
   const u=await uploadFile(f,"profile");
-  $("editPhotoUrl").value=u;
-  $("profilePhoto").src=u;
-
+  $("editPhotoUrl").value=u;$("profilePhoto").src=u;
   const ok=await saveCurrentContent("photoMessage");
-
-  if(ok){
-   msg("photoMessage","फोटो Upload र Save भयो।","s");
-  }
- }catch(e){
-  msg("photoMessage","Upload Error: "+e.message,"e");
- }finally{
-  b.disabled=false;
- }
+  if(ok)msg("photoMessage","फोटो Upload र Save भयो।","s");
+ }catch(e){msg("photoMessage","Upload Error: "+e.message,"e");}
+ finally{b.disabled=false;}
 });
 
-/* Gallery Photo / Video Upload */
 $("addMediaButton").addEventListener("click",async()=>{
  if(!user)return msg("mediaMessage","पहिले Login गर्नुहोस्।","e");
-
  const files=Array.from($("mediaFile").files);
-
- if(!files.length){
-  return msg("mediaMessage","फोटो वा भिडियो छान्नुहोस्।","e");
- }
-
- const b=$("addMediaButton");
- b.disabled=true;
-
- let ok=0;
- const bad=[];
-
+ if(!files.length)return msg("mediaMessage","फोटो वा भिडियो छान्नुहोस्।","e");
+ const b=$("addMediaButton");b.disabled=true;
+ let ok=0;const bad=[];
  for(let i=0;i<files.length;i++){
-  const f=files[i];
-  const v=f.type.startsWith("video/");
-
-  if(!v&&!f.type.startsWith("image/")){
-   bad.push(f.name+" (फाइल प्रकार मिलेन)");
-   continue;
-  }
-
-  if(f.size>(v?50:5)*1024*1024){
-   bad.push(f.name+" (साइज धेरै ठूलो)");
-   continue;
-  }
-
+  const f=files[i],v=f.type.startsWith("video/");
+  if(!v&&!f.type.startsWith("image/")){bad.push(f.name+" (फाइल प्रकार मिलेन)");continue;}
+  if(f.size>(v?50:5)*1024*1024){bad.push(f.name+" (साइज धेरै ठूलो)");continue;}
   msg("mediaMessage","Upload हुँदैछ... "+nep(i+1)+"/"+nep(files.length));
-
   try{
    const url=await uploadFile(f,"gallery");
-
-   media.push({
-    type:v?"video":"image",
-    url:url,
-    caption:files.length===1?$("mediaCaption").value.trim():""
-   });
-
-   ok++;
-   renderMediaAdmin();
-
-  }catch(er){
-   bad.push(f.name+" ("+er.message+")");
-  }
+   media.push({type:v?"video":"image",url:url,caption:files.length===1?$("mediaCaption").value.trim():""});
+   ok++;renderMediaAdmin();
+  }catch(er){bad.push(f.name+" ("+er.message+")");}
  }
-
- $("mediaFile").value="";
- $("mediaCaption").value="";
-
+ $("mediaFile").value="";$("mediaCaption").value="";
  if(ok>0){
   const saved=await saveCurrentContent("mediaMessage");
-
-  if(saved){
-   msg("mediaMessage",nep(ok)+" वटा फोटो/भिडियो Upload र Save भयो।","s");
-  }
+  if(saved)msg("mediaMessage",nep(ok)+" वटा फोटो/भिडियो Upload र Save भयो।","s");
  }
-
- if(bad.length){
-  msg("mediaMessage","असफल: "+bad.join(", "),"e");
- }
-
+ if(bad.length)msg("mediaMessage","असफल: "+bad.join(", "),"e");
  b.disabled=false;
 });
 
-/* विज्ञापन थप्ने र Database मा पुष्टि गर्ने */
 $("addAdButton").addEventListener("click",async()=>{
- if(!user){
-  return msg("adMessage","पहिले Admin Login गर्नुहोस्।","e");
- }
-
- if(saving){
-  return msg("adMessage","अर्को Save प्रक्रिया चलिरहेको छ।","e");
- }
-
+ if(!user)return msg("adMessage","पहिले Admin Login गर्नुहोस्।","e");
+ if(saving)return msg("adMessage","अर्को Save प्रक्रिया चलिरहेको छ।","e");
  const f=$("adFile").files[0];
-
- if(!f||!f.type.startsWith("image/")){
-  return msg("adMessage","विज्ञापनको फोटो छान्नुहोस्।","e");
- }
-
- if(f.size>5*1024*1024){
-  return msg("adMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","e");
- }
-
+ if(!f||!f.type.startsWith("image/"))return msg("adMessage","विज्ञापनको फोटो छान्नुहोस्।","e");
+ if(f.size>5*1024*1024)return msg("adMessage","फोटो 5 MB भन्दा सानो हुनुपर्छ।","e");
  const link=$("adLink").value.trim();
-
- if(link&&!safeUrl(link)){
-  return msg("adMessage","सही https:// लिङ्क राख्नुहोस्।","e");
- }
-
- const b=$("addAdButton");
- b.disabled=true;
-
+ if(link&&!safeUrl(link))return msg("adMessage","सही https:// लिङ्क राख्नुहोस्।","e");
+ const b=$("addAdButton");b.disabled=true;
  const oldAds=ads.map(a=>({...a}));
-
  try{
   msg("adMessage","विज्ञापन फोटो Upload हुँदैछ...");
-
   const image=await uploadFile(f,"ads");
-
-  const newAd={
+  ads.push({
    image:image,
    title:$("adTitle").value.trim(),
    desc:$("adDesc").value.trim(),
@@ -1034,50 +732,29 @@ $("addAdButton").addEventListener("click",async()=>{
    textColor:$("adTextColor").value,
    bgColor:$("adBgColor").value,
    active:true
-  };
-
-  ads.push(newAd);
+  });
   renderAdsAdmin();
-
   const saved=await saveCurrentContent("adMessage");
-
   if(saved){
-   $("adFile").value="";
-   $("adTitle").value="";
-   $("adDesc").value="";
-   $("adLink").value="";
+   $("adFile").value="";$("adTitle").value="";
+   $("adDesc").value="";$("adLink").value="";
    msg("adMessage","✅ विज्ञापन Database मा सुरक्षित भयो।","s");
-  }else{
-   ads=oldAds;
-   renderAdsAdmin();
-  }
-
+  }else{ads=oldAds;renderAdsAdmin();}
  }catch(e){
-  ads=oldAds;
-  renderAdsAdmin();
+  ads=oldAds;renderAdsAdmin();
   msg("adMessage","❌ Upload Error: "+e.message,"e");
   console.error(e);
-
- }finally{
-  b.disabled=false;
- }
+ }finally{b.disabled=false;}
 });
 
-/* सबै विवरण Save */
 $("saveButton").addEventListener("click",async()=>{
- const b=$("saveButton");
- b.disabled=true;
-
- try{
-  await saveCurrentContent("saveMessage");
- }finally{
-  b.disabled=false;
- }
+ const b=$("saveButton");b.disabled=true;
+ try{await saveCurrentContent("saveMessage");}
+ finally{b.disabled=false;}
 });
 
 $("logoutButton").addEventListener("click",async()=>{
- await signOut();
- showLogin();
+ await signOut();showLogin();
  msg("loginMessage","Logout सफल भयो।");
 });
 
