@@ -1,45 +1,81 @@
+
 name: cricket-update
+
 on:
   schedule:
     - cron: "*/20 * * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Update score
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch cricket matches
         env:
           CRICKET_API_KEY: ${{ secrets.CRICKET_API_KEY }}
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: |
-          node - <<'EOF'
+          node <<'EOF'
+          const fs = require("fs");
+
           (async () => {
             const key = process.env.CRICKET_API_KEY;
-            const url = process.env.SUPABASE_URL;
-            const sk = process.env.SUPABASE_SERVICE_ROLE_KEY;
-            const r = await fetch(`https://api.cricapi.com/v1/currentMatches?apikey=${key}&offset=0`);
-            const j = await r.json();
-            if (j.status !== "success") throw new Error("API error: " + (j.reason || "unknown"));
-            const m = (j.data || []).find((x) => /nepal/i.test(x.name));
-            if (!m) { console.log("nepal match chhaina"); return; }
-            const cricket = {
-              title: m.name,
-              status: m.status,
-              scores: (m.score || []).map((i) => `${i.inning}: ${i.r}/${i.w} (${i.o} ov)`),
+            if (!key) throw new Error("CRICKET_API_KEY missing");
+
+            const url = new URL("https://api.cricapi.com/v1/currentMatches");
+            url.searchParams.set("apikey", key);
+            url.searchParams.set("offset", "0");
+
+            const response = await fetch(url);
+            if (!response.ok) throw new Error("Cricket API HTTP " + response.status);
+
+            const result = await response.json();
+            if (result.status !== "success") {
+              throw new Error(result.reason || "Cricket API failed");
+            }
+
+            const matches = (result.data || []).map(m => ({
+              id: m.id || "",
+              name: m.name || "Match",
+              matchType: m.matchType || "",
+              status: m.status || "",
+              venue: m.venue || "",
+              teams: m.teams || [],
+              score: m.score || [],
+              date: m.date || "",
+              updated: new Date().toISOString()
+            }));
+
+            const output = {
+              success: true,
+              count: matches.length,
               updated: new Date().toISOString(),
+              matches
             };
-            const h = { apikey: sk, Authorization: `Bearer ${sk}`, "Content-Type": "application/json" };
-            const row = `${url}/rest/v1/site_content?id=eq.main`;
-            const g = await fetch(`${row}&select=content`, { headers: h });
-            if (!g.ok) throw new Error("DB read: " + (await g.text()));
-            const old = (await g.json())[0]?.content || {};
-            const p = await fetch(row, {
-              method: "PATCH",
-              headers: { ...h, Prefer: "return=minimal" },
-              body: JSON.stringify({ content: { ...old, cricket } }),
-            });
-            if (!p.ok) throw new Error("DB write: " + (await p.text()));
-            console.log("ok");
-          })().catch((e) => { console.error(e.message); process.exit(1); });
+
+            fs.mkdirSync("data", { recursive: true });
+            fs.writeFileSync(
+              "data/cricket.json",
+              JSON.stringify(output, null, 2)
+            );
+
+            console.log("Matches saved:", matches.length);
+          })().catch(e => {
+            console.error(e);
+            process.exit(1);
+          });
           EOF
+
+      - name: Commit cricket JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cricket.json
+          git diff --cached --quiet || git commit -m "Update cricket scores"
+          git push
