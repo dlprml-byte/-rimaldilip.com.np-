@@ -1,0 +1,45 @@
+name: cricket-update
+on:
+  schedule:
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update score
+        env:
+          CRICKET_API_KEY: ${{ secrets.CRICKET_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          node - <<'EOF'
+          (async () => {
+            const key = process.env.CRICKET_API_KEY;
+            const url = process.env.SUPABASE_URL;
+            const sk = process.env.SUPABASE_SERVICE_ROLE_KEY;
+            const r = await fetch(`https://api.cricapi.com/v1/currentMatches?apikey=${key}&offset=0`);
+            const j = await r.json();
+            if (j.status !== "success") throw new Error("API error: " + (j.reason || "unknown"));
+            const m = (j.data || []).find((x) => /nepal/i.test(x.name));
+            if (!m) { console.log("nepal match chhaina"); return; }
+            const cricket = {
+              title: m.name,
+              status: m.status,
+              scores: (m.score || []).map((i) => `${i.inning}: ${i.r}/${i.w} (${i.o} ov)`),
+              updated: new Date().toISOString(),
+            };
+            const h = { apikey: sk, Authorization: `Bearer ${sk}`, "Content-Type": "application/json" };
+            const row = `${url}/rest/v1/site_content?id=eq.main`;
+            const g = await fetch(`${row}&select=content`, { headers: h });
+            if (!g.ok) throw new Error("DB read: " + (await g.text()));
+            const old = (await g.json())[0]?.content || {};
+            const p = await fetch(row, {
+              method: "PATCH",
+              headers: { ...h, Prefer: "return=minimal" },
+              body: JSON.stringify({ content: { ...old, cricket } }),
+            });
+            if (!p.ok) throw new Error("DB write: " + (await p.text()));
+            console.log("ok");
+          })().catch((e) => { console.error(e.message); process.exit(1); });
+          EOF
