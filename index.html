@@ -368,7 +368,7 @@ function renderCricket(){
  const select=$("cricketSelect"),list=$("cricketList");if(!select||!list)return;
  const old=selectedCricket;select.replaceChildren();list.replaceChildren();
  const first=document.createElement("option");first.value="";first.textContent="Match छान्नुहोस्...";select.append(first);
- if(!cricketMatches.length){const p=document.createElement("p");p.textContent="अहिले API मा Current Matches उपलब्ध छैनन्।";list.append(p);showCricketDetails(-1);return;}
+ if(!cricketMatches.length){const p=document.createElement("p");p.textContent="अहिले LIVE म्याच उपलब्ध छैनन्।";list.append(p);showCricketDetails(-1);return;}
  cricketMatches.forEach((m,i)=>{
   const option=document.createElement("option");option.value=String(i);option.textContent=(m.name||"Cricket Match "+(i+1));select.append(option);
   const button=document.createElement("button");button.type="button";button.className="match-option"+(old===String(i)?" selected":"");
@@ -390,7 +390,10 @@ async function loadCricketData(){
    $("cricketList").textContent="Cricket data भेटिएन। GitHub Workflow सफल भयो कि जाँच गर्नुहोस्।";
    $("cricketUpdated").textContent="अहिलेसम्म स्कोर डेटा छैन।";return;
   }
-  const next=c.matches;
+  // केवल सुरु भइसकेका र समाप्त नभएका LIVE म्याच मात्र देखाउने।
+  const next=c.matches.filter(m =>
+   m && m.matchStarted === true && m.matchEnded !== true
+  );
   // Keep selected match by ID/name when the refreshed list changes.
   const selected=cricketMatches[Number(selectedCricket)];
   const selectedId=selected&&(selected.id||selected.name);
