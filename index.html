@@ -92,24 +92,23 @@ button:disabled{opacity:.6;cursor:not-allowed}
 .crow label{display:flex;align-items:center;gap:8px}
 .crow input[type=color]{width:54px;height:40px;padding:2px;border:1px solid #64748b;border-radius:8px;background:#07152f;cursor:pointer}
 
-/* DILIP RIMAL LIVE CRICKET */
+/* DILIP RIMAL LIVE CRICKET CENTER */
 .cricket-section{max-width:1000px;margin:30px auto;padding:25px 5%}
-.cricket-wrap{background:linear-gradient(145deg,#10264a,#06133a);border:1px solid #f5c65b66;border-radius:18px;padding:20px;box-shadow:0 8px 25px #0005}
-.cricket-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:1px solid #ffffff25;padding-bottom:15px}
-.cricket-head h2{color:#f5c65b;font-size:25px}
-.cricket-live{color:#fff;background:#16834a;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:700}
-.cricket-select{width:100%;padding:13px;margin:18px 0;background:#07152f;color:white;border:1px solid #f5c65b;border-radius:9px;font:inherit}
-.match-list{display:grid;gap:10px}
-.match-option{width:100%;text-align:left;background:#172f53;color:#fff;border:1px solid #ffffff25;border-radius:10px;padding:14px}
-.match-option.selected{border:2px solid #f5c65b}
-.match-option small{display:block;color:#bdcce0;margin-top:5px}
-.score-panel{background:#07152f;border-radius:13px;padding:18px;margin-top:18px;overflow-wrap:anywhere}
-.score-panel h3{color:#f5c65b;margin-bottom:12px}
-.score-line{padding:12px 0;border-bottom:1px solid #ffffff20;font-weight:700;overflow-wrap:anywhere}
-.score-line:last-child{border:0}
-.score-status{color:#f5c65b;margin-top:12px;line-height:1.7}
-.cricket-foot{color:#aebed5;font-size:12px;margin-top:15px;text-align:center}
-.cricket-refresh{color:#f5c65b;font-size:12px;margin-top:8px;text-align:center}
+.cricket-wrap{background:linear-gradient(145deg,#10264a,#06132f);border:1px solid #42658e;border-radius:20px;padding:24px;box-shadow:0 12px 32px #0005;text-align:center;color:#fff}
+.cricket-live{display:inline-block;color:#fff;background:#b91c1c;padding:6px 13px;border-radius:20px;font-size:12px;font-weight:800;letter-spacing:.5px}
+.cricket-name{font-size:13px;font-weight:600;letter-spacing:2px;color:#e5edf8;margin:13px 0 5px}
+.cricket-title{font-size:clamp(23px,4vw,34px);font-weight:900;color:#fff;margin:4px 0 10px}
+.cricket-intro{color:#d2deed;line-height:1.7;margin:0 auto 20px;max-width:620px}
+.cricket-score-card{display:flex;align-items:center;justify-content:space-between;gap:18px;text-align:left;background:#0a1d3b;border:1px solid #4c79ad;border-radius:15px;padding:18px;margin:15px 0}
+.cricket-score-copy h3{font-size:22px;color:#fff;margin:0 0 7px}
+.cricket-score-copy p{color:#d2deed;line-height:1.65;margin:0}
+.cricket-trophy{font-size:42px;flex-shrink:0}
+.cricket-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#168a43;color:#fff!important;text-decoration:none;font-weight:800;padding:14px 25px;border-radius:30px;margin:4px auto 12px;box-shadow:0 5px 16px #0004;transition:transform .2s,background .2s}
+.cricket-cta:hover{background:#20a653;transform:translateY(-2px)}
+.cricket-foot{color:#bdcce0;font-size:12px;margin-top:12px;line-height:1.9;text-align:center}
+.cricket-foot strong{display:block;color:#fff;font-size:12px;letter-spacing:1.5px;font-weight:600}
+.cricket-foot a{color:#dbeafe;text-decoration:none}
+.cricket-foot a:hover{text-decoration:underline}
 html.admin-mode #siteTop,html.admin-mode #publicSite,html.admin-mode #siteFooter{display:none!important}
 html.admin-mode #adminPage{display:flex}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)}nav{margin-left:0;width:100%;justify-content:center}}
@@ -177,23 +176,26 @@ html.admin-mode #adminPage{display:flex}
  <a class="cd" href="#contact"><i>✉️</i><b>Contact</b><small>सम्पर्क</small></a>
 </section>
 
-<!-- DILIP RIMAL LIVE CRICKET -->
+<!-- DILIP RIMAL LIVE CRICKET CENTER -->
 <section class="cricket-section" id="live-cricket">
  <div class="cricket-wrap">
-  <div class="cricket-head">
-   <h2>🏏 DILIP RIMAL LIVE CRICKET</h2>
-   <span class="cricket-live">● LIVE CENTER</span>
+  <span class="cricket-live">● LIVE CRICKET</span>
+  <div class="cricket-name">DILIP RIMAL</div>
+  <h2 class="cricket-title">🏏 LIVE CRICKET CENTER</h2>
+  <p class="cricket-intro">विश्वभरिका क्रिकेट खेलको Live Score हेर्नुहोस्।</p>
+  <div class="cricket-score-card">
+   <div class="cricket-trophy">🏆</div>
+   <div class="cricket-score-copy">
+    <h3>Live Match Score</h3>
+    <p>अपडेटेड स्कोर र म्याच विवरण ESPNcricinfo मा हेर्नुहोस्।</p>
+   </div>
   </div>
-  <p style="margin-top:14px;color:#bdcce0">आफ्नो मनपर्ने Match छानेर Score हेर्नुहोस्।</p>
-  <select id="cricketSelect" class="cricket-select" aria-label="Match छान्नुहोस्">
-   <option value="">Match छान्नुहोस्...</option>
-  </select>
-  <div id="cricketList" class="match-list"><p>क्रिकेट म्याच लोड हुँदैछ...</p></div>
-  <div id="cricketDetails" class="score-panel">
-   <h3>🏆 Match Scorecard</h3><p>स्कोर हेर्न Match छान्नुहोस्।</p>
+  <a class="cricket-cta" href="https://www.espncricinfo.com/live-cricket-score" target="_blank" rel="noopener noreferrer">↗ VIEW LIVE SCORE</a>
+  <div class="cricket-foot">
+   Powered by ESPNcricinfo
+   <strong>DILIP RIMAL</strong>
+   <a href="https://www.rimaldilip.com.np/" target="_blank" rel="noopener noreferrer">www.rimaldilip.com.np</a>
   </div>
-  <div id="cricketUpdated" class="cricket-refresh">अपडेट जाँच हुँदैछ...</div>
-  <div class="cricket-foot">DILIP RIMAL • LIVE CRICKET • NEPAL 🇳🇵</div>
  </div>
 </section>
 
@@ -298,8 +300,6 @@ const D={
 };
 const db=(window.supabase&&window.supabase.createClient)?window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY):null;
 let user=null,busy=false,saving=false,media=[],ads=[];
-let cricketMatches=[],selectedCricket="";
-let cricketTimer=null;
 const getC=d=>{const x={...D,...(d||{})};["facebook","youtube","instagram"].forEach(k=>{if(!x[k])x[k]=D[k];});return x;};
 const msg=(id,t,ty)=>{const e=$(id);e.textContent=t;e.style.color=ty==="e"?"#ffaaa5":ty==="s"?"#a9f0bc":"#ffd98a";};
 const nep=n=>String(n).replace(/[0-9]/g,d=>"०१२३४५६७८९"[Number(d)]);
@@ -351,58 +351,6 @@ async function loadPublic(){
  catch(e){console.error("Public content:",e.message);render(D);}
 }
 
-/* CRICKET: reads the already-updated Supabase row; does not call CricAPI from visitors' browsers. */
-function showCricketDetails(index){
- const m=cricketMatches[index],box=$("cricketDetails");box.replaceChildren();
- if(!m){const p=document.createElement("p");p.textContent="स्कोर हेर्न Match छान्नुहोस्।";box.append(p);return;}
- const title=document.createElement("h3");title.textContent="🏆 "+(m.name||"Cricket Match");box.append(title);
- const meta=document.createElement("p");meta.textContent=[m.matchType,m.venue].filter(Boolean).join(" • ");box.append(meta);
- const teams=document.createElement("p");teams.style.marginTop="8px";teams.textContent="Teams: "+((m.teams||[]).join(" vs ")||"विवरण उपलब्ध छैन");box.append(teams);
- const scores=Array.isArray(m.score)?m.score:[];
- if(scores.length){scores.forEach(s=>{const line=document.createElement("div");line.className="score-line";line.textContent=(s.inning||"Innings")+": "+(s.r??"-")+"/"+(s.w??"-")+" ("+(s.o??"-")+" overs)";box.append(line);});}
- else{const p=document.createElement("p");p.className="score-line";p.textContent="स्कोर विवरण API बाट उपलब्ध छैन।";box.append(p);}
- const status=document.createElement("div");status.className="score-status";status.textContent=m.status||"Match status उपलब्ध छैन।";box.append(status);
- const info=document.createElement("p");info.style.cssText="margin-top:10px;color:#bdcce0;font-size:13px";info.textContent=(m.date||"")+(m.matchStarted?" • सुरु भएको":"")+(m.matchEnded?" • समाप्त":"");box.append(info);
-}
-function renderCricket(){
- const select=$("cricketSelect"),list=$("cricketList");if(!select||!list)return;
- const old=selectedCricket;select.replaceChildren();list.replaceChildren();
- const first=document.createElement("option");first.value="";first.textContent="Match छान्नुहोस्...";select.append(first);
- if(!cricketMatches.length){const p=document.createElement("p");p.textContent="अहिले LIVE म्याच उपलब्ध छैनन्।";list.append(p);showCricketDetails(-1);return;}
- cricketMatches.forEach((m,i)=>{
-  const option=document.createElement("option");option.value=String(i);option.textContent=(m.name||"Cricket Match "+(i+1));select.append(option);
-  const button=document.createElement("button");button.type="button";button.className="match-option"+(old===String(i)?" selected":"");
-  const heading=document.createElement("b");heading.textContent=m.name||"Cricket Match";
-  const info=document.createElement("small");info.textContent=[m.matchType,m.status].filter(Boolean).join(" • ");
-  button.append(heading,info);button.addEventListener("click",()=>{selectedCricket=String(i);renderCricket();});list.append(button);
- });
- selectedCricket=(old!==""&&cricketMatches[Number(old)])?old:"0";
- select.value=selectedCricket;showCricketDetails(Number(selectedCricket));
-}
-$("cricketSelect").addEventListener("change",e=>{selectedCricket=e.target.value;if(selectedCricket!=="")renderCricket();else showCricketDetails(-1);});
-async function loadCricketData(){
- if(!db)return;
- try{
-  const {data,error}=await db.from("site_content").select("content").eq("id","main").maybeSingle();
-  if(error)throw error;
-  const c=data&&data.content?data.content.cricket:null;
-  if(!c||!Array.isArray(c.matches)){
-   $("cricketList").textContent="Cricket data भेटिएन। GitHub Workflow सफल भयो कि जाँच गर्नुहोस्।";
-   $("cricketUpdated").textContent="अहिलेसम्म स्कोर डेटा छैन।";return;
-  }
-  // केवल सुरु भइसकेका र समाप्त नभएका LIVE म्याच मात्र देखाउने।
-  const next=c.matches.filter(m =>
-   m && m.matchStarted === true && m.matchEnded !== true
-  );
-  // Keep selected match by ID/name when the refreshed list changes.
-  const selected=cricketMatches[Number(selectedCricket)];
-  const selectedId=selected&&(selected.id||selected.name);
-  cricketMatches=next;
-  if(selectedId){const found=cricketMatches.findIndex(m=>(m.id||m.name)===selectedId);selectedCricket=found>=0?String(found):"";}
-  renderCricket();
-  $("cricketUpdated").textContent="API डेटा अपडेट: "+(c.updated?new Date(c.updated).toLocaleString():"समय उपलब्ध छैन")+" • पेज जाँच: "+new Date().toLocaleTimeString();
- }catch(e){console.error("Cricket load:",e.message);$("cricketUpdated").textContent="स्कोर लोड भएन। इन्टरनेट जाँच गर्नुहोस्।";}
-}
 
 function showLogin(){user=null;$("loginPanel").classList.remove("hidden");$("dashboardPanel").classList.add("hidden");$("adminPassword").value="";}
 async function verifyAdmin(u){
@@ -531,9 +479,6 @@ if(document.documentElement.classList.contains("admin-mode")){
 }else{
  render(D);
  loadPublic();
- loadCricketData();
- // Browser refreshes Supabase data every 15 seconds; API schedule is controlled by GitHub Actions.
- cricketTimer=setInterval(loadCricketData,15000);
 }
 </script>
 </body>
