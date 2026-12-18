@@ -1,21 +1,34 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-18T07:30:24.131Z",
+  "updated": "2026-12-18T14:20:16.392Z",
   "matches": [
     {
       "id": "d6246e6f-b0b1-4608-a6a8-931ece30f40d",
       "name": "Thailand vs Philippines, 2nd Match, Thailand T20I Tri-Series, 2026",
       "matchType": "t20",
-      "status": "Philippines opt to bat",
+      "status": "Thailand won by 5 wkts",
       "venue": "Terdthai Cricket Ground, Bangkok",
       "teams": [
         "Thailand",
         "Philippines"
       ],
-      "score": [],
+      "score": [
+        {
+          "r": 121,
+          "w": 7,
+          "o": 20,
+          "inning": "philippines Inning 1"
+        },
+        {
+          "r": 122,
+          "w": 5,
+          "o": 17.3,
+          "inning": "Thailand,Philippines Inning 1"
+        }
+      ],
       "date": "2026-12-18",
-      "updated": "2026-12-18T07:30:24.110Z"
+      "updated": "2026-12-18T14:20:16.386Z"
     },
     {
       "id": "ff71389b-754e-423d-a47b-ac9b25a863f3",
@@ -42,13 +55,13 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "59dbb15c-ed9b-4e7e-ad3a-dfd8b10ac9a0",
       "name": "Sri Lanka Women vs Australia Women, 2nd ODI, Australia Women tour of Sri Lanka, 2026",
       "matchType": "odi",
-      "status": "Rain stops play - Sri Lanka Women opt to bowl",
+      "status": "No result due to rain",
       "venue": "Rangiri Dambulla International Stadium, Dambulla",
       "teams": [
         "Sri Lanka Women",
@@ -56,14 +69,47 @@
       ],
       "score": [
         {
-          "r": 153,
+          "r": 170,
           "w": 1,
-          "o": 23.3,
+          "o": 27.2,
           "inning": "Australia Women Inning 1"
+        },
+        {
+          "r": 40,
+          "w": 3,
+          "o": 5.4,
+          "inning": "Sri Lanka Women Inning 1"
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
+    },
+    {
+      "id": "95b52ae0-b651-459e-80cf-f822fa95841a",
+      "name": "Maldives vs Bahrain, 6th Match, Bhutan T20I Tri-Series, 2026",
+      "matchType": "t20",
+      "status": "Bahrain won by 71 runs",
+      "venue": "Gelephu International Cricket Ground, Gelephu",
+      "teams": [
+        "Maldives",
+        "Bahrain"
+      ],
+      "score": [
+        {
+          "r": 180,
+          "w": 4,
+          "o": 20,
+          "inning": "bahrain Inning 1"
+        },
+        {
+          "r": 109,
+          "w": 9,
+          "o": 20,
+          "inning": "Maldives,Bahrain Inning 1"
+        }
+      ],
+      "date": "2026-12-18",
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "5af4be56-eabb-4ba7-9eaa-a59822b77002",
@@ -90,7 +136,7 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "7433f788-5153-4248-a7ec-ecf3ad91ab3b",
@@ -117,7 +163,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "7cfcdc62-401d-461c-bf5a-064a8544dd34",
@@ -144,7 +190,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "8c216e3d-591f-4320-a462-7286529bb982",
@@ -171,7 +217,7 @@
         }
       ],
       "date": "2026-12-15",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "77bdcdaa-a536-4573-bd46-b2c57b42140a",
@@ -198,7 +244,7 @@
         }
       ],
       "date": "2026-12-15",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "9eafc8e6-1aa4-4a2d-9abe-ddcb447e849f",
@@ -225,7 +271,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "74e03302-46a4-4ab3-9142-b2743d8d429b",
@@ -252,7 +298,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "c01bee15-ee17-456a-bf86-f90fccff1422",
@@ -279,7 +325,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "666076e8-b6a8-4993-948d-f441a889b177",
@@ -306,7 +352,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "482332c2-749c-4cd8-95fe-5f0347de53fb",
@@ -333,7 +379,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "5d8d5205-1f13-4586-8845-c1104224a735",
@@ -360,7 +406,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "5d5a26c9-f58f-4c06-8958-f53bf352cd4b",
@@ -387,7 +433,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "8ba315ad-7ff4-4a17-9386-c00f5e82508b",
@@ -414,7 +460,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "05cd8e37-2d0e-4544-a9b5-222fa7d902a1",
@@ -441,7 +487,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "3505b936-b928-469b-a045-92a556024068",
@@ -468,7 +514,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "e3002e14-010e-4321-98d5-1fa9f409f7c6",
@@ -495,7 +541,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "3eec9cbc-1130-4702-ad05-472ab1cc71d2",
@@ -522,7 +568,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "eb4c043c-0b03-4556-b755-eda29539ecc5",
@@ -549,7 +595,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "3fbdef75-bfb0-4deb-8040-43aeb7d6df53",
@@ -576,7 +622,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "4babb803-b1fa-4b92-b2bf-6907c91a800c",
@@ -603,7 +649,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     },
     {
       "id": "8b2e68c1-cd6c-4046-b7bd-0ef472298f17",
@@ -630,34 +676,7 @@
         }
       ],
       "date": "2026-12-16",
-      "updated": "2026-12-18T07:30:24.131Z"
-    },
-    {
-      "id": "9440a994-f4f9-4b71-9e7b-03ce7d5d179c",
-      "name": "Saurashtra vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Saurashtra won by 5 wkts",
-      "venue": "KSCA Cricket (2) Ground, Alur",
-      "teams": [
-        "Saurashtra",
-        "Jharkhand"
-      ],
-      "score": [
-        {
-          "r": 284,
-          "w": 6,
-          "o": 50,
-          "inning": "Jharkhand Inning 1"
-        },
-        {
-          "r": 289,
-          "w": 5,
-          "o": 47.2,
-          "inning": "Saurashtra Inning 1"
-        }
-      ],
-      "date": "2026-12-14",
-      "updated": "2026-12-18T07:30:24.131Z"
+      "updated": "2026-12-18T14:20:16.392Z"
     }
   ]
 }
