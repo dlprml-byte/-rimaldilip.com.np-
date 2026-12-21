@@ -1,8 +1,35 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-21T07:21:15.325Z",
+  "updated": "2026-12-21T17:09:24.933Z",
   "matches": [
+    {
+      "id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
+      "name": "Thailand vs Philippines, Final, Thailand T20I Tri-Series, 2026",
+      "matchType": "t20",
+      "status": "Thailand won by 20 runs",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "teams": [
+        "Thailand",
+        "Philippines"
+      ],
+      "score": [
+        {
+          "r": 152,
+          "w": 7,
+          "o": 20,
+          "inning": "Thailand Inning 1"
+        },
+        {
+          "r": 132,
+          "w": 8,
+          "o": 20,
+          "inning": "Philippines Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-21T17:09:24.929Z"
+    },
     {
       "id": "6452df27-9085-47ab-951e-4b8ed35b74a9",
       "name": "Philippines vs Singapore, 6th Match, Thailand T20I Tri-Series, 2026",
@@ -28,7 +55,7 @@
         }
       ],
       "date": "2026-12-20",
-      "updated": "2026-12-21T07:21:15.319Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "5a87647a-b9e6-4385-a117-5ee77033f496",
@@ -55,7 +82,7 @@
         }
       ],
       "date": "2026-12-20",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "90446fda-cd46-4b8d-9c0a-053b2eba4ff4",
@@ -82,7 +109,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "7ec1b2d7-5ad9-473e-b5a4-8b3614d73a6b",
@@ -109,7 +136,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "d6246e6f-b0b1-4608-a6a8-931ece30f40d",
@@ -136,7 +163,7 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "ff71389b-754e-423d-a47b-ac9b25a863f3",
@@ -163,7 +190,7 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "e296002b-6f10-49ef-a2e2-424797af8565",
@@ -190,7 +217,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "c345a37e-a839-40f5-a96c-2edd0536c302",
@@ -217,7 +244,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "59dbb15c-ed9b-4e7e-ad3a-dfd8b10ac9a0",
@@ -244,7 +271,7 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "95b52ae0-b651-459e-80cf-f822fa95841a",
@@ -271,7 +298,7 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "5af4be56-eabb-4ba7-9eaa-a59822b77002",
@@ -298,13 +325,13 @@
         }
       ],
       "date": "2026-12-18",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "7dfc6d4f-32e5-4000-b72e-73cf1a5dcab1",
       "name": "Saurashtra vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Mumbai won by 8 wkts",
       "venue": "KSCA Cricket (2) Ground, Alur",
       "teams": [
         "Saurashtra",
@@ -316,16 +343,22 @@
           "w": 10,
           "o": 48.2,
           "inning": "Saurashtra Inning 1"
+        },
+        {
+          "r": 317,
+          "w": 2,
+          "o": 37.1,
+          "inning": "Mumbai Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "099cb977-0e9f-4e44-a608-d6803fbc72ee",
       "name": "Services vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Jharkhand opt to bowl",
+      "status": "Jharkhand won by 7 wkts",
       "venue": "KSCA Cricket Ground, Alur",
       "teams": [
         "Services",
@@ -333,20 +366,26 @@
       ],
       "score": [
         {
-          "r": 295,
-          "w": 7,
-          "o": 47.2,
+          "r": 319,
+          "w": 8,
+          "o": 50,
           "inning": "Services Inning 1"
+        },
+        {
+          "r": 320,
+          "w": 3,
+          "o": 47,
+          "inning": "Jharkhand Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "12120cc2-9575-427f-b2ee-812b04fed4d5",
       "name": "Jammu and Kashmir vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Jammu and Kashmir opt to bat",
+      "status": "Hyderabad won by 2 wkts",
       "venue": "M. Chinnaswamy Stadium, Bengaluru",
       "teams": [
         "Jammu and Kashmir",
@@ -354,20 +393,26 @@
       ],
       "score": [
         {
-          "r": 310,
-          "w": 9,
-          "o": 49,
+          "r": 321,
+          "w": 10,
+          "o": 50,
           "inning": "jammu and kashmir Inning 1"
+        },
+        {
+          "r": 322,
+          "w": 8,
+          "o": 47.2,
+          "inning": "Jammu and Kashmir,Hyderabad Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "f270419f-993d-4e9a-8b32-265902f048c6",
       "name": "Uttarakhand vs Baroda, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Baroda opt to bat",
+      "status": "Baroda won by 101 runs",
       "venue": "Sanosara Cricket Ground B, Rajkot",
       "teams": [
         "Uttarakhand",
@@ -375,20 +420,26 @@
       ],
       "score": [
         {
-          "r": 365,
-          "w": 5,
-          "o": 49.3,
+          "r": 367,
+          "w": 6,
+          "o": 50,
           "inning": "baroda Inning 1"
+        },
+        {
+          "r": 266,
+          "w": 8,
+          "o": 50,
+          "inning": "Uttarakhand,Baroda Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "f8865fc1-ce4f-4036-a2bf-ccc19ecc7611",
       "name": "Tamil Nadu vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Tamil Nadu opt to bat",
+      "status": "Tamil Nadu won by 119 runs",
       "venue": "Sanosara Cricket Ground A, Rajkot",
       "teams": [
         "Tamil Nadu",
@@ -396,20 +447,26 @@
       ],
       "score": [
         {
-          "r": 315,
+          "r": 357,
           "w": 5,
-          "o": 47.1,
+          "o": 50,
           "inning": "tamil nadu Inning 1"
+        },
+        {
+          "r": 238,
+          "w": 10,
+          "o": 41.1,
+          "inning": "Tamil Nadu,Andhra Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "e83c655e-ee76-46bc-9972-f5fe6dd8c237",
       "name": "Madhya Pradesh vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Madhya Pradesh won by 124 runs",
       "venue": "Niranjan Shah Stadium C, Rajkot",
       "teams": [
         "Madhya Pradesh",
@@ -421,16 +478,22 @@
           "w": 8,
           "o": 50,
           "inning": "Madhya Pradesh Inning 1"
+        },
+        {
+          "r": 214,
+          "w": 10,
+          "o": 45,
+          "inning": "Bihar Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "21ee7719-7b21-4967-8dfe-d2c56ab36875",
       "name": "Railways vs Vidarbha, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Vidarbha won by 2 wkts",
       "venue": "Western Railway Ground, Rajkot",
       "teams": [
         "Railways",
@@ -442,16 +505,22 @@
           "w": 8,
           "o": 50,
           "inning": "Railways Inning 1"
+        },
+        {
+          "r": 292,
+          "w": 8,
+          "o": 49.1,
+          "inning": "Vidarbha Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "ccbea5ac-fca7-4a9a-a3a3-ee87ad038706",
       "name": "Gujarat vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Haryana won by 7 wkts",
       "venue": "KSCA Cricket (3) Ground, Alur",
       "teams": [
         "Gujarat",
@@ -463,16 +532,22 @@
           "w": 10,
           "o": 45.1,
           "inning": "Gujarat Inning 1"
+        },
+        {
+          "r": 175,
+          "w": 3,
+          "o": 18.5,
+          "inning": "Haryana Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "595eed2c-5f27-4dca-a929-6d3b59de6d3f",
       "name": "Punjab vs Chhattisgarh, Group C, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Punjab won by 131 runs",
       "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
       "teams": [
         "Punjab",
@@ -484,16 +559,22 @@
           "w": 5,
           "o": 50,
           "inning": "punjab Inning 1"
+        },
+        {
+          "r": 228,
+          "w": 10,
+          "o": 43,
+          "inning": "Punjab,Chhattisgarh Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "545de8e5-d04d-4770-ae6d-3391cba35b3a",
       "name": "Tripura vs Assam, Group D, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Assam won by 3 runs",
       "venue": "Taurian World School Ground, Ranchi",
       "teams": [
         "Tripura",
@@ -505,16 +586,22 @@
           "w": 9,
           "o": 50,
           "inning": "Assam Inning 1"
+        },
+        {
+          "r": 284,
+          "w": 7,
+          "o": 50,
+          "inning": "Tripura Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "c18d9d6e-b833-4d2b-997b-9081a2b48244",
       "name": "Puducherry vs Bengal, Group D, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Puducherry won by 6 wkts",
       "venue": "Usha Martin Ground, Ranchi",
       "teams": [
         "Puducherry",
@@ -526,16 +613,22 @@
           "w": 8,
           "o": 50,
           "inning": "Bengal Inning 1"
+        },
+        {
+          "r": 286,
+          "w": 4,
+          "o": 46.4,
+          "inning": "Puducherry Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "57d4cad2-e5e5-4bc0-9e37-7cc6ac402e8f",
       "name": "Uttar Pradesh vs Odisha, Group D, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Uttar Pradesh opt to bowl",
+      "status": "Uttar Pradesh won by 4 wkts",
       "venue": "JSCA Oval Ground, Ranchi",
       "teams": [
         "Uttar Pradesh",
@@ -543,20 +636,26 @@
       ],
       "score": [
         {
-          "r": 293,
-          "w": 4,
-          "o": 41,
+          "r": 344,
+          "w": 10,
+          "o": 49.1,
           "inning": "Odisha Inning 1"
+        },
+        {
+          "r": 350,
+          "w": 6,
+          "o": 48.4,
+          "inning": "Uttar Pradesh Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     },
     {
       "id": "fc296036-e2ea-4e46-8fc9-ce73269249d8",
       "name": "Karnataka vs Kerala, Group D, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Karnataka won by 6 wkts",
       "venue": "JSCA International Stadium Complex, Ranchi",
       "teams": [
         "Karnataka",
@@ -568,31 +667,16 @@
           "w": 10,
           "o": 48.4,
           "inning": "kerala Inning 1"
-        }
-      ],
-      "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
-    },
-    {
-      "id": "1d399623-0e9a-4409-a698-4c2a8b06cd5c",
-      "name": "Himachal Pradesh vs Maharashtra, Group C, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Himachal Pradesh opt to bowl",
-      "venue": "Narendra Modi Stadium A Ground, Ahmedabad",
-      "teams": [
-        "Himachal Pradesh",
-        "Maharashtra"
-      ],
-      "score": [
+        },
         {
-          "r": 221,
-          "w": 5,
-          "o": 42.1,
-          "inning": "Maharashtra Inning 1"
+          "r": 225,
+          "w": 4,
+          "o": 47.2,
+          "inning": "Karnataka,Kerala Inning 1"
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-21T07:21:15.325Z"
+      "updated": "2026-12-21T17:09:24.933Z"
     }
   ]
 }
