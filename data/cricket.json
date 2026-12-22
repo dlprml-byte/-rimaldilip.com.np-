@@ -1,7 +1,7 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-22T18:15:02.847Z",
+  "updated": "2026-12-22T23:10:23.893Z",
   "matches": [
     {
       "id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
@@ -28,7 +28,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.843Z"
+      "updated": "2026-12-22T23:10:23.885Z"
     },
     {
       "id": "6452df27-9085-47ab-951e-4b8ed35b74a9",
@@ -55,7 +55,7 @@
         }
       ],
       "date": "2026-12-20",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "5a87647a-b9e6-4385-a117-5ee77033f496",
@@ -82,7 +82,7 @@
         }
       ],
       "date": "2026-12-20",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "90446fda-cd46-4b8d-9c0a-053b2eba4ff4",
@@ -109,7 +109,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "7ec1b2d7-5ad9-473e-b5a4-8b3614d73a6b",
@@ -136,61 +136,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-22T18:15:02.847Z"
-    },
-    {
-      "id": "d6246e6f-b0b1-4608-a6a8-931ece30f40d",
-      "name": "Thailand vs Philippines, 2nd Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 5 wkts",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Philippines"
-      ],
-      "score": [
-        {
-          "r": 121,
-          "w": 7,
-          "o": 20,
-          "inning": "philippines Inning 1"
-        },
-        {
-          "r": 122,
-          "w": 5,
-          "o": 17.3,
-          "inning": "Thailand,Philippines Inning 1"
-        }
-      ],
-      "date": "2026-12-18",
-      "updated": "2026-12-22T18:15:02.847Z"
-    },
-    {
-      "id": "ff71389b-754e-423d-a47b-ac9b25a863f3",
-      "name": "Thailand vs Singapore, 1st Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Singapore won by 2 runs",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Singapore"
-      ],
-      "score": [
-        {
-          "r": 163,
-          "w": 9,
-          "o": 20,
-          "inning": "Singapore Inning 1"
-        },
-        {
-          "r": 161,
-          "w": 7,
-          "o": 20,
-          "inning": "Thailand Inning 1"
-        }
-      ],
-      "date": "2026-12-18",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "e296002b-6f10-49ef-a2e2-424797af8565",
@@ -217,7 +163,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "c345a37e-a839-40f5-a96c-2edd0536c302",
@@ -244,88 +190,7 @@
         }
       ],
       "date": "2026-12-19",
-      "updated": "2026-12-22T18:15:02.847Z"
-    },
-    {
-      "id": "59dbb15c-ed9b-4e7e-ad3a-dfd8b10ac9a0",
-      "name": "Sri Lanka Women vs Australia Women, 2nd ODI, Australia Women tour of Sri Lanka, 2026",
-      "matchType": "odi",
-      "status": "No result due to rain",
-      "venue": "Rangiri Dambulla International Stadium, Dambulla",
-      "teams": [
-        "Sri Lanka Women",
-        "Australia Women"
-      ],
-      "score": [
-        {
-          "r": 170,
-          "w": 1,
-          "o": 27.2,
-          "inning": "Australia Women Inning 1"
-        },
-        {
-          "r": 40,
-          "w": 3,
-          "o": 5.4,
-          "inning": "Sri Lanka Women Inning 1"
-        }
-      ],
-      "date": "2026-12-18",
-      "updated": "2026-12-22T18:15:02.847Z"
-    },
-    {
-      "id": "95b52ae0-b651-459e-80cf-f822fa95841a",
-      "name": "Maldives vs Bahrain, 6th Match, Bhutan T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Bahrain won by 71 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "teams": [
-        "Maldives",
-        "Bahrain"
-      ],
-      "score": [
-        {
-          "r": 180,
-          "w": 4,
-          "o": 20,
-          "inning": "bahrain Inning 1"
-        },
-        {
-          "r": 109,
-          "w": 9,
-          "o": 20,
-          "inning": "Maldives,Bahrain Inning 1"
-        }
-      ],
-      "date": "2026-12-18",
-      "updated": "2026-12-22T18:15:02.847Z"
-    },
-    {
-      "id": "5af4be56-eabb-4ba7-9eaa-a59822b77002",
-      "name": "Bhutan vs Maldives, 5th Match, Bhutan T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Bhutan won by 5 wkts",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "teams": [
-        "Bhutan",
-        "Maldives"
-      ],
-      "score": [
-        {
-          "r": 138,
-          "w": 9,
-          "o": 20,
-          "inning": "Maldives Inning 1"
-        },
-        {
-          "r": 141,
-          "w": 5,
-          "o": 19.3,
-          "inning": "Bhutan Inning 1"
-        }
-      ],
-      "date": "2026-12-18",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "7dfc6d4f-32e5-4000-b72e-73cf1a5dcab1",
@@ -352,7 +217,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "099cb977-0e9f-4e44-a608-d6803fbc72ee",
@@ -379,7 +244,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "12120cc2-9575-427f-b2ee-812b04fed4d5",
@@ -406,7 +271,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "f270419f-993d-4e9a-8b32-265902f048c6",
@@ -433,7 +298,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "f8865fc1-ce4f-4036-a2bf-ccc19ecc7611",
@@ -460,7 +325,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "e83c655e-ee76-46bc-9972-f5fe6dd8c237",
@@ -487,7 +352,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "21ee7719-7b21-4967-8dfe-d2c56ab36875",
@@ -514,7 +379,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "ccbea5ac-fca7-4a9a-a3a3-ee87ad038706",
@@ -541,7 +406,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "595eed2c-5f27-4dca-a929-6d3b59de6d3f",
@@ -568,7 +433,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "545de8e5-d04d-4770-ae6d-3391cba35b3a",
@@ -595,7 +460,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "c18d9d6e-b833-4d2b-997b-9081a2b48244",
@@ -622,7 +487,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "57d4cad2-e5e5-4bc0-9e37-7cc6ac402e8f",
@@ -649,7 +514,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
     },
     {
       "id": "fc296036-e2ea-4e46-8fc9-ce73269249d8",
@@ -676,7 +541,142 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-22T18:15:02.847Z"
+      "updated": "2026-12-22T23:10:23.893Z"
+    },
+    {
+      "id": "1d399623-0e9a-4409-a698-4c2a8b06cd5c",
+      "name": "Himachal Pradesh vs Maharashtra, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Himachal Pradesh won by 7 wkts",
+      "venue": "Narendra Modi Stadium A Ground, Ahmedabad",
+      "teams": [
+        "Himachal Pradesh",
+        "Maharashtra"
+      ],
+      "score": [
+        {
+          "r": 268,
+          "w": 9,
+          "o": 50,
+          "inning": "Maharashtra Inning 1"
+        },
+        {
+          "r": 272,
+          "w": 3,
+          "o": 46,
+          "inning": "Himachal Pradesh Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-22T23:10:23.893Z"
+    },
+    {
+      "id": "76da3943-db47-48ac-901b-3482b01b2f48",
+      "name": "Chandigarh vs Delhi, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Delhi won by 86 runs",
+      "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+      "teams": [
+        "Chandigarh",
+        "Delhi"
+      ],
+      "score": [
+        {
+          "r": 415,
+          "w": 9,
+          "o": 50,
+          "inning": "delhi Inning 1"
+        },
+        {
+          "r": 329,
+          "w": 6,
+          "o": 50,
+          "inning": "Chandigarh,Delhi Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-22T23:10:23.893Z"
+    },
+    {
+      "id": "dd417121-24a1-4406-81c1-2d0b4fa60e97",
+      "name": "Goa vs Rajasthan, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Goa won by 119 runs",
+      "venue": "Gujarat College Ground, Ahmedabad",
+      "teams": [
+        "Goa",
+        "Rajasthan"
+      ],
+      "score": [
+        {
+          "r": 330,
+          "w": 3,
+          "o": 50,
+          "inning": "Goa Inning 1"
+        },
+        {
+          "r": 211,
+          "w": 10,
+          "o": 37.3,
+          "inning": "Rajasthan Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-22T23:10:23.893Z"
+    },
+    {
+      "id": "6beebb7e-0448-4072-a3d6-8ce932564d26",
+      "name": "Gujarat vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Gujarat won by 24 runs",
+      "venue": "KSCA Cricket (2) Ground, Alur",
+      "teams": [
+        "Gujarat",
+        "Hyderabad"
+      ],
+      "score": [
+        {
+          "r": 289,
+          "w": 10,
+          "o": 49.5,
+          "inning": "gujarat Inning 1"
+        },
+        {
+          "r": 265,
+          "w": 10,
+          "o": 47.3,
+          "inning": "Gujarat,Hyderabad Inning 1"
+        }
+      ],
+      "date": "2026-12-19",
+      "updated": "2026-12-22T23:10:23.893Z"
+    },
+    {
+      "id": "9868abbf-cdec-4f76-b5ec-718ac337a9b5",
+      "name": "Jammu and Kashmir vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Haryana won by 6 wkts",
+      "venue": "KSCA Cricket Ground, Alur",
+      "teams": [
+        "Jammu and Kashmir",
+        "Haryana"
+      ],
+      "score": [
+        {
+          "r": 255,
+          "w": 9,
+          "o": 50,
+          "inning": "Jammu and Kashmir Inning 1"
+        },
+        {
+          "r": 257,
+          "w": 4,
+          "o": 42.1,
+          "inning": "Haryana Inning 1"
+        }
+      ],
+      "date": "2026-12-19",
+      "updated": "2026-12-22T23:10:23.893Z"
     }
   ]
 }
