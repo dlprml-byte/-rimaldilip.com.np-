@@ -1,7 +1,7 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-23T17:40:01.013Z",
+  "updated": "2026-12-23T22:11:07.173Z",
   "matches": [
     {
       "id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
@@ -28,7 +28,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:00.937Z"
+      "updated": "2026-12-23T22:11:07.031Z"
     },
     {
       "id": "6452df27-9085-47ab-951e-4b8ed35b74a9",
@@ -55,7 +55,7 @@
         }
       ],
       "date": "2026-12-20",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "5a87647a-b9e6-4385-a117-5ee77033f496",
@@ -82,115 +82,7 @@
         }
       ],
       "date": "2026-12-20",
-      "updated": "2026-12-23T17:40:01.013Z"
-    },
-    {
-      "id": "90446fda-cd46-4b8d-9c0a-053b2eba4ff4",
-      "name": "Thailand vs Singapore, 4th Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 6 wkts",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Singapore"
-      ],
-      "score": [
-        {
-          "r": 146,
-          "w": 8,
-          "o": 20,
-          "inning": "singapore Inning 1"
-        },
-        {
-          "r": 149,
-          "w": 4,
-          "o": 18.4,
-          "inning": "Thailand,Singapore Inning 1"
-        }
-      ],
-      "date": "2026-12-19",
-      "updated": "2026-12-23T17:40:01.013Z"
-    },
-    {
-      "id": "7ec1b2d7-5ad9-473e-b5a4-8b3614d73a6b",
-      "name": "Philippines vs Singapore, 3rd Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Singapore won by 1 run",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Philippines",
-        "Singapore"
-      ],
-      "score": [
-        {
-          "r": 163,
-          "w": 7,
-          "o": 20,
-          "inning": "singapore Inning 1"
-        },
-        {
-          "r": 162,
-          "w": 4,
-          "o": 20,
-          "inning": "Philippines,Singapore Inning 1"
-        }
-      ],
-      "date": "2026-12-19",
-      "updated": "2026-12-23T17:40:01.013Z"
-    },
-    {
-      "id": "e296002b-6f10-49ef-a2e2-424797af8565",
-      "name": "Bahrain vs Bhutan, Final, Bhutan T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Bahrain won by 44 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "teams": [
-        "Bahrain",
-        "Bhutan"
-      ],
-      "score": [
-        {
-          "r": 173,
-          "w": 5,
-          "o": 20,
-          "inning": "bahrain Inning 1"
-        },
-        {
-          "r": 129,
-          "w": 9,
-          "o": 20,
-          "inning": "Bahrain,Bhutan Inning 1"
-        }
-      ],
-      "date": "2026-12-19",
-      "updated": "2026-12-23T17:40:01.013Z"
-    },
-    {
-      "id": "c345a37e-a839-40f5-a96c-2edd0536c302",
-      "name": "Maldives vs Bhutan, Eliminator, Bhutan T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Bhutan won by 71 runs",
-      "venue": "Gelephu International Cricket Ground, Gelephu",
-      "teams": [
-        "Maldives",
-        "Bhutan"
-      ],
-      "score": [
-        {
-          "r": 169,
-          "w": 5,
-          "o": 20,
-          "inning": "Bhutan Inning 1"
-        },
-        {
-          "r": 98,
-          "w": 10,
-          "o": 17.2,
-          "inning": "Maldives Inning 1"
-        }
-      ],
-      "date": "2026-12-19",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "7dfc6d4f-32e5-4000-b72e-73cf1a5dcab1",
@@ -217,7 +109,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "099cb977-0e9f-4e44-a608-d6803fbc72ee",
@@ -244,7 +136,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "12120cc2-9575-427f-b2ee-812b04fed4d5",
@@ -271,7 +163,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "f270419f-993d-4e9a-8b32-265902f048c6",
@@ -298,7 +190,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "f8865fc1-ce4f-4036-a2bf-ccc19ecc7611",
@@ -325,7 +217,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "e83c655e-ee76-46bc-9972-f5fe6dd8c237",
@@ -352,7 +244,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "21ee7719-7b21-4967-8dfe-d2c56ab36875",
@@ -379,7 +271,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "ccbea5ac-fca7-4a9a-a3a3-ee87ad038706",
@@ -406,7 +298,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "595eed2c-5f27-4dca-a929-6d3b59de6d3f",
@@ -433,7 +325,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "545de8e5-d04d-4770-ae6d-3391cba35b3a",
@@ -460,7 +352,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "c18d9d6e-b833-4d2b-997b-9081a2b48244",
@@ -487,7 +379,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "57d4cad2-e5e5-4bc0-9e37-7cc6ac402e8f",
@@ -514,7 +406,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "fc296036-e2ea-4e46-8fc9-ce73269249d8",
@@ -541,7 +433,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "1d399623-0e9a-4409-a698-4c2a8b06cd5c",
@@ -568,7 +460,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "76da3943-db47-48ac-901b-3482b01b2f48",
@@ -595,7 +487,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
       "id": "dd417121-24a1-4406-81c1-2d0b4fa60e97",
@@ -622,61 +514,169 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "updated": "2026-12-23T22:11:07.173Z"
     },
     {
-      "id": "6beebb7e-0448-4072-a3d6-8ce932564d26",
-      "name": "Gujarat vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Gujarat won by 24 runs",
-      "venue": "KSCA Cricket (2) Ground, Alur",
+      "id": "cfc72c71-783f-481a-84bd-424bfd017429",
+      "name": "Sri Lanka Women U19 vs India Women U19, Final, ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "India Women U19 won by 65 runs",
+      "venue": "ICC Academy Ground No 2, Dubai",
       "teams": [
-        "Gujarat",
-        "Hyderabad"
+        "Sri Lanka Women U19",
+        "India Women U19"
       ],
       "score": [
+        {
+          "r": 172,
+          "w": 4,
+          "o": 20,
+          "inning": "India Women U19 Inning 1"
+        },
+        {
+          "r": 107,
+          "w": 9,
+          "o": 20,
+          "inning": "Sri Lanka Women U19 Inning 1"
+        }
+      ],
+      "date": "2026-12-20",
+      "updated": "2026-12-23T22:11:07.173Z"
+    },
+    {
+      "id": "622bd9bd-3020-4f5a-a266-97a728c73dda",
+      "name": "India Women U19 vs Bangladesh Women U19, Semi Final 2 (A1 v B2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "India Women U19 won by 55 runs",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "teams": [
+        "India Women U19",
+        "Bangladesh Women U19"
+      ],
+      "score": [
+        {
+          "r": 141,
+          "w": 4,
+          "o": 20,
+          "inning": "india women u19 Inning 1"
+        },
+        {
+          "r": 86,
+          "w": 10,
+          "o": 17.3,
+          "inning": "India Women U19,Bangladesh Women U19 Inning 1"
+        }
+      ],
+      "date": "2026-12-18",
+      "updated": "2026-12-23T22:11:07.173Z"
+    },
+    {
+      "id": "6a6b3f78-ab13-4799-969f-e893ee986ad1",
+      "name": "Sri Lanka Women U19 vs Pakistan Women U19, Semi Final 1 (B1 v A2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Sri Lanka Women U19 won by 6 wkts",
+      "venue": "ICC Academy Ground No 2, Dubai",
+      "teams": [
+        "Sri Lanka Women U19",
+        "Pakistan Women U19"
+      ],
+      "score": [
+        {
+          "r": 83,
+          "w": 8,
+          "o": 20,
+          "inning": "Pakistan Women U19 Inning 1"
+        },
+        {
+          "r": 87,
+          "w": 4,
+          "o": 13.3,
+          "inning": "Sri Lanka Women U19 Inning 1"
+        }
+      ],
+      "date": "2026-12-18",
+      "updated": "2026-12-23T22:11:07.173Z"
+    },
+    {
+      "id": "364dca97-9ef1-4c65-98bc-0a0d09681e75",
+      "name": "Canada vs Uganda, 28th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Canada won by 96 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "teams": [
+        "Canada",
+        "Uganda"
+      ],
+      "score": [
+        {
+          "r": 264,
+          "w": 9,
+          "o": 50,
+          "inning": "Canada Inning 1"
+        },
+        {
+          "r": 168,
+          "w": 10,
+          "o": 32.1,
+          "inning": "Uganda Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-23T22:11:07.173Z"
+    },
+    {
+      "id": "1a672b20-c2b7-420d-bc4f-197b92e33144",
+      "name": "Nepal vs Kuwait, 27th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Nepal won by 210 runs",
+      "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+      "teams": [
+        "Nepal",
+        "Kuwait"
+      ],
+      "score": [
+        {
+          "r": 279,
+          "w": 6,
+          "o": 50,
+          "inning": "Nepal Inning 1"
+        },
+        {
+          "r": 69,
+          "w": 10,
+          "o": 22.3,
+          "inning": "Kuwait Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-23T22:11:07.173Z"
+    },
+    {
+      "id": "07772d08-ed7d-45ee-bda8-ec0653d46e43",
+      "name": "Italy vs Jersey, 26th Match, ICC Cricket World Cup Qualifier Play-off 2026",
+      "matchType": "t20",
+      "status": "Jersey won by 19 runs",
+      "venue": "Mulpani Cricket Ground, Kathmandu",
+      "teams": [
+        "Italy",
+        "Jersey"
+      ],
+      "score": [
+        {
+          "r": 308,
+          "w": 4,
+          "o": 50,
+          "inning": "jersey Inning 1"
+        },
         {
           "r": 289,
           "w": 10,
-          "o": 49.5,
-          "inning": "gujarat Inning 1"
-        },
-        {
-          "r": 265,
-          "w": 10,
-          "o": 47.3,
-          "inning": "Gujarat,Hyderabad Inning 1"
-        }
-      ],
-      "date": "2026-12-19",
-      "updated": "2026-12-23T17:40:01.013Z"
-    },
-    {
-      "id": "9868abbf-cdec-4f76-b5ec-718ac337a9b5",
-      "name": "Jammu and Kashmir vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Haryana won by 6 wkts",
-      "venue": "KSCA Cricket Ground, Alur",
-      "teams": [
-        "Jammu and Kashmir",
-        "Haryana"
-      ],
-      "score": [
-        {
-          "r": 255,
-          "w": 9,
           "o": 50,
-          "inning": "Jammu and Kashmir Inning 1"
-        },
-        {
-          "r": 257,
-          "w": 4,
-          "o": 42.1,
-          "inning": "Haryana Inning 1"
+          "inning": "Italy,Jersey Inning 1"
         }
       ],
-      "date": "2026-12-19",
-      "updated": "2026-12-23T17:40:01.013Z"
+      "date": "2026-12-20",
+      "updated": "2026-12-23T22:11:07.173Z"
     }
   ]
 }
