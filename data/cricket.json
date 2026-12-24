@@ -1,7 +1,7 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-24T16:50:03.855Z",
+  "updated": "2026-12-24T21:43:53.901Z",
   "matches": [
     {
       "id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
@@ -28,61 +28,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.782Z"
-    },
-    {
-      "id": "6452df27-9085-47ab-951e-4b8ed35b74a9",
-      "name": "Philippines vs Singapore, 6th Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Philippines won by 6 wkts",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Philippines",
-        "Singapore"
-      ],
-      "score": [
-        {
-          "r": 165,
-          "w": 5,
-          "o": 20,
-          "inning": "singapore Inning 1"
-        },
-        {
-          "r": 167,
-          "w": 4,
-          "o": 19,
-          "inning": "Philippines,Singapore Inning 1"
-        }
-      ],
-      "date": "2026-12-20",
-      "updated": "2026-12-24T16:50:03.855Z"
-    },
-    {
-      "id": "5a87647a-b9e6-4385-a117-5ee77033f496",
-      "name": "Thailand vs Philippines, 5th Match, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Philippines won by 3 runs",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Philippines"
-      ],
-      "score": [
-        {
-          "r": 157,
-          "w": 4,
-          "o": 20,
-          "inning": "Philippines Inning 1"
-        },
-        {
-          "r": 154,
-          "w": 7,
-          "o": 20,
-          "inning": "Thailand Inning 1"
-        }
-      ],
-      "date": "2026-12-20",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.895Z"
     },
     {
       "id": "4acbb49d-5eee-4b43-9163-9448d5c89ca2",
@@ -109,7 +55,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "90368449-16bb-4a96-8532-c8ed3f8a2d25",
@@ -136,7 +82,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "3459d8f8-f378-4638-96b5-4edafdbb70f9",
@@ -163,7 +109,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "88832356-0dba-478f-8bf6-9996b0f0f9b4",
@@ -190,7 +136,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "eea90526-748a-4119-9c0d-bad2933507bb",
@@ -217,7 +163,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "93c367b0-9b86-43aa-a168-b207fc6aae51",
@@ -244,7 +190,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "7fb8ce4c-a695-4884-af5e-aff3b2851739",
@@ -271,7 +217,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "2fbd55fc-fcb8-4590-8bcc-1e843a40ee8d",
@@ -298,7 +244,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "471ea8f1-8796-41d7-a5b3-04dabf06b9c6",
@@ -325,7 +271,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "480920fc-4459-4876-b478-65e5cd39293f",
@@ -352,7 +298,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "93909913-a99c-4292-bc9a-df6e782a59c1",
@@ -379,7 +325,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "e33e2426-78cf-4a75-b849-c58699c203ad",
@@ -406,7 +352,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "35d9de02-2eb8-47d1-b6f8-aaeba2fa7cd6",
@@ -433,7 +379,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "35b51e0f-a059-4f88-a24f-38c1bf51c099",
@@ -460,7 +406,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "8105c4eb-a316-4817-96aa-cc30c6c859cf",
@@ -487,7 +433,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "96b7445a-8e86-4e77-9963-ff0796e7ff59",
@@ -514,7 +460,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "7dfc6d4f-32e5-4000-b72e-73cf1a5dcab1",
@@ -541,7 +487,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "099cb977-0e9f-4e44-a608-d6803fbc72ee",
@@ -568,7 +514,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "12120cc2-9575-427f-b2ee-812b04fed4d5",
@@ -595,7 +541,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "f270419f-993d-4e9a-8b32-265902f048c6",
@@ -622,7 +568,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "f8865fc1-ce4f-4036-a2bf-ccc19ecc7611",
@@ -649,7 +595,7 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
     },
     {
       "id": "e83c655e-ee76-46bc-9972-f5fe6dd8c237",
@@ -676,7 +622,61 @@
         }
       ],
       "date": "2026-12-21",
-      "updated": "2026-12-24T16:50:03.855Z"
+      "updated": "2026-12-24T21:43:53.901Z"
+    },
+    {
+      "id": "21ee7719-7b21-4967-8dfe-d2c56ab36875",
+      "name": "Railways vs Vidarbha, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha won by 2 wkts",
+      "venue": "Western Railway Ground, Rajkot",
+      "teams": [
+        "Railways",
+        "Vidarbha"
+      ],
+      "score": [
+        {
+          "r": 291,
+          "w": 8,
+          "o": 50,
+          "inning": "Railways Inning 1"
+        },
+        {
+          "r": 292,
+          "w": 8,
+          "o": 49.1,
+          "inning": "Vidarbha Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-24T21:43:53.901Z"
+    },
+    {
+      "id": "ccbea5ac-fca7-4a9a-a3a3-ee87ad038706",
+      "name": "Gujarat vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Haryana won by 7 wkts",
+      "venue": "KSCA Cricket (3) Ground, Alur",
+      "teams": [
+        "Gujarat",
+        "Haryana"
+      ],
+      "score": [
+        {
+          "r": 174,
+          "w": 10,
+          "o": 45.1,
+          "inning": "Gujarat Inning 1"
+        },
+        {
+          "r": 175,
+          "w": 3,
+          "o": 18.5,
+          "inning": "Haryana Inning 1"
+        }
+      ],
+      "date": "2026-12-21",
+      "updated": "2026-12-24T21:43:53.901Z"
     }
   ]
 }
