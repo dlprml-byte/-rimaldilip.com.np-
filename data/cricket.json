@@ -1,7 +1,7 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-25T15:57:18.952Z",
+  "updated": "2026-12-25T21:04:39.751Z",
   "matches": [
     {
       "id": "c36c30e2-2dfe-49f2-9085-5b2deb8bee95",
@@ -28,7 +28,7 @@
         }
       ],
       "date": "2026-12-25",
-      "updated": "2026-12-25T15:57:18.946Z"
+      "updated": "2026-12-25T21:04:39.745Z"
     },
     {
       "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
@@ -55,34 +55,7 @@
         }
       ],
       "date": "2026-12-25",
-      "updated": "2026-12-25T15:57:18.952Z"
-    },
-    {
-      "id": "3ea967bb-e850-4e54-a8c7-8cd654e3af1d",
-      "name": "Thailand vs Philippines, Final, Thailand T20I Tri-Series, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 20 runs",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Philippines"
-      ],
-      "score": [
-        {
-          "r": 152,
-          "w": 7,
-          "o": 20,
-          "inning": "Thailand Inning 1"
-        },
-        {
-          "r": 132,
-          "w": 8,
-          "o": 20,
-          "inning": "Philippines Inning 1"
-        }
-      ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "4acbb49d-5eee-4b43-9163-9448d5c89ca2",
@@ -109,7 +82,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "90368449-16bb-4a96-8532-c8ed3f8a2d25",
@@ -136,7 +109,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "3459d8f8-f378-4638-96b5-4edafdbb70f9",
@@ -163,7 +136,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "88832356-0dba-478f-8bf6-9996b0f0f9b4",
@@ -190,7 +163,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "eea90526-748a-4119-9c0d-bad2933507bb",
@@ -217,7 +190,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "93c367b0-9b86-43aa-a168-b207fc6aae51",
@@ -244,7 +217,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "7fb8ce4c-a695-4884-af5e-aff3b2851739",
@@ -271,7 +244,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "2fbd55fc-fcb8-4590-8bcc-1e843a40ee8d",
@@ -298,7 +271,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "471ea8f1-8796-41d7-a5b3-04dabf06b9c6",
@@ -325,7 +298,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "480920fc-4459-4876-b478-65e5cd39293f",
@@ -352,7 +325,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "93909913-a99c-4292-bc9a-df6e782a59c1",
@@ -379,7 +352,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "e33e2426-78cf-4a75-b849-c58699c203ad",
@@ -406,7 +379,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "35d9de02-2eb8-47d1-b6f8-aaeba2fa7cd6",
@@ -433,7 +406,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "35b51e0f-a059-4f88-a24f-38c1bf51c099",
@@ -460,7 +433,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "8105c4eb-a316-4817-96aa-cc30c6c859cf",
@@ -487,7 +460,7 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
       "id": "96b7445a-8e86-4e77-9963-ff0796e7ff59",
@@ -514,169 +487,196 @@
         }
       ],
       "date": "2026-12-24",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
-      "id": "7dfc6d4f-32e5-4000-b72e-73cf1a5dcab1",
-      "name": "Saurashtra vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Mumbai won by 8 wkts",
-      "venue": "KSCA Cricket (2) Ground, Alur",
+      "id": "622bd9bd-3020-4f5a-a266-97a728c73dda",
+      "name": "India Women U19 vs Bangladesh Women U19, Semi Final 2 (A1 v B2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "India Women U19 won by 55 runs",
+      "venue": "ICC Academy Ground No 2, Dubai",
       "teams": [
-        "Saurashtra",
-        "Mumbai"
+        "India Women U19",
+        "Bangladesh Women U19"
       ],
       "score": [
         {
-          "r": 316,
+          "r": 141,
+          "w": 4,
+          "o": 20,
+          "inning": "india women u19 Inning 1"
+        },
+        {
+          "r": 86,
           "w": 10,
-          "o": 48.2,
-          "inning": "Saurashtra Inning 1"
-        },
-        {
-          "r": 317,
-          "w": 2,
-          "o": 37.1,
-          "inning": "Mumbai Inning 1"
+          "o": 17.3,
+          "inning": "India Women U19,Bangladesh Women U19 Inning 1"
         }
       ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "date": "2026-12-18",
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
-      "id": "099cb977-0e9f-4e44-a608-d6803fbc72ee",
-      "name": "Services vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Jharkhand won by 7 wkts",
-      "venue": "KSCA Cricket Ground, Alur",
+      "id": "6a6b3f78-ab13-4799-969f-e893ee986ad1",
+      "name": "Sri Lanka Women U19 vs Pakistan Women U19, Semi Final 1 (B1 v A2), ACC Womens U19 Asia Cup 2026",
+      "matchType": "t20",
+      "status": "Sri Lanka Women U19 won by 6 wkts",
+      "venue": "ICC Academy Ground No 2, Dubai",
       "teams": [
-        "Services",
-        "Jharkhand"
+        "Sri Lanka Women U19",
+        "Pakistan Women U19"
       ],
       "score": [
         {
-          "r": 319,
+          "r": 83,
           "w": 8,
-          "o": 50,
-          "inning": "Services Inning 1"
+          "o": 20,
+          "inning": "Pakistan Women U19 Inning 1"
         },
         {
-          "r": 320,
-          "w": 3,
-          "o": 47,
-          "inning": "Jharkhand Inning 1"
+          "r": 87,
+          "w": 4,
+          "o": 13.3,
+          "inning": "Sri Lanka Women U19 Inning 1"
         }
       ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "date": "2026-12-18",
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
-      "id": "12120cc2-9575-427f-b2ee-812b04fed4d5",
-      "name": "Jammu and Kashmir vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Hyderabad won by 2 wkts",
-      "venue": "M. Chinnaswamy Stadium, Bengaluru",
+      "id": "96d795f0-3ace-46bf-ba00-65298fedd4cf",
+      "name": "Real Challengers Bengaluru vs Jharkhand Vanguard, 120th Match, Super 16 (D2 V D4), Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Real Challengers Bengaluru won by 9 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
       "teams": [
-        "Jammu and Kashmir",
-        "Hyderabad"
+        "Real Challengers Bengaluru",
+        "Jharkhand Vanguard"
       ],
       "score": [
         {
-          "r": 321,
-          "w": 10,
-          "o": 50,
-          "inning": "jammu and kashmir Inning 1"
-        },
-        {
-          "r": 322,
+          "r": 72,
           "w": 8,
-          "o": 47.2,
-          "inning": "Jammu and Kashmir,Hyderabad Inning 1"
+          "o": 9,
+          "inning": "jharkhand vanguard Inning 1"
+        },
+        {
+          "r": 73,
+          "w": 1,
+          "o": 7.4,
+          "inning": "Real Challengers Bengaluru,Jharkhand Vanguard Inning 1"
         }
       ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "date": "2026-12-25",
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
-      "id": "f270419f-993d-4e9a-8b32-265902f048c6",
-      "name": "Uttarakhand vs Baroda, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Baroda won by 101 runs",
-      "venue": "Sanosara Cricket Ground B, Rajkot",
+      "id": "69831a6f-91cb-47da-ab12-728077eff62c",
+      "name": "Maharashtra Super Strikers vs Punjab Golden Fighters, 119th Match, Super 16 (D1 V D3), Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Maharashtra Super Strikers won by 4 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
       "teams": [
-        "Uttarakhand",
-        "Baroda"
+        "Maharashtra Super Strikers",
+        "Punjab Golden Fighters"
       ],
       "score": [
         {
-          "r": 367,
+          "r": 62,
+          "w": 9,
+          "o": 9,
+          "inning": "punjab golden fighters Inning 1"
+        },
+        {
+          "r": 66,
           "w": 6,
-          "o": 50,
-          "inning": "baroda Inning 1"
-        },
-        {
-          "r": 266,
-          "w": 8,
-          "o": 50,
-          "inning": "Uttarakhand,Baroda Inning 1"
+          "o": 7.3,
+          "inning": "Maharashtra Super Strikers,Punjab Golden Fighters Inning 1"
         }
       ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "date": "2026-12-25",
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
-      "id": "f8865fc1-ce4f-4036-a2bf-ccc19ecc7611",
-      "name": "Tamil Nadu vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Tamil Nadu won by 119 runs",
-      "venue": "Sanosara Cricket Ground A, Rajkot",
+      "id": "bc543dd6-0a32-4f25-8cd7-98a8a5f9057b",
+      "name": "South Zone PDC vs Real Challengers Bengaluru, 118th Match, Group D, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Real Challengers Bengaluru won by 8 wkts",
+      "venue": "Acharya Stadium, Bengaluru",
       "teams": [
-        "Tamil Nadu",
-        "Andhra"
+        "South Zone PDC",
+        "Real Challengers Bengaluru"
       ],
       "score": [
         {
-          "r": 357,
-          "w": 5,
-          "o": 50,
-          "inning": "tamil nadu Inning 1"
+          "r": 66,
+          "w": 10,
+          "o": 9,
+          "inning": "south zone pdc Inning 1"
         },
         {
-          "r": 238,
-          "w": 10,
-          "o": 41.1,
-          "inning": "Tamil Nadu,Andhra Inning 1"
+          "r": 70,
+          "w": 2,
+          "o": 6.5,
+          "inning": "South Zone PDC,Real Challengers Bengaluru Inning 1"
         }
       ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "date": "2026-12-25",
+      "updated": "2026-12-25T21:04:39.751Z"
     },
     {
-      "id": "e83c655e-ee76-46bc-9972-f5fe6dd8c237",
-      "name": "Madhya Pradesh vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Madhya Pradesh won by 124 runs",
-      "venue": "Niranjan Shah Stadium C, Rajkot",
+      "id": "fbfefad1-618f-4ec5-b447-db1fce3ce350",
+      "name": "Maharashtra Super Strikers vs MP Malwa Royals, 117th Match, Group D, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Maharashtra Super Strikers won by 68 runs",
+      "venue": "Acharya Stadium, Bengaluru",
       "teams": [
-        "Madhya Pradesh",
-        "Bihar"
+        "Maharashtra Super Strikers",
+        "MP Malwa Royals"
       ],
       "score": [
         {
-          "r": 338,
-          "w": 8,
-          "o": 50,
-          "inning": "Madhya Pradesh Inning 1"
+          "r": 113,
+          "w": 6,
+          "o": 9,
+          "inning": "Maharashtra Super Strikers Inning 1"
         },
         {
-          "r": 214,
+          "r": 45,
           "w": 10,
-          "o": 45,
-          "inning": "Bihar Inning 1"
+          "o": 9,
+          "inning": "MP Malwa Royals Inning 1"
         }
       ],
-      "date": "2026-12-21",
-      "updated": "2026-12-25T15:57:18.952Z"
+      "date": "2026-12-24",
+      "updated": "2026-12-25T21:04:39.751Z"
+    },
+    {
+      "id": "ab74b146-3632-4eba-86ec-92d42471d3b2",
+      "name": "Coral Strikers Lakshadweep vs Jharkhand Vanguard, 116th Match, Group D, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Jharkhand Vanguard won by 33 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "teams": [
+        "Coral Strikers Lakshadweep",
+        "Jharkhand Vanguard"
+      ],
+      "score": [
+        {
+          "r": 76,
+          "w": 10,
+          "o": 9,
+          "inning": "Jharkhand Vanguard Inning 1"
+        },
+        {
+          "r": 43,
+          "w": 9,
+          "o": 9,
+          "inning": "Coral Strikers Lakshadweep Inning 1"
+        }
+      ],
+      "date": "2026-12-24",
+      "updated": "2026-12-25T21:04:39.751Z"
     }
   ]
 }
