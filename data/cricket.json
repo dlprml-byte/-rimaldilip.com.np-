@@ -1,7 +1,7 @@
 {
   "success": true,
   "count": 25,
-  "updated": "2026-12-29T12:36:13.276Z",
+  "updated": "2026-12-29T20:25:06.072Z",
   "matches": [
     {
       "id": "7736f574-625f-4ef6-91ef-e5e120927384",
@@ -28,7 +28,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.272Z"
+      "updated": "2026-12-29T20:25:06.066Z"
     },
     {
       "id": "05496aef-1289-4484-a2b4-852c6488cbdd",
@@ -55,61 +55,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
-    },
-    {
-      "id": "c36c30e2-2dfe-49f2-9085-5b2deb8bee95",
-      "name": "Thailand vs Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 5 wkts",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Uzbekistan"
-      ],
-      "score": [
-        {
-          "r": 130,
-          "w": 3,
-          "o": 20,
-          "inning": "uzbekistan Inning 1"
-        },
-        {
-          "r": 133,
-          "w": 5,
-          "o": 14.2,
-          "inning": "Thailand,Uzbekistan Inning 1"
-        }
-      ],
-      "date": "2026-12-25",
-      "updated": "2026-12-29T12:36:13.276Z"
-    },
-    {
-      "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
-      "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
-      "matchType": "t20",
-      "status": "Thailand won by 77 runs",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "teams": [
-        "Thailand",
-        "Uzbekistan"
-      ],
-      "score": [
-        {
-          "r": 138,
-          "w": 7,
-          "o": 20,
-          "inning": "Thailand Inning 1"
-        },
-        {
-          "r": 61,
-          "w": 10,
-          "o": 16.5,
-          "inning": "Uzbekistan Inning 1"
-        }
-      ],
-      "date": "2026-12-25",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "7189a757-cf2c-4a59-9b5a-e8e1e03228a6",
@@ -136,7 +82,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "f3e3e273-8731-4d21-a34c-5a45eed01596",
@@ -163,7 +109,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "5e2b5c06-6138-4be7-adae-c6608d3b732e",
@@ -190,7 +136,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "8fdfe8dc-eb11-4733-80d6-f74f5f311413",
@@ -217,7 +163,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "c64a07ae-7796-4b30-a967-af6782897b2e",
@@ -244,7 +190,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "de83651f-8d27-40cf-a73b-eda02a3de27b",
@@ -271,7 +217,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "338bd229-fa14-452f-9531-d46fa9845564",
@@ -298,7 +244,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "a8725292-e04d-4d1a-ab5d-31ddb14bb058",
@@ -325,7 +271,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "46c413ba-ddf9-4958-966f-7f43336f79dd",
@@ -352,7 +298,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "40d9072f-8ed7-445e-a516-6cf9f504c767",
@@ -379,7 +325,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "92bfdfd7-d4ba-491e-8669-d5dd687043fe",
@@ -406,7 +352,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "9be1aba8-9b48-465b-bbea-f42919a59ff8",
@@ -433,7 +379,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "b16618c2-a788-4b60-b1e4-ee5b5ae839e5",
@@ -460,7 +406,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "0fc37165-ec34-40fa-85bf-40efd70cd0ec",
@@ -487,7 +433,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "7c7a0e31-2f14-4c04-a0ae-5e1fe2e3f5ea",
@@ -514,7 +460,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "cf5a6718-e2e2-423d-bc41-e2536631247e",
@@ -541,7 +487,7 @@
         }
       ],
       "date": "2026-12-29",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "d3f357db-aefa-4143-aa01-937dc4fb1a3b",
@@ -568,13 +514,13 @@
         }
       ],
       "date": "2026-12-27",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "6554b50c-d67e-4ae5-9a0a-428679c21f0a",
       "name": "Hyderabad vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Match tied  -  Super over in progress...",
+      "status": "Match tied  -  Hyderabad won the Super over",
       "venue": "KSCA Cricket Ground, Alur",
       "teams": [
         "Hyderabad",
@@ -595,7 +541,7 @@
         }
       ],
       "date": "2026-12-27",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "e014acf0-6a6e-48b1-a196-f2b667ca6dae",
@@ -622,7 +568,7 @@
         }
       ],
       "date": "2026-12-27",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "c00d729a-582a-41d5-a838-40ab4a4e8ce8",
@@ -649,7 +595,7 @@
         }
       ],
       "date": "2026-12-27",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
     },
     {
       "id": "1198f3d5-7aab-4a97-b587-61bc5a64003a",
@@ -676,7 +622,61 @@
         }
       ],
       "date": "2026-12-27",
-      "updated": "2026-12-29T12:36:13.276Z"
+      "updated": "2026-12-29T20:25:06.072Z"
+    },
+    {
+      "id": "bd9041b0-4ece-4616-b837-608054f0476a",
+      "name": "Vidarbha vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha won by 167 runs",
+      "venue": "Niranjan Shah Stadium C, Rajkot",
+      "teams": [
+        "Vidarbha",
+        "Bihar"
+      ],
+      "score": [
+        {
+          "r": 369,
+          "w": 7,
+          "o": 50,
+          "inning": "Vidarbha Inning 1"
+        },
+        {
+          "r": 202,
+          "w": 10,
+          "o": 46.1,
+          "inning": "Bihar Inning 1"
+        }
+      ],
+      "date": "2026-12-27",
+      "updated": "2026-12-29T20:25:06.072Z"
+    },
+    {
+      "id": "5432ec50-ec98-4e9a-88ad-ac182995805a",
+      "name": "Tamil Nadu vs Baroda, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Baroda won by 5 wkts",
+      "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+      "teams": [
+        "Tamil Nadu",
+        "Baroda"
+      ],
+      "score": [
+        {
+          "r": 237,
+          "w": 8,
+          "o": 50,
+          "inning": "tamil nadu Inning 1"
+        },
+        {
+          "r": 239,
+          "w": 5,
+          "o": 27,
+          "inning": "Tamil Nadu,Baroda Inning 1"
+        }
+      ],
+      "date": "2026-12-27",
+      "updated": "2026-12-29T20:25:06.072Z"
     }
   ]
 }
